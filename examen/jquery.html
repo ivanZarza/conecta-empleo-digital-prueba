@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Guía Completa de jQuery - Métodos y Funcionalidades</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .highlight { background-color: yellow; padding: 5px; }
+        .hidden { display: none; }
+        .error { color: red; font-size: 12px; }
+        .success { color: green; }
+        .demo-box { border: 1px solid #ccc; padding: 10px; margin: 10px 0; }
+        code { background-color: #f4f4f4; padding: 2px 4px; border-radius: 3px; }
+        .section { margin-bottom: 30px; }
+    </style>
+</head>
+<body>
+    <h1>📚 Guía Completa de jQuery - Métodos y Funcionalidades</h1>
+
+    <div class="section">
+        <h2>🎯 ¿Qué es jQuery?</h2>
+        <p>jQuery es una biblioteca de JavaScript que simplifica la manipulación del DOM, eventos, animaciones y AJAX.</p>
+        <p><strong>Sintaxis básica:</strong> <code>$(selector).método()</code></p>
+    </div>
+
+    <!-- DEMOS INTERACTIVOS -->
+    <div class="demo-box">
+        <h3>🔧 1. SELECTORES</h3>
+        <h1 id="titulo">Mi Título</h1>
+        <p class="parrafo">Párrafo con clase</p>
+        <button id="btn-selectores">Probar Selectores</button>
+        <div id="resultado-selectores"></div>
+        
+        <h4>Selectores Básicos:</h4>
+        <ul>
+            <li><code>$('#id')</code> - Por ID</li>
+            <li><code>$('.clase')</code> - Por clase</li>
+            <li><code>$('elemento')</code> - Por etiqueta</li>
+            <li><code>$('*')</code> - Todos los elementos</li>
+        </ul>
+        
+        <h4>Selectores Avanzados:</h4>
+        <ul>
+            <li><code>$('padre > hijo')</code> - Hijo directo</li>
+            <li><code>$('elemento:first')</code> - Primer elemento</li>
+            <li><code>$('elemento:nth-child(n)')</code> - N-ésimo hijo</li>
+        </ul>
+    </div>
+
+    <div class="demo-box">
+        <h3>📝 2. MANIPULACIÓN DE CONTENIDO</h3>
+        <p id="texto-demo">Texto original</p>
+        <input type="text" id="input-demo" placeholder="Escribe algo">
+        <button id="btn-texto">Cambiar Texto</button>
+        <button id="btn-html">Cambiar HTML</button>
+        <button id="btn-valor">Obtener Valor</button>
+        <ul id="lista-demo">
+            <li>Item 1</li>
+            <li>Item 2</li>
+        </ul>
+        <button id="btn-agregar">Agregar Item</button>
+        <button id="btn-eliminar">Eliminar Último</button>
+        
+        <h4>Métodos de Contenido:</h4>
+        <ul>
+            <li><code>.text()</code> - Obtener/establecer texto</li>
+            <li><code>.html()</code> - Obtener/establecer HTML</li>
+            <li><code>.val()</code> - Obtener/establecer valor de input</li>
+            <li><code>.append()</code> - Agregar al final</li>
+            <li><code>.prepend()</code> - Agregar al principio</li>
+            <li><code>.remove()</code> - Eliminar elemento</li>
+            <li><code>.empty()</code> - Vaciar contenido</li>
+        </ul>
+    </div>
+
+    <div class="demo-box">
+        <h3>🎨 3. CLASES Y ESTILOS CSS</h3>
+        <div id="elemento-css" style="padding: 20px; border: 1px solid #000;">Elemento de prueba</div>
+        <button id="btn-add-clase">Añadir Clase</button>
+        <button id="btn-remove-clase">Quitar Clase</button>
+        <button id="btn-toggle-clase">Alternar Clase</button>
+        <button id="btn-cambiar-estilo">Cambiar Estilo</button>
+        
+        <h4>Métodos de Clases:</h4>
+        <ul>
+            <li><code>.addClass('clase')</code> - Añadir clase</li>
+            <li><code>.removeClass('clase')</code> - Quitar clase</li>
+            <li><code>.toggleClass('clase')</code> - Alternar clase</li>
+            <li><code>.hasClass('clase')</code> - Verificar clase</li>
+        </ul>
+        
+        <h4>Métodos de Estilos:</h4>
+        <ul>
+            <li><code>.css('propiedad')</code> - Obtener estilo</li>
+            <li><code>.css('propiedad', 'valor')</code> - Establecer estilo</li>
+            <li><code>.css({prop1: 'val1', prop2: 'val2'})</code> - Múltiples estilos</li>
+        </ul>
+    </div>
+
+    <div class="demo-box">
+        <h3>🎬 4. EVENTOS</h3>
+        <button id="btn-click">Click Me</button>
+        <button id="btn-hover">Hover Me</button>
+        <input type="text" id="input-eventos" placeholder="Escribe aquí">
+        <form id="form-demo">
+            <input type="text" placeholder="Nombre" required>
+            <button type="submit">Enviar</button>
+        </form>
+        <div id="resultado-eventos"></div>
+        
+        <h4>Tipos de Eventos:</h4>
+        <ul>
+            <li><code>.click(function(){})</code> - Click</li>
+            <li><code>.hover(fn1, fn2)</code> - Mouseenter y mouseleave</li>
+            <li><code>.focus(function(){})</code> - Al hacer focus</li>
+            <li><code>.blur(function(){})</code> - Al perder focus</li>
+            <li><code>.change(function(){})</code> - Al cambiar valor</li>
+            <li><code>.submit(function(){})</code> - Envío de formulario</li>
+            <li><code>.keyup(function(){})</code> - Al soltar tecla</li>
+        </ul>
+    </div>
+
+    <div class="demo-box">
+        <h3>✨ 5. ANIMACIONES Y EFECTOS</h3>
+        <div id="elemento-animacion" style="width: 100px; height: 100px; background: blue; margin: 10px;"></div>
+        <button id="btn-show-hide">Show/Hide</button>
+        <button id="btn-fade">Fade In/Out</button>
+        <button id="btn-slide">Slide Up/Down</button>
+        <button id="btn-animate">Animación Personalizada</button>
+        
+        <h4>Efectos Básicos:</h4>
+        <ul>
+            <li><code>.show() / .hide() / .toggle()</code> - Mostrar/ocultar</li>
+            <li><code>.fadeIn() / .fadeOut() / .fadeToggle()</code> - Fundido</li>
+            <li><code>.slideDown() / .slideUp() / .slideToggle()</code> - Deslizamiento</li>
+            <li><code>.animate({propiedades}, duración)</code> - Animación personalizada</li>
+        </ul>
+        
+        <h4>Parámetros de Duración:</h4>
+        <ul>
+            <li><code>'fast'</code> - 200ms</li>
+            <li><code>'slow'</code> - 600ms</li>
+            <li><code>1000</code> - 1000ms (número personalizado)</li>
+        </ul>
+    </div>
+
+    <div class="demo-box">
+        <h3>🌐 6. AJAX</h3>
+        <button id="btn-ajax-get">GET Request</button>
+        <button id="btn-ajax-post">POST Request</button>
+        <div id="resultado-ajax"></div>
+        
+        <h4>Métodos AJAX:</h4>
+        <ul>
+            <li><code>$.get(url, callback)</code> - Petición GET</li>
+            <li><code>$.post(url, data, callback)</code> - Petición POST</li>
+            <li><code>$.ajax({configuración})</code> - AJAX completo</li>
+        </ul>
+        
+        <h4>Ejemplo AJAX completo:</h4>
+        <pre><code>$.ajax({
+    url: 'api/datos',
+    type: 'GET',
+    dataType: 'json',
+    success: function(data) {
+        console.log(data);
+    },
+    error: function() {
+        console.log('Error');
+    }
+});</code></pre>
+    </div>
+
+    <div class="demo-box">
+        <h3>🔍 7. NAVEGACIÓN Y FILTRADO</h3>
+        <div id="contenedor-nav">
+            <div class="padre">
+                <span>Hijo 1</span>
+                <span class="activo">Hijo 2 (activo)</span>
+                <span>Hijo 3</span>
+            </div>
+        </div>
+        <button id="btn-navegacion">Probar Navegación</button>
+        <div id="resultado-navegacion"></div>
+        
+        <h4>Navegación por DOM:</h4>
+        <ul>
+            <li><code>.parent()</code> - Elemento padre</li>
+            <li><code>.children()</code> - Hijos directos</li>
+            <li><code>.siblings()</code> - Hermanos</li>
+            <li><code>.next() / .prev()</code> - Siguiente/anterior hermano</li>
+            <li><code>.find('selector')</code> - Buscar dentro</li>
+        </ul>
+        
+        <h4>Filtrado:</h4>
+        <ul>
+            <li><code>.first() / .last()</code> - Primer/último elemento</li>
+            <li><code>.eq(n)</code> - Elemento en posición n</li>
+            <li><code>.filter('selector')</code> - Filtrar por selector</li>
+        </ul>
+    </div>
+
+    <div class="demo-box">
+        <h3>🔄 8. ITERACIÓN</h3>
+        <ul id="lista-iteracion">
+            <li>Item A</li>
+            <li>Item B</li>
+            <li>Item C</li>
+        </ul>
+        <button id="btn-iterar">Iterar Elementos</button>
+        <div id="resultado-iteracion"></div>
+        
+        <h4>Métodos de Iteración:</h4>
+        <ul>
+            <li><code>.each(function(index, element){})</code> - Iterar elementos jQuery</li>
+            <li><code>$.each(array, function(index, value){})</code> - Iterar arrays/objetos</li>
+        </ul>
+    </div>
+
+    <div class="demo-box">
+        <h3>📋 9. UTILIDADES</h3>
+        <button id="btn-utilidades">Probar Utilidades</button>
+        <div id="resultado-utilidades"></div>
+        
+        <h4>Métodos Útiles:</h4>
+        <ul>
+            <li><code>$.isArray(variable)</code> - ¿Es array?</li>
+            <li><code>$.isFunction(variable)</code> - ¿Es función?</li>
+            <li><code>$.isNumeric(variable)</code> - ¿Es numérico?</li>
+            <li><code>$.extend(obj1, obj2)</code> - Combinar objetos</li>
+            <li><code>$.parseJSON(jsonString)</code> - Parsear JSON</li>
+        </ul>
+    </div>
+
+    <div class="demo-box">
+        <h3>🚀 10. INICIALIZACIÓN</h3>
+        <h4>Document Ready:</h4>
+        <pre><code>// Forma completa
+$(document).ready(function() {
+    // Tu código aquí
+});
+
+// Forma corta
+$(function() {
+    // Tu código aquí
+});</code></pre>
+    </div>
+
+    <div class="demo-box">
+        <h3>📊 COMPARACIÓN: jQuery vs JavaScript Puro</h3>
+        <table border="1" style="width: 100%; border-collapse: collapse;">
+            <tr>
+                <th>Tarea</th>
+                <th>jQuery</th>
+                <th>JavaScript Puro</th>
+            </tr>
+            <tr>
+                <td>Seleccionar por ID</td>
+                <td><code>$('#id')</code></td>
+                <td><code>document.getElementById('id')</code></td>
+            </tr>
+            <tr>
+                <td>Añadir clase</td>
+                <td><code>$('#id').addClass('clase')</code></td>
+                <td><code>element.classList.add('clase')</code></td>
+            </tr>
+            <tr>
+                <td>Evento click</td>
+                <td><code>$('#id').click(function(){})</code></td>
+                <td><code>element.addEventListener('click', function(){})</code></td>
+            </tr>
+            <tr>
+                <td>AJAX GET</td>
+                <td><code>$.get('url', callback)</code></td>
+                <td><code>fetch('url').then(...)</code></td>
+            </tr>
+        </table>
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            console.log('✅ jQuery cargado y documento listo');
+
+            // 1. SELECTORES
+            $('#btn-selectores').click(function() {
+                $('#resultado-selectores').html(`
+                    <p>Título seleccionado: ${$('#titulo').text()}</p>
+                    <p>Párrafos con clase: ${$('.parrafo').length}</p>
+                    <p>Total de botones: ${$('button').length}</p>
+                `);
+            });
+
+            // 2. MANIPULACIÓN DE CONTENIDO
+            $('#btn-texto').click(function() {
+                $('#texto-demo').text('¡Texto cambiado con .text()!');
+            });
+
+            $('#btn-html').click(function() {
+                $('#texto-demo').html('<strong>¡HTML cambiado con .html()!</strong>');
+            });
+
+            $('#btn-valor').click(function() {
+                const valor = $('#input-demo').val();
+                alert('Valor del input: ' + valor);
+            });
+
+            $('#btn-agregar').click(function() {
+                const numeroItems = $('#lista-demo li').length + 1;
+                $('#lista-demo').append('<li>Item ' + numeroItems + '</li>');
+            });
+
+            $('#btn-eliminar').click(function() {
+                $('#lista-demo li:last').remove();
+            });
+
+            // 3. CLASES Y ESTILOS
+            $('#btn-add-clase').click(function() {
+                $('#elemento-css').addClass('highlight');
+            });
+
+            $('#btn-remove-clase').click(function() {
+                $('#elemento-css').removeClass('highlight');
+            });
+
+            $('#btn-toggle-clase').click(function() {
+                $('#elemento-css').toggleClass('highlight');
+            });
+
+            $('#btn-cambiar-estilo').click(function() {
+                $('#elemento-css').css({
+                    'background-color': 'lightblue',
+                    'border-radius': '10px',
+                    'color': 'darkblue'
+                });
+            });
+
+            // 4. EVENTOS
+            $('#btn-click').click(function() {
+                $('#resultado-eventos').append('<p>¡Botón clickeado!</p>');
+            });
+
+            $('#btn-hover').hover(
+                function() {
+                    $(this).css('background-color', 'yellow');
+                },
+                function() {
+                    $(this).css('background-color', '');
+                }
+            );
+
+            $('#input-eventos').keyup(function() {
+                $('#resultado-eventos').html('<p>Escribiste: ' + $(this).val() + '</p>');
+            });
+
+            $('#form-demo').submit(function(e) {
+                e.preventDefault();
+                $('#resultado-eventos').append('<p>Formulario enviado (prevented)</p>');
+            });
+
+            // 5. ANIMACIONES
+            let visible = true;
+            $('#btn-show-hide').click(function() {
+                if (visible) {
+                    $('#elemento-animacion').hide(500);
+                } else {
+                    $('#elemento-animacion').show(500);
+                }
+                visible = !visible;
+            });
+
+            let faded = false;
+            $('#btn-fade').click(function() {
+                if (faded) {
+                    $('#elemento-animacion').fadeIn(500);
+                } else {
+                    $('#elemento-animacion').fadeOut(500);
+                }
+                faded = !faded;
+            });
+
+            let slided = false;
+            $('#btn-slide').click(function() {
+                if (slided) {
+                    $('#elemento-animacion').slideDown(500);
+                } else {
+                    $('#elemento-animacion').slideUp(500);
+                }
+                slided = !slided;
+            });
+
+            $('#btn-animate').click(function() {
+                $('#elemento-animacion').animate({
+                    width: '200px',
+                    height: '200px',
+                    'background-color': 'red'
+                }, 1000).animate({
+                    width: '100px',
+                    height: '100px',
+                    'background-color': 'blue'
+                }, 1000);
+            });
+
+            // 6. AJAX (simulado)
+            $('#btn-ajax-get').click(function() {
+                $('#resultado-ajax').html('<p>Simulando GET request...</p>');
+                // Simulación de respuesta
+                setTimeout(function() {
+                    $('#resultado-ajax').append('<p class="success">✅ Datos recibidos (simulado)</p>');
+                }, 1000);
+            });
+
+            $('#btn-ajax-post').click(function() {
+                $('#resultado-ajax').html('<p>Simulando POST request...</p>');
+                // Simulación de respuesta
+                setTimeout(function() {
+                    $('#resultado-ajax').append('<p class="success">✅ Datos enviados (simulado)</p>');
+                }, 1000);
+            });
+
+            // 7. NAVEGACIÓN
+            $('#btn-navegacion').click(function() {
+                const padre = $('.activo').parent();
+                const hermanos = $('.activo').siblings();
+                const siguiente = $('.activo').next();
+                
+                $('#resultado-navegacion').html(`
+                    <p>Padre: ${padre.prop('tagName')}</p>
+                    <p>Hermanos: ${hermanos.length}</p>
+                    <p>Siguiente hermano: ${siguiente.text()}</p>
+                `);
+            });
+
+            // 8. ITERACIÓN
+            $('#btn-iterar').click(function() {
+                let resultado = '<p>Iterando elementos:</p><ul>';
+                $('#lista-iteracion li').each(function(index, element) {
+                    resultado += `<li>Índice ${index}: ${$(element).text()}</li>`;
+                });
+                resultado += '</ul>';
+                $('#resultado-iteracion').html(resultado);
+            });
+
+            // 9. UTILIDADES
+            $('#btn-utilidades').click(function() {
+                const array = [1, 2, 3];
+                const numero = "123";
+                const funcion = function() {};
+                
+                $('#resultado-utilidades').html(`
+                    <p>$.isArray([1,2,3]): ${$.isArray(array)}</p>
+                    <p>$.isNumeric("123"): ${$.isNumeric(numero)}</p>
+                    <p>$.isFunction(function(){}): ${$.isFunction(funcion)}</p>
+                `);
+            });
+
+            console.log('🎉 Todos los eventos jQuery configurados');
+        });
+    </script>
+</body>
+</html>

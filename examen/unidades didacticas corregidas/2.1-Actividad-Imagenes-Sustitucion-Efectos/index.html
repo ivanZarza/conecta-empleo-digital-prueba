@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Imágenes de sustitución: JS y CSS (con transiciones)</title>
+  <style>
+    :root { --t: 1s; }
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    h1 { margin-bottom: .5rem; }
+    .row { display: flex; gap: 1rem; align-items: flex-start; }
+    .thumb { width: 100px; height: 100px; display: inline-flex; align-items: center; justify-content: center; }
+    .thumb img { width: 100%; height: auto; display: block; }
+    .side { width: 80px; height: 80px; }
+    .card { border: 1px solid #ddd; border-radius: 10px; padding: 1rem; margin-bottom: 1rem; }
+    .hint { color:#555; font-size:.95rem; }
+    /* --- CSS-only substitution: two layers with opacity transition --- */
+    .stack { position: relative; width: 100px; height: 100px; }
+    .stack.side { width: 80px; height: 80px; }
+    .stack img { position: absolute; inset: 0; width: 100%; height: auto; transition: opacity var(--t) linear, transform var(--t) linear; }
+    .stack img.color { opacity: 0; }
+    .stack:hover img.color { opacity: 1; }
+    .stack:hover img.bw { opacity: 0; }
+
+    /* Transform effects on hover */
+    /* f) Left arrow rotate 20deg */
+    .stack.left:hover img.color { transform: rotate(20deg); }
+    /* g) House scale up 20% */
+    .stack.house:hover img.color { transform: scale(1.2); }
+    /* h) Right arrow rotate 20deg and scale down 20% */
+    .stack.right:hover img.color { transform: rotate(20deg) scale(0.8); }
+
+    /* Basic layout to place images top-left in first row */
+    .grid { display: grid; grid-template-columns: auto; gap: .75rem; }
+  </style>
+</head>
+<body>
+  <h1>Imágenes de sustitución: JavaScript y CSS</h1>
+
+  <section class="card">
+    <h2>a) Activos preparados</h2>
+    <p class="hint">Se han generado SVGs: flecha izquierda/derecha (80×80) y casa (mostrada a 100 px de ancho). También versiones en blanco y negro.</p>
+  </section>
+
+  <section class="card">
+    <h2>b) Colocación inicial (B/N) – parte superior izquierda</h2>
+    <div class="row">
+      <div class="thumb side"><img src="img/arrow_left_bw.svg" alt="Flecha izquierda B/N"></div>
+      <div class="thumb"><img src="img/house_bw.svg" alt="Casa B/N" style="width:100px;"></div>
+      <div class="thumb side"><img src="img/arrow_right_bw.svg" alt="Flecha derecha B/N"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>c) Sustitución con JavaScript (hover → color, mouseout → B/N)</h2>
+    <div class="row">
+      <img class="side" data-bw="img/arrow_left_bw.svg" data-color="img/arrow_left_red.svg" src="img/arrow_left_bw.svg" alt="Flecha izq JS">
+      <img class="" style="width:100px;" data-bw="img/house_bw.svg" data-color="img/house_color.svg" src="img/house_bw.svg" alt="Casa JS">
+      <img class="side" data-bw="img/arrow_right_bw.svg" data-color="img/arrow_right_red.svg" src="img/arrow_right_bw.svg" alt="Flecha der JS">
+    </div>
+    <p class="hint">Al pasar el ratón se sustituye el <code>src</code> por la versión a color; al salir vuelve a B/N.</p>
+  </section>
+
+  <section class="card">
+    <h2>d–h) Sustitución con CSS + transiciones y efectos (1s lineal)</h2>
+    <div class="row">
+      <div class="stack side left" aria-label="Flecha izquierda">
+        <img class="bw" src="img/arrow_left_bw.svg" alt="Flecha izquierda B/N">
+        <img class="color" src="img/arrow_left_red.svg" alt="Flecha izquierda color">
+      </div>
+      <div class="stack house" aria-label="Casa" style="width:100px;height:100px;">
+        <img class="bw" src="img/house_bw.svg" alt="Casa B/N">
+        <img class="color" src="img/house_color.svg" alt="Casa color">
+      </div>
+      <div class="stack side right" aria-label="Flecha derecha">
+        <img class="bw" src="img/arrow_right_bw.svg" alt="Flecha derecha B/N">
+        <img class="color" src="img/arrow_right_red.svg" alt="Flecha derecha color">
+      </div>
+    </div>
+    <p class="hint">La sustitución se realiza superponiendo dos imágenes (B/N y color) y animando la opacidad/transform en <strong>1s lineal</strong>. Además, se aplican transformaciones: rotar/escala según se pide.</p>
+  </section>
+
+  <script>
+    // JS substitution (c): attach listeners to data-bw/data-color images
+    (function(){
+      var imgs = document.querySelectorAll('img[data-bw][data-color]');
+      imgs.forEach(function(img){
+        var bw = img.getAttribute('data-bw');
+        var color = img.getAttribute('data-color');
+        img.addEventListener('mouseenter', function(){ img.src = color; });
+        img.addEventListener('mouseleave', function(){ img.src = bw; });
+        // To ensure smoothness, pre-load color image
+        var pre = new Image(); pre.src = color;
+      });
+    })();
+  </script>
+</body>
+</html>

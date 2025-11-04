@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validacion con jquery</title>
+  
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  
+  <!-- jQuery Validation Plugin -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+  
+  <!-- Mensajes en español -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/localization/messages_es.min.js"></script>
+  
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 500px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+    
+    div {
+      margin-bottom: 15px;
+    }
+    
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    
+    input {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    
+    button {
+      background-color: #007bff;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    
+    /* Estilos para errores */
+    label.error {
+      color: red;
+      font-size: 14px;
+      font-weight: normal;
+      margin-top: 5px;
+    }
+    
+    input.error {
+      border: 2px solid red;
+      background-color: #ffe6e6;
+    }
+    
+    input.valid {
+      border: 2px solid green;
+      background-color: #e6ffe6;
+    }
+    
+    #resultado {
+      margin-top: 20px;
+      padding: 15px;
+      background-color: #d4edda;
+      border: 1px solid #c3e6cb;
+      border-radius: 4px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>🔍 Formulario con jQuery Validation</h1>
+  
+  <form id="mi-formulario">
+    <div>
+      <label for="nombre">Nombre *</label>
+      <input type="text" id="nombre" name="nombre">
+    </div>
+    
+    <div>
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email">
+    </div>
+    
+    <div>
+      <label for="edad">Edad *</label>
+      <input type="number" id="edad" name="edad">
+    </div>
+    
+    <div>
+      <label for="telefono">Teléfono</label>
+      <input type="tel" id="telefono" name="telefono">
+    </div>
+    
+    <button type="submit">Enviar Formulario</button>
+  </form>
+  
+  <div id="resultado"></div>
+
+  <script>
+    $(document).ready(function() {
+      console.log('✅ jQuery Validation cargado');
+      
+      // Configurar validación del formulario
+      $('#mi-formulario').validate({
+        // REGLAS de validación
+        rules: {
+          nombre: {
+            required: true,
+            minlength: 2,
+            maxlength: 50,
+            // Solo letras y espacios
+            pattern: /^[a-zA-ZáéíóúÁÉÍÓÚñÑ\s]+$/
+          },
+          email: {
+            required: true,
+            email: true
+          },
+          edad: {
+            required: true,
+            number: true,
+            min: 18,
+            max: 120
+          },
+          telefono: {
+            digits: true,
+            minlength: 9,
+            maxlength: 15
+          }
+        },
+        
+        // MENSAJES personalizados
+        messages: {
+          nombre: {
+            required: "El nombre es obligatorio",
+            minlength: "Mínimo 2 caracteres",
+            maxlength: "Máximo 50 caracteres",
+            pattern: "Solo letras y espacios permitidos"
+          },
+          email: {
+            required: "El email es obligatorio",
+            email: "Ingrese un email válido (ej: usuario@ejemplo.com)"
+          },
+          edad: {
+            required: "La edad es obligatoria",
+            number: "Solo números permitidos",
+            min: "Debe ser mayor de 18 años",
+            max: "La edad no puede ser mayor a 120 años"
+          },
+          telefono: {
+            digits: "Solo números permitidos",
+            minlength: "Mínimo 9 dígitos",
+            maxlength: "Máximo 15 dígitos"
+          }
+        },
+        
+        // Configuración visual
+        errorElement: 'label',
+        errorClass: 'error',
+        validClass: 'valid',
+        
+        // Función cuando el formulario es VÁLIDO
+        submitHandler: function(form) {
+          console.log('✅ Formulario válido - enviando datos');
+          
+          $('#resultado').html(`
+            <h2>✅ Formulario Enviado Correctamente</h2>
+            <p><strong>Nombre:</strong> ${$('#nombre').val()}</p>
+            <p><strong>Email:</strong> ${$('#email').val()}</p>
+            <p><strong>Edad:</strong> ${$('#edad').val()} años</p>
+            <p><strong>Teléfono:</strong> ${$('#telefono').val() || 'No proporcionado'}</p>
+            <p><em>En un sitio real, estos datos se enviarían al servidor.</em></p>
+          `).fadeIn();
+          
+          // Opcional: Enviar con AJAX real
+          // $(form).ajaxSubmit();
+        },
+        
+        // Función cuando el formulario es INVÁLIDO
+        invalidHandler: function(event, validator) {
+          console.log('❌ Formulario inválido - ' + validator.numberOfInvalids() + ' errores');
+        }
+      });
+      
+      // Validar en tiempo real mientras escribes
+      $('input').on('keyup blur', function() {
+        $(this).valid();
+      });
+      
+      console.log('🎉 Validación configurada correctamente');
+    });
+  </script>
+</body>
+</html>

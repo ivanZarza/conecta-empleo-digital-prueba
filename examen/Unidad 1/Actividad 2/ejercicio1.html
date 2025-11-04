@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ejercicio 1</title>
+</head>
+<body>
+  <script>
+
+    class Alumno {
+      constructor(nombre, edad) {
+        this.nombre = nombre;
+        this.edad = edad;
+        this.matricula = null;
+      }
+
+      matricular (numero) {
+        this.matricula = numero;
+      }
+
+      imprimir() {
+        alert(`El nombre es ${this.nombre}, la edad es ${this.edad} años y la matrícula es ${this.matricula}`);
+      }
+    }
+
+    let alumno1 = new Alumno("Juan Fernandez", 15);
+    alumno1.matricular("27001");
+    alumno1.imprimir();
+
+    let alumno2 = new Alumno("Maria Jimenez", 17);
+    alumno2.matricular("34002");
+    alumno2.imprimir();
+
+    alumno2.imprimiendo();
+
+  </script>
+</body>
+</html>

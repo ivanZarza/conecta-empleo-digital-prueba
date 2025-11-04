@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 3 - Bucles y Operadores de Bits</title>
+</head>
+<body>
+    <h1>Actividad 3: Ejercicios con Bucles y Operadores de Bits</h1>
+
+    <h2>Pregunta 1a: Factorial de 6 usando bucle FOR</h2>
+    <p id="factorial"></p>
+
+    <h2>Pregunta 1b: Múltiplos de 5 hasta 30 usando bucle WHILE</h2>
+    <p id="multiplos"></p>
+
+    <h2>Pregunta 1c: Producto de los 10 primeros impares usando DO...WHILE</h2>
+    <p id="impares"></p>
+
+    <h2>Pregunta 2: Operaciones con desplazamiento de bits</h2>
+    <p id="desplazamiento"></p>
+
+    <script>
+        // Pregunta 1a: Factorial de 6 usando bucle FOR
+        let factorial = 1;
+        let operaciones = "Cálculo del factorial de 6:<br>";
+        
+        for (let i = 6; i >= 1; i--) {
+            operaciones += `${factorial} × ${i} = ${factorial * i}<br>`;
+            factorial = factorial * i;
+        }
+        
+        document.getElementById("factorial").innerHTML = 
+            operaciones + `<strong>El factorial de 6 es: ${factorial}</strong>`;
+
+        // Pregunta 1b: Múltiplos de 5 hasta 30 usando bucle WHILE
+        let numero = 5;
+        let resultadoMultiplos = "Los múltiplos de 5 hasta 30 son:<br>";
+        
+        while (numero <= 30) {
+            resultadoMultiplos += `${numero} es múltiplo de 5<br>`;
+            numero = numero + 5;
+        }
+        
+        document.getElementById("multiplos").innerHTML = resultadoMultiplos;
+
+        // Pregunta 1c: Producto de los 10 primeros impares usando DO...WHILE
+        let impar = 1;
+        let producto = 1;
+        let contador = 0;
+        let calculoImpares = "Producto de los 10 primeros números impares:<br>";
+        
+        do {
+            calculoImpares += `${producto} × ${impar} = ${producto * impar}<br>`;
+            producto = producto * impar;
+            contador++;
+            impar = impar + 2; // Siguiente número impar
+        } while (contador < 10);
+        
+        document.getElementById("impares").innerHTML = 
+            calculoImpares + `<strong>El producto es: ${producto}</strong>`;
+
+        // Pregunta 2: Operaciones con desplazamiento de bits
+        let operacionesBits = "<strong>Operaciones con desplazamiento de bits:</strong><br><br>";
+        
+        // Multiplicación: 30 x 8
+        // 8 es 2^3 → desplazamos a la izquierda 3 bits
+        let resultado1 = 30 << 3;
+        operacionesBits += `Multiplicación: 30 × 8 = 30 << 3 = ${resultado1}<br>`;
+        
+        // Multiplicación: 10 x 2
+        // 2 es 2^1 → desplazamos a la izquierda 1 bit
+        let resultado2 = 10 << 1;
+        operacionesBits += `Multiplicación: 10 × 2 = 10 << 1 = ${resultado2}<br>`;
+        
+        // División: 150 / 16
+        // 16 es 2^4 → desplazamos a la derecha 4 bits
+        let resultado3 = 150 >> 4;
+        operacionesBits += `División: 150 ÷ 16 = 150 >> 4 = ${resultado3}<br>`;
+        
+        // División: 100 / 4
+        // 4 es 2^2 → desplazamos a la derecha 2 bits
+        let resultado4 = 100 >> 2;
+        operacionesBits += `División: 100 ÷ 4 = 100 >> 2 = ${resultado4}<br>`;
+        
+        operacionesBits += "<br><strong>Verificación con operaciones normales:</strong><br>";
+        operacionesBits += `30 × 8 = ${30 * 8}<br>`;
+        operacionesBits += `10 × 2 = ${10 * 2}<br>`;
+        operacionesBits += `150 ÷ 16 = ${Math.floor(150 / 16)}<br>`;
+        operacionesBits += `100 ÷ 4 = ${100 / 4}<br>`;
+        
+        document.getElementById("desplazamiento").innerHTML = operacionesBits;
+    </script>
+</body>
+</html>

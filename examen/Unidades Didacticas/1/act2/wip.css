@@ -1,0 +1,44 @@
+form {
+  width: 100%;
+  height: 100vh;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  display: flex;
+  gap: 10px;
+}
+
+#botones {
+  display: flex;
+  gap: 10px;
+}
+
+#label-mensaje {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+textarea {
+  min-height: 50px;
+  width: 400px;
+  field-sizing: content;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+} 
+
+.no-error {
+  color: green ;
+  font-size: 12px;
+}

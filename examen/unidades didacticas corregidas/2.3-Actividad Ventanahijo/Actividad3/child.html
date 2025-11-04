@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Subventana</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:18px;color:#111;}
+    h2{margin-top:0;}
+    input[type="text"]{width:100%;padding:8px;border-radius:6px;border:1px solid #ccc;box-sizing:border-box;}
+    .row{display:flex;gap:8px;margin-top:10px;}
+    button{padding:8px 12px;border-radius:6px;border:0;background:#2e7d32;color:#fff;cursor:pointer;}
+    .warning{font-size:0.9rem;color:#555;margin-top:10px;}
+  </style>
+</head>
+<body>
+  <h2>Subventana</h2>
+  <p>Escribe un texto y pulsa enviar para mandarlo al padre.</p>
+
+  <input id="txt" type="text" placeholder="Texto para enviar al padre" />
+
+  <div class="row">
+    <button id="sendBtn">Enviar al padre</button>
+    <button id="closeBtn" style="background:#c62828;">Cerrar esta ventana</button>
+  </div>
+
+  <div class="warning">Si el padre se ha cerrado, el mensaje no llegará; abre el padre de nuevo para continuar.</div>
+
+  <script>
+    const sendBtn = document.getElementById('sendBtn');
+    const closeBtn = document.getElementById('closeBtn');
+
+    sendBtn.addEventListener('click', () => {
+      const txt = document.getElementById('txt').value;
+      // Enviar usando postMessage al window.opener (padre)
+      if (window.opener && !window.opener.closed) {
+        window.opener.postMessage({ type:'TO_PARENT', payload: txt }, '*');
+        // opcional feedback
+        alert('Texto enviado al padre.');
+      } else {
+        alert('Ventana padre no disponible.');
+      }
+    });
+
+    closeBtn.addEventListener('click', () => {
+      window.close();
+    });
+
+    // Detectar envío via Enter
+    document.getElementById('txt').addEventListener('keypress', e => {
+      if (e.key === 'Enter') sendBtn.click();
+    });
+  </script>
+</body>
+</html>

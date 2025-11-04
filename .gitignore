@@ -1,0 +1,40 @@
+primera evaluacion/
+segunda evaluacion/
+tercera evaluacion/
+
+# ================================
+# ARCHIVOS GRANDES (>50MB)
+# ================================
+
+# Documentos PDF grandes
+*.pdf
+segunda evaluacion/documentos/
+documentos/
+
+# Archivos ZIP grandes  
+*.zip
+segunda evaluacion/documentos/zips/
+zips/
+
+# Otros archivos grandes
+*.rar
+*.7z
+*.tar.gz
+*.iso
+
+# ================================
+# ARCHIVOS TEMPORALES
+# ================================
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~

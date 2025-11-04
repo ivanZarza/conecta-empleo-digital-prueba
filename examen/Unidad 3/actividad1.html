@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conceptos JavaScript</title>
+</head>
+<body>
+    <h1>Conceptos de JavaScript</h1>
+
+    <h2>a. Variables locales vs globales</h2>
+    <p><strong>Variable Global:</strong> Se declara fuera de funciones, accesible desde cualquier parte.</p>
+    <p><strong>Variable Local:</strong> Se declara dentro de funciones, solo accesible ahí.</p>
+
+    <h2>b. Bucles en JavaScript</h2>
+    <p><strong>for:</strong> Para repetir un número específico de veces</p>
+    <p><strong>while:</strong> Repite mientras una condición sea verdadera</p>
+    <p><strong>do-while:</strong> Se ejecuta al menos una vez, luego verifica condición</p>
+    <p><strong>for...in:</strong> Para iterar sobre propiedades de objetos</p>
+    <p><strong>for...of:</strong> Para iterar sobre elementos de arrays</p>
+
+    <h2>c. Inicializar variables</h2>
+    <p>Significa darle un valor inicial. Es obligatorio para <strong>const</strong>, opcional para <strong>let</strong>.</p>
+
+    <h2>d. Tipos de datos en JavaScript</h2>
+    <p>Hay 8 tipos básicos en JavaScript:</p>
+    
+    <h3>Siete tipos de datos primitivos:</h3>
+    <p><strong>number:</strong> para números de cualquier tipo: enteros o de punto flotante (42, 3.14)</p>
+    <p><strong>bigint:</strong> para números enteros de longitud arbitraria</p>
+    <p><strong>string:</strong> para cadenas de texto ("Hola", 'Mundo')</p>
+    <p><strong>boolean:</strong> para verdadero y falso (true/false)</p>
+    <p><strong>null:</strong> para valores desconocidos – tiene un solo valor: null</p>
+    <p><strong>undefined:</strong> para valores no asignados – tiene un único valor: undefined</p>
+    <p><strong>symbol:</strong> para identificadores únicos</p>
+    
+    <h3>Un tipo de dato no primitivo:</h3>
+    <p><strong>object:</strong> para estructuras de datos complejas ({nombre: "Juan"})</p>
+    <p><strong>array:</strong> es un tipo especial de object para listas ordenadas ([1, 2, 3])</p>
+    
+    <p><strong>Operador typeof:</strong> nos permite ver qué tipo está almacenado en una variable</p>
+    <p>Dos formas: typeof x o typeof(x). Devuelve una cadena con el nombre del tipo.</p>
+    <p><strong>Nota:</strong> Para null devuelve "object" - esto es un error en el lenguaje.</p>
+
+    <h2>e. Operadores en JavaScript</h2>
+    
+    <h3>Operadores Aritméticos:</h3>
+    <p><strong>+</strong> Suma</p>
+    <p><strong>-</strong> Resta</p>
+    <p><strong>*</strong> Multiplicación</p>
+    <p><strong>**</strong> Exponenciación</p>
+    <p><strong>/</strong> División</p>
+    <p><strong>%</strong> Módulo (resto de división)</p>
+    <p><strong>++</strong> Incremento</p>
+    <p><strong>--</strong> Decremento</p>
+    
+    <h3>Operadores de Asignación:</h3>
+    <p><strong>=</strong> Asignación</p>
+    <p><strong>+=</strong> Suma y asigna</p>
+    <p><strong>-=</strong> Resta y asigna</p>
+    <p><strong>*=</strong> Multiplica y asigna</p>
+    <p><strong>/=</strong> Divide y asigna</p>
+    <p><strong>%=</strong> Módulo y asigna</p>
+    
+    <h3>Operadores de Comparación:</h3>
+    <p><strong>==</strong> Igual a</p>
+    <p><strong>===</strong> Igual valor e igual tipo</p>
+    <p><strong>!=</strong> No igual</p>
+    <p><strong>!==</strong> No igual valor o no igual tipo</p>
+    <p><strong>></strong> Mayor que</p>
+    <p><strong><</strong> Menor que</p>
+    <p><strong>>=</strong> Mayor o igual que</p>
+    <p><strong><=</strong> Menor o igual que</p>
+    
+    <h3>Operadores Lógicos:</h3>
+    <p><strong>&&</strong> AND lógico</p>
+    <p><strong>||</strong> OR lógico</p>
+    <p><strong>!</strong> NOT lógico</p>
+    
+    <h3>Concatenación de Strings:</h3>
+    <p>El operador <strong>+</strong> también se usa para concatenar strings: "Hola" + " " + "Mundo"</p>
+    <p>Sumando número + string = string: 5 + "5" = "55"</p>
+</body>
+</html>
