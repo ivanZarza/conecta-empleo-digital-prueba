@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 3 - Fecha y Hora</title>
+</head>
+<body>
+    <h1>Ejercicio de Fecha y Hora con JavaScript</h1>
+    
+    <h2>Apartado c: Métodos para escribir en la página web</h2>
+    <p><strong>Respuesta:</strong> Cuando el ejercicio dice "escribir directamente en la página web" se refiere a <code>document.write("Hola")</code> porque este método inserta texto directamente en el documento HTML.</p>
+    
+    <h3>Ejemplo de document.write():</h3>
+    <p>El siguiente script usa document.write para escribir directamente en la página:</p>
+    
+    <script>
+        document.write("<p style='color: blue; font-weight: bold;'>Este texto fue escrito con document.write()</p>");
+    </script>
+    
+    
+    <!-- Apartado b: Mostrar hora de carga -->
+    <p id="horaCarga"></p>
+    
+    <!-- Apartado e y g: Botones -->
+    <button onclick="escribirDespedida()">Salir</button>
+    <button onclick="mostrarHoraActual()">¿Qué hora es?</button>
+    
+    <!-- Apartado d: Elemento para mostrar despedida -->
+    <p id="despedida"></p>
+
+    <script>
+        // Apartado b: Mostrar hora cuando se carga la página
+        let ahora = new Date();
+        let horas = ahora.getHours();
+        let minutos = ahora.getMinutes();
+        document.getElementById("horaCarga").innerHTML = 
+            "La página web se ha cargado a las " + horas + " horas y " + minutos + " minutos.";
+
+        // Apartado d: Función para escribir despedida
+        function escribirDespedida() {
+            document.getElementById("despedida").innerHTML = "Hasta la próxima visitante";
+        }
+
+        // Apartado f: Función para mostrar hora actual en alert
+        function mostrarHoraActual() {
+            let ahora = new Date();
+            let horas = ahora.getHours();
+            let minutos = ahora.getMinutes();
+            alert("Son las " + horas + " horas y " + minutos + " minutos.");
+        }
+    </script>
+</body>
+</html>

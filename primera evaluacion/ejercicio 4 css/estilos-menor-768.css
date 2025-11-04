@@ -1,0 +1,58 @@
+/*
+  Hoja de estilos para pantallas de 768px o menos
+  - Aplica un diseño vertical con cajas de 40% de ancho
+  - Caja izquierda: altura 100px, fondo azul
+  - Caja derecha: altura 200px, fondo rosa
+  - Probar en varios navegadores y dispositivos
+*/
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.caja {
+  width: 40%;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+.caja-izquierda {
+  background: #4a90e2;
+  height: 100px;
+  width: 100%;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1em;
+}
+.caja-derecha {
+  background: #e94e77;
+  height: 200px;
+  width: 100%;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1em;
+}
+footer {
+  background: #000;
+  color: #fff;
+  padding: 16px 0;
+  text-align: center;
+  font-size: 1em;
+  margin-top: auto;
+  width: 100%;
+}
+.footer-contenido {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}

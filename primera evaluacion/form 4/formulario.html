@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de derechos - Transformación de papel a web</title>
+  <link rel="stylesheet" href="formulario.css">
+</head>
+<body>
+  <h1>Formulario de derechos</h1>
+  <form action="#" method="post" autocomplete="off">
+    <fieldset>
+      <legend>Datos personales</legend>
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre"><br><br>
+      <label for="dni">DNI:</label>
+      <input type="text" id="dni" name="dni"><br><br>
+      <label for="calle">Calle:</label>
+      <input type="text" id="calle" name="calle"><br><br>
+      <label for="localidad">Localidad:</label>
+      <input type="text" id="localidad" name="localidad"><br><br>
+      <label for="cp">Código Postal:</label>
+      <input type="text" id="cp" name="cp"><br><br>
+      <label for="provincia">Provincia:</label>
+      <input type="text" id="provincia" name="provincia"><br><br>
+      <label for="telefono">Teléfono*:</label>
+      <input type="tel" id="telefono" name="telefono" required><br><br>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email"><br><br>
+    </fieldset>
+    <fieldset>
+      <legend>Derechos a ejecutar</legend>
+      <p>Solicita marque el derecho que desea ejecutar (selección múltiple):</p>
+      <label><input type="checkbox" name="derechos" value="acceso"> Ejecutar el derecho a acceso a sus datos de carácter personal</label><br>
+      <label style="margin-left:2em;"><input type="checkbox" name="derechos" value="remitir-direccion"> 1a solicitando que se le remita dicha información a su dirección</label><br>
+      <label style="margin-left:2em;"><input type="checkbox" name="derechos" value="remitir-email"> 1b solicitando que se le remita dicha información a su correo personal</label><br>
+      <label><input type="checkbox" name="derechos" value="rectificacion"> <span style="color:blue;">Ejecutar el derecho de Ratificación</span> de los siguientes datos de carácter personal en el sentido que se indica a continuación:</label><br>
+      <textarea name="rectificacion" rows="4" cols="50" placeholder="Indique aquí los datos a rectificar y el sentido de la rectificación..."></textarea>
+    </fieldset>
+    <br>
+    <input type="submit" value="Enviar">
+    <input type="reset" value="Borrar">
+  </form>
+</body>
+</html>

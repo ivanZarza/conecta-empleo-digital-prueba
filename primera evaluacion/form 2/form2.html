@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Encuesta web</title>
+  <link rel="stylesheet" href="form2.css">
+</head>
+<body>
+  <h1>Encuesta web</h1>
+  <form action="enviado.html" method="post" target="_blank" autocomplete="off">
+    <fieldset>
+      <legend>Datos Personales</legend>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" autocomplete="off"><br><br>
+      <label for="apellidos">Apellidos:</label>
+      <input type="text" id="apellidos" name="apellidos" autocomplete="off"><br><br>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required><br><br>
+    </fieldset>
+    <fieldset>
+      <legend>Encuesta</legend>
+      <p>¿Qué puntuación darías a esta página?</p>
+      <label><input type="radio" name="puntuacion" value="1"> 1</label>
+      <label><input type="radio" name="puntuacion" value="2"> 2</label>
+      <label><input type="radio" name="puntuacion" value="3"> 3</label>
+      <label><input type="radio" name="puntuacion" value="4"> 4</label>
+      <label><input type="radio" name="puntuacion" value="5"> 5</label>
+      <p>¿Qué apartados te gustaría añadir a esta página?</p>
+      <label><input type="checkbox" name="apartados" value="Blog"> Blog</label>
+      <label><input type="checkbox" name="apartados" value="Fotos"> Fotos</label>
+      <label><input type="checkbox" name="apartados" value="Redes Sociales"> Redes Sociales</label>
+      <label><input type="checkbox" name="apartados" value="Música"> Música</label>
+      <label><input type="checkbox" name="apartados" value="Noticias"> Noticias</label>
+    </fieldset>
+    <br>
+    <input type="submit" value="Enviar">
+    <input type="reset" value="Borrar">
+  </form>
+</body>
+</html>

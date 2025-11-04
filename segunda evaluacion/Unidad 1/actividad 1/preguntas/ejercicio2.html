@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 2 - Número Par o Impar</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      line-height: 1.6;
+    }
+    
+    .ordinograma {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+      margin: 20px 0;
+      padding: 20px;
+      background: #f9f9f9;
+      border-radius: 10px;
+    }
+    
+    .inicio-fin {
+      background: #4CAF50;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 50px;
+      text-align: center;
+      min-width: 120px;
+    }
+    
+    .proceso {
+      background: #2196F3;
+      color: white;
+      padding: 10px 20px;
+      text-align: center;
+      min-width: 150px;
+    }
+    
+    .decision {
+      background: #FF9800;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      transform: rotate(45deg);
+      width: 120px;
+      height: 120px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 20px 0;
+    }
+    
+    .decision-text {
+      transform: rotate(-45deg);
+      font-size: 11px;
+      line-height: 1.2;
+    }
+    
+    .entrada-salida {
+      background: #9C27B0;
+      color: white;
+      padding: 10px 20px;
+      text-align: center;
+      transform: skew(-20deg);
+      min-width: 150px;
+    }
+    
+    .entrada-salida-text {
+      transform: skew(20deg);
+    }
+    
+    .flecha {
+      font-size: 24px;
+      color: #333;
+      margin: 5px 0;
+    }
+    
+    .rama {
+      display: flex;
+      justify-content: space-around;
+      width: 100%;
+      max-width: 500px;
+      gap: 40px;
+    }
+    
+    .rama-izq, .rama-der {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    .etiqueta {
+      background: #FFC107;
+      padding: 5px 15px;
+      border-radius: 15px;
+      font-size: 14px;
+      font-weight: bold;
+      margin: 5px;
+    }
+    
+    .pseudocodigo {
+      background: #f4f4f4;
+      padding: 20px;
+      border-radius: 10px;
+      font-family: 'Courier New', monospace;
+      margin: 20px 0;
+      border-left: 4px solid #2196F3;
+    }
+    
+    .respuesta {
+      background: #e8f5e8;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 20px 0;
+      border-left: 4px solid #4CAF50;
+    }
+  </style>
+</head>
+<body>
+  <h1>Ejercicio 2: Determinar si un número es par o impar</h1>
+
+  <h2>a) Ordinograma</h2>
+  <div class="ordinograma">
+    <!-- Inicio -->
+    <div class="inicio-fin">INICIO</div>
+    <div class="flecha">↓</div>
+    
+    <!-- Entrada de datos -->
+    <div class="entrada-salida">
+      <div class="entrada-salida-text">Leer num</div>
+    </div>
+    <div class="flecha">↓</div>
+    
+    <!-- Decisión: ¿num % 2 = 0? -->
+    <div class="decision">
+      <div class="decision-text">¿num % 2 = 0?</div>
+    </div>
+    
+    <!-- Ramas de decisión -->
+    <div class="rama">
+      <!-- Rama SÍ (izquierda) -->
+      <div class="rama-izq">
+        <div class="etiqueta">SÍ</div>     <!-- Etiqueta, no cuadrado -->
+        <div class="flecha">↓</div>
+        
+        <!-- Salida: Es par -->
+        <div class="entrada-salida">
+          <div class="entrada-salida-text">Escribir "Es un número par"</div>
+        </div>
+      </div>
+      
+      <!-- Rama NO/SINO (derecha) -->
+      <div class="rama-der">
+        <div class="etiqueta">NO (SINO)</div>  <!-- Etiqueta, no cuadrado -->
+        <div class="flecha">↓</div>
+        
+        <!-- Salida: Es impar -->
+        <div class="entrada-salida">
+          <div class="entrada-salida-text">Escribir "Es un número impar"</div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Convergencia -->
+    <div class="flecha">↓</div>
+    
+    <!-- Fin -->
+    <div class="inicio-fin">FIN</div>
+  </div>
+
+  <h2>b) Pseudocódigo completo</h2>
+  <div class="pseudocodigo">
+  <dl>
+    <dt><strong>Algoritmo:</strong></dt>
+    <dd>Es_Par_Impar</dd>
+    
+    <dt><strong>Variables:</strong></dt>
+    <dd>num: ENTERO</dd>
+    
+    <dt><strong>INICIO</strong></dt>
+    <dd></dd>
+    
+    <dt><strong>Paso 1:</strong></dt>
+    <dd>Leer (num)</dd>
+    
+    <dt><strong>Paso 2:</strong></dt>
+    <dd>Si (num % 2 = 0) entonces</dd>
+    
+    <dt><strong>Paso 3a:</strong></dt>
+    <dd>&nbsp;&nbsp;&nbsp;&nbsp;Escribir "Es un número par"</dd>
+    
+    <dt><strong>Paso 3b:</strong></dt>
+    <dd>Sino</dd>
+    
+    <dt><strong>Paso 4:</strong></dt>
+    <dd>&nbsp;&nbsp;&nbsp;&nbsp;Escribir "Es un número impar"</dd>
+    
+    <dt><strong>Paso 5:</strong></dt>
+    <dd>Fin Si</dd>
+    
+    <dt><strong>FIN</strong></dt>
+    <dd></dd>
+  </dl>
+</div>
+
+  <h2>c) Tipo de estructura utilizada</h2>
+  <div class="respuesta">
+    <h3>Respuesta:</h3>
+    
+    <dl>
+      <dt><strong>Tipo de estructura:</strong></dt>
+      <dd>ALTERNATIVA (condicional)</dd>
+      
+      <dt><strong>Estructura específica:</strong></dt>
+      <dd>SI...ENTONCES...SINO (alternativa doble)</dd>
+      
+      <dt><strong>¿Por qué se utiliza esta estructura?</strong></dt>
+      <dd>
+        <ul>
+          <li>Hay que tomar una decisión entre dos opciones mutuamente excluyentes (par o impar)</li>
+          <li>Se evalúa una condición: verificar si el resto de la división entre 2 es igual a 0</li>
+          <li>Existen dos caminos posibles según el resultado de la condición</li>
+          <li>No es secuencial: no se ejecutan todas las instrucciones en orden</li>
+          <li>No es repetitiva: no se repite ninguna instrucción</li>
+        </ul>
+      </dd>
+      
+      <dt><strong>¿Por qué NO es secuencial?</strong></dt>
+      <dd>Porque no se ejecutan todas las instrucciones una tras otra, sino que se elige un camino u otro</dd>
+      
+      <dt><strong>¿Por qué NO es repetitiva?</strong></dt>
+      <dd>Porque no hay bucles ni instrucciones que se repitan (PARA, MIENTRAS, HASTA)</dd>
+      
+      <dt><strong>Funcionamiento:</strong></dt>
+      <dd>El programa evalúa la condición (num % 2 = 0) y ejecuta solo una de las dos ramas posibles</dd>
+    </dl>
+  </div>
+
+  <h2>Explicación del algoritmo:</h2>
+  <ol>
+    <li><strong>Entrada:</strong> Se lee un número entero mayor que cero</li>
+    <li><strong>Proceso:</strong> Se calcula el resto de dividir el número entre 2 (operación módulo %)</li>
+    <li><strong>Decisión:</strong> Si el resto es 0, el número es par; si no, es impar</li>
+    <li><strong>Salida:</strong> Se muestra el resultado correspondiente</li>
+  </ol>
+</body>
+</html>

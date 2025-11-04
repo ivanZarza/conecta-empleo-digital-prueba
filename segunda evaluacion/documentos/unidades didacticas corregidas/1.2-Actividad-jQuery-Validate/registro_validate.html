@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verificación de registro – jQuery Validate</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    form { max-width: 520px; border: 1px solid #ddd; border-radius: 10px; padding: 1rem; box-shadow: 0 2px 8px rgba(0,0,0,.05); }
+    .row { display: grid; grid-template-columns: 160px 1fr; gap: .5rem 1rem; align-items: center; margin-bottom: .6rem; }
+    input { padding: .45rem .6rem; border: 1px solid #bbb; border-radius: 6px; font-size: 1rem; }
+    .actions { display: flex; gap: .5rem; margin-top: .75rem; }
+    button { padding: .6rem 1rem; border-radius: 8px; border: 1px solid #bbb; background: #f6f6f6; cursor: pointer; }
+    button:hover { background: #eee; }
+    label.error { color: #c62828; font-size: .9rem; margin-top: .2rem; }
+    input.error { border-color: #c62828; background: #fff6f6; }
+  </style>
+
+  <!-- jQuery y jQuery Validate -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/localization/messages_es.min.js"></script>
+</head>
+<body>
+  <h1>Registro (verificación de contraseña)</h1>
+  <form id="registro" novalidate>
+    <div class="row">
+      <label for="reg_email">Email</label>
+      <div>
+        <input id="reg_email" name="reg_email" type="email" placeholder="nombre@dominio.com">
+      </div>
+    </div>
+    <div class="row">
+      <label for="password">Password</label>
+      <div>
+        <input id="password" name="password" type="password" placeholder="6–10 caracteres">
+      </div>
+    </div>
+    <div class="row">
+      <label for="password2">Repetir password</label>
+      <div>
+        <input id="password2" name="password2" type="password" placeholder="Repite el password">
+      </div>
+    </div>
+
+    <div class="actions">
+      <button type="submit">Registrarse</button>
+      <button type="reset">Borrar</button>
+    </div>
+  </form>
+
+  <script>
+    $("#registro").validate({
+      errorElement: "label",
+      rules: {
+        reg_email: {
+          required: true,
+          email: true
+        },
+        password: {
+          required: true,
+          minlength: 6,
+          maxlength: 10
+        },
+        password2: {
+          required: true,
+          equalTo: "#password"
+        }
+      },
+      messages: {
+        reg_email: {
+          required: "El email es obligatorio",
+          email: "Introduce un email válido"
+        },
+        password: {
+          required: "El password es obligatorio",
+          minlength: "Mínimo 6 caracteres",
+          maxlength: "Máximo 10 caracteres"
+        },
+        password2: {
+          required: "Repite el password",
+          equalTo: "Las contraseñas no coinciden"
+        }
+      },
+      submitHandler: function(form){
+        alert("Registro válido (demo). ¡Contraseñas coinciden!");
+        form.reset();
+      }
+    });
+  </script>
+</body>
+</html>

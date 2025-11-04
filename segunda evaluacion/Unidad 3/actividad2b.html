@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 2b Unidad 3</title>
+</head>
+
+<body>
+
+  <input type="number" id="numero1" placeholder="Primero número">
+  <br><br>
+  <input type="number" id="numero2" placeholder="Segundo número">
+  <br><br>
+  <button id="mayor">Calcular Mayor</button>
+  <h2 id="resultado"></h2>
+
+  <script>
+    document.getElementById("mayor").onclick = function () {
+      let num1 = parseFloat(document.getElementById("numero1").value);
+      let num2 = parseFloat(document.getElementById("numero2").value);
+      let resultado;
+
+      if (isNaN(num1) || isNaN(num2)) {
+        resultado = "Por favor, introduce ambos números válidos.";
+      } else {
+
+        if (num1 > num2) {
+          resultado = `El mayor es: ${num1}`;
+        } else if (num2 > num1) {
+          resultado = `El mayor es: ${num2}`;
+        } else {
+          resultado = "Ambos números son iguales.";
+        }
+      }
+      document.getElementById("resultado").innerText = resultado;
+    };
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,70 @@
+body {
+  background: #f9f9f9;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+h1 {
+  text-align: center;
+  margin-top: 32px;
+}
+form {
+  background: #fff;
+  max-width: 600px;
+  margin: 32px auto;
+  padding: 24px 32px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+fieldset {
+  border: 2px solid #4a90e2;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  padding: 16px 18px;
+}
+legend {
+  font-weight: bold;
+  color: #4a90e2;
+}
+label {
+  margin-bottom: 6px;
+  font-weight: 500;
+  display: block;
+}
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+select {
+  width: 60%;
+  padding: 6px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+input[type="submit"],
+input[type="reset"] {
+  background: #4a90e2;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1em;
+  margin-right: 10px;
+  transition: background 0.2s;
+}
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+  background: #357ab8;
+}
+textarea {
+  width: 90%;
+  min-height: 60px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  padding: 8px;
+  margin-top: 8px;
+}
+span[style*="color:blue"] {
+  font-weight: bold;
+}

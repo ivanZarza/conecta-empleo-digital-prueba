@@ -1,0 +1,9 @@
+a. Reset CSS:
+- Descargué y enlacé el archivo reset.css antes de mi hoja de estilos principal.
+- El resultado es que todos los márgenes y paddings por defecto desaparecen, la página se ve más "cruda" y uniforme.
+- Los estilos personalizados se aplican sin interferencias de los estilos por defecto del navegador.
+
+b. Normalize.css:
+- Quité el enlace a reset.css y enlacé normalize.css antes de mi hoja de estilos principal.
+- El resultado es que la apariencia es más parecida a la original, pero ahora los estilos por defecto están "normalizados" entre navegadores.
+- La visualización es más consistente y profesional, manteniendo algunos márgenes y estilos útiles.

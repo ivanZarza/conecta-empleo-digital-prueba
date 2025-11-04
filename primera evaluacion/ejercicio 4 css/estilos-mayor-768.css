@@ -1,0 +1,58 @@
+/*
+  Hoja de estilos para pantallas mayores a 768px
+  - Aplica un diseño horizontal con cajas de 80% de ancho
+  - Caja izquierda: altura 100px, fondo azul
+  - Caja derecha: altura 200px, fondo rosa
+  - Probar en varios navegadores y dispositivos
+*/
+
+/* Estilos para pantallas mayores a 768px */
+body{
+  margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: turquoise;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.caja {
+  width: 80%;
+  margin: 20px auto;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.caja-izquierda {
+  background: #4a90e2;
+  height: 100px;
+  flex: 1;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2em;
+}
+
+.caja-derecha {
+  background: #e94e77;
+  height: 200px;
+  flex: 1;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2em;
+}
+
+footer {
+  background: #000;
+  color: #fff;
+  padding: 16px 0;
+  text-align: center;
+  font-size: 1em;
+  margin-top: auto;
+  width: 100%;
+}

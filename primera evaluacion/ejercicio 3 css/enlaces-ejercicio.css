@@ -1,0 +1,18 @@
+a:link {
+  color: yellow;
+  background: blue;
+  text-decoration: underline;
+}
+a:visited {
+  color: red;
+  background: white;
+}
+a:hover {
+  color: black;
+  background: yellow;
+  font-weight: bold;
+}
+a:active {
+  color: yellow;
+  background: navy;
+}

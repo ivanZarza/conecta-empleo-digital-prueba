@@ -1,0 +1,102 @@
+<!-- Código original de ejemplo: -->
+
+<!DOCTYPEhtml>
+
+<htmllang="es">
+
+<head>
+
+      <meta charset="UTF-8">
+
+      <title>Estilos CSS</title>
+
+</head>
+
+<body>
+
+      <h1 style="font-size:50px; color:blue; font-family:Verdana">Titular de la página</font></h1>
+
+      <h2 style="font-size:30px; color:red; font-family:Arial">Subtítulo de la página</h2>
+
+      <p style="font-size:20px; color:yellow; font-family:Arial; background: black">Un párrafo de textocomootrocualquiera.</p></body>
+
+</html>
+
+a. Reglas CSS incrustadas:
+
+En este ejemplo, los estilos están definidos directamente dentro del atributo style de cada etiqueta HTML. Esto se llama "estilo en línea" y permite aplicar estilos específicos a un solo elemento. Por ejemplo:
+
+<h1 style="font-size:50px; color:blue; font-family:Verdana">Titular de la página</h1>
+
+Aquí, el atributo style contiene todas las reglas CSS que afectan solo a ese h1. Aunque es útil para cambios rápidos o estilos únicos, no es recomendable para proyectos grandes porque dificulta el mantenimiento y la reutilización de estilos.
+
+
+b. Archivo CSS independiente y HTML enlazado:
+
+Archivo styles.css:
+
+h1 {
+  font-size: 50px;
+  color: blue;
+  font-family: Verdana;
+}
+h2 {
+  font-size: 30px;
+  color: red;
+  font-family: Arial;
+}
+p {
+  font-size: 20px;
+  color: yellow;
+  font-family: Arial;
+  background: black;
+}
+
+HTML enlazado:
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Estilos CSS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Titular de la página</h1>
+  <h2>Subtítulo de la página</h2>
+  <p>Un párrafo de texto como otro cualquiera.</p>
+</body>
+</html>
+
+c. Ventajas de usar hojas de estilo:
+- Separan contenido y presentación, facilitando el mantenimiento.
+- Permiten reutilizar estilos en varias páginas.
+- Mejoran la accesibilidad y la usabilidad.
+- Facilitan cambios globales de diseño.
+- Reducen la redundancia y el tamaño del código HTML.
+
+d. Formas de utilizar hojas de estilo:
+- En línea: usando el atributo style en una etiqueta HTML.
+- Incrustadas: dentro de la etiqueta <style> en el <head> del HTML.
+- Externas: en un archivo .css independiente enlazado con <link>.
+
+e. Partes y sintaxis de una hoja de estilos:
+- Selector: indica a qué elementos HTML se aplica la regla (ejemplo: h1).
+- Declaración: conjunto de propiedades y valores entre llaves.
+- Propiedad: característica a definir (ejemplo: color).
+- Valor: asignación a la propiedad (ejemplo: blue).
+
+Ejemplo:
+
+selector {
+  propiedad: valor;
+  propiedad2: valor2;
+}
+
+Ejemplo real:
+
+p {
+  color: red;
+  font-size: 16px;
+}
+

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 4 - Scripts y Operaciones</title>
+    
+    <script>
+        // Apartado b: Script inmediato que se ejecuta al cargar la página
+        alert("¡Esta página se ha cargado correctamente!");
+        
+        // Apartado c: Variables globales inicializadas en 0
+        let numero1 = 0;
+        let numero2 = 0;
+        
+        // Función para pedir el primer número
+        function pedirNumero1() {
+            numero1 = parseInt(prompt("Escribe el primer número"));
+            // Verificar si el usuario canceló o no introdujo un número válido
+            if (isNaN(numero1)) {
+                numero1 = 0;
+                alert("No se introdujo un número válido. Se asignó 0.");
+            } else {
+                alert("Primer número guardado: " + numero1);
+            }
+        }
+        
+        // Función para pedir el segundo número
+        function pedirNumero2() {
+            numero2 = parseInt(prompt("Escribe el segundo número"));
+            // Verificar si el usuario canceló o no introdujo un número válido
+            if (isNaN(numero2)) {
+                numero2 = 0;
+                alert("No se introdujo un número válido. Se asignó 0.");
+            } else {
+                alert("Segundo número guardado: " + numero2);
+            }
+        }
+        
+        // Apartado d: Función para mostrar el resultado
+        function mostrarResultado() {
+            let resultado = numero1 + numero2;
+            
+            // Mostrar resultado tanto en alert como en la página
+            alert("El resultado de la suma es: " + resultado);
+            document.getElementById("resultado").innerHTML = 
+                "<strong>Cálculo: " + numero1 + " + " + numero2 + " = " + resultado + "</strong>";
+        }
+    </script>
+</head>
+<body>
+    <h1>Ejercicio de Scripts Inmediatos y Funciones</h1>
+    
+    <h2>Apartado a: Tipos de scripts</h2>
+    <div style="background: #f0f0f0; padding: 15px; margin: 10px 0; border-radius: 5px;">
+        <h3>Script Inmediato:</h3>
+        <p>Se ejecuta inmediatamente cuando el navegador lo encuentra mientras parsea el HTML. Bloquea la carga del resto de la página hasta completarse.</p>
+        
+        <h3>Script Diferido (defer):</h3>
+        <p>Se descarga en paralelo pero se ejecuta después de que el HTML esté completamente parseado. Los scripts defer mantienen su orden de ejecución.</p>
+        
+        <h3>Script Híbrido (async):</h3>
+        <p>Se descarga en paralelo y se ejecuta tan pronto como esté listo, sin esperar al resto del HTML. No garantiza el orden de ejecución.</p>
+    </div>
+
+    <h2>Apartado b: Script inmediato</h2>
+    <p>El script en el head se ejecuta automáticamente al cargar la página (antes del body).</p>
+
+    <h2>Apartado c: Introducir números</h2>
+    <button onclick="pedirNumero1()">Introducir primer número</button>
+    <button onclick="pedirNumero2()">Introducir segundo número</button>
+    
+    <h2>Apartado d: Mostrar resultado</h2>
+    <button onclick="mostrarResultado()">Calcular suma</button>
+    
+    <p id="resultado"></p>
+</body>
+</html>

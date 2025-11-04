@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Validación de formulario (JS)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    form { max-width: 680px; border: 1px solid #ddd; border-radius: 10px; padding: 1rem; box-shadow: 0 2px 8px rgba(0,0,0,.05); }
+    .row { display: grid; grid-template-columns: 160px 1fr; gap: .5rem 1rem; align-items: center; margin-bottom: .6rem; }
+    label { color: #333; }
+    input[type="text"], input[type="number"], input[type="email"], select, textarea {
+      padding: .45rem .6rem; border: 1px solid #bbb; border-radius: 6px; font-size: 1rem;
+    }
+    textarea { min-height: 120px; resize: vertical; }
+    .actions { display: flex; gap: .5rem; margin-top: .75rem; }
+    button { padding: .6rem 1rem; border-radius: 8px; border: 1px solid #bbb; background: #f6f6f6; cursor: pointer; }
+    button:hover { background: #eee; }
+    .help { color: #555; font-size: .95rem; margin-top: .25rem; }
+    .counter { font-size: .9rem; color: #666; text-align: right; }
+  </style>
+</head>
+<body>
+  <h1>Validación en el lado del cliente (JavaScript)</h1>
+
+  <form id="form-contacto" novalidate>
+    <div class="row">
+      <label for="nombre">Nombre</label>
+      <input id="nombre" name="nombre" type="text" placeholder="Tu nombre">
+    </div>
+
+    <div class="row">
+      <label for="edad">Edad</label>
+      <input id="edad" name="edad" type="number" min="0" max="120" step="1" placeholder="0–120">
+    </div>
+
+    <div class="row">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="nombre@dominio.com">
+    </div>
+
+    <div class="row">
+      <label for="sexo">Sexo</label>
+      <select id="sexo" name="sexo">
+        <option value="">Selecciona…</option>
+        <option value="masculino">Masculino</option>
+        <option value="femenino">Femenino</option>
+      </select>
+    </div>
+
+    <div class="row" style="grid-template-columns: 160px 1fr;">
+      <label for="mensaje">Mensaje</label>
+      <div>
+        <textarea id="mensaje" name="mensaje" maxlength="255" placeholder="Escribe tu mensaje (máx. 255 caracteres)"></textarea>
+        <div class="counter"><span id="cont">0</span>/255</div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button type="submit" id="btn-enviar">Enviar</button>
+      <button type="reset">Borrar</button>
+    </div>
+
+    <p class="help">Al pulsar “Enviar”, se ejecuta la función <code>validarFormulario()</code> del archivo externo <code>validar.js</code>.</p>
+  </form>
+
+  <script src="validar.js"></script>
+</body>
+</html>

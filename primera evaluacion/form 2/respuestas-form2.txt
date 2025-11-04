@@ -1,0 +1,7 @@
+l. Describa las etiquetas y atributos que aparecen en un formulario, ¿deben estar ordenadas de alguna forma las etiquetas y atributos? ¿Qué atributo debe aparecer obligatoriamente en un formulario para que éste sea funcional?
+
+- Etiquetas principales: <form>, <fieldset>, <legend>, <label>, <input>, <textarea>, <select>, <option>, <button>.
+- Atributos comunes: action, method, name, id, type, value, required, autocomplete, for, placeholder, checked, disabled, readonly, etc.
+- No es obligatorio un orden concreto, pero se recomienda agrupar y estructurar los campos de forma lógica y accesible.
+- El atributo action es imprescindible para que el formulario sea funcional, ya que indica a dónde se envían los datos.
+- También es importante el atributo method (get o post) para definir cómo se envían los datos.

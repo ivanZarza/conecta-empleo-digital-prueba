@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordinograma - Verificar Número Par</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f5f5f5;
+        }
+        
+        .flowchart {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        /* Símbolos básicos */
+        .inicio-fin {
+            background: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            text-align: center;
+            min-width: 120px;
+        }
+        
+        .proceso {
+            background: #2196F3;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            min-width: 150px;
+        }
+        
+        .decision {
+            background: #FF9800;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            transform: rotate(45deg);
+            width: 120px;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        
+        .decision-text {
+            transform: rotate(-45deg);
+            font-size: 11px;
+            line-height: 1.2;
+        }
+        
+        .entrada-salida {
+            background: #9C27B0;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            transform: skew(-20deg);
+            min-width: 150px;
+        }
+        
+        .entrada-salida-text {
+            transform: skew(20deg);
+        }
+        
+        .conector {
+            background: #607D8B;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        
+        .flecha {
+            font-size: 24px;
+            color: #333;
+            margin: 5px 0;
+        }
+        
+        .rama {
+            display: flex;
+            justify-content: space-around;
+            width: 100%;
+            max-width: 500px;
+            gap: 40px;
+        }
+        
+        .rama-izq, .rama-der {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            flex: 1;
+        }
+        
+        .etiqueta {
+            background: #FFC107;
+            padding: 5px 15px;
+            border-radius: 15px;
+            font-size: 14px;
+            font-weight: bold;
+            margin: 5px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        
+        .leyenda {
+            margin-top: 30px;
+            padding: 20px;
+            background: #e8f4fd;
+            border-radius: 10px;
+        }
+        
+        .leyenda h3 {
+            margin-top: 0;
+            color: #1976D2;
+        }
+        
+        .simbolo-ejemplo {
+            display: inline-block;
+            margin: 5px 10px;
+            padding: 5px 10px;
+            font-size: 12px;
+            border-radius: 5px;
+            color: white;
+        }
+
+        .convergencia {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ordinograma: Verificar si un Número es Par</h1>
+    
+    <div class="flowchart">
+        <!-- Inicio -->
+        <div class="inicio-fin">INICIO</div>
+        <div class="flecha">↓</div>
+        
+        <!-- Entrada de datos -->
+        <div class="entrada-salida">
+            <div class="entrada-salida-text">Introducir número</div>
+        </div>
+        <div class="flecha">↓</div>
+        
+        <!-- Proceso: Calcular residuo -->
+        <div class="proceso">Residuo = Número MOD 2</div>
+        <div class="flecha">↓</div>
+        
+        <!-- Conector A -->
+        <div class="conector">A</div>
+        <div class="flecha">↓</div>
+        
+        <!-- Decisión: ¿Residuo = 0? -->
+        <div class="decision">
+            <div class="decision-text">¿Residuo = 0?</div>
+        </div>
+        
+        <!-- Ramas de decisión -->
+        <div class="rama">
+            <!-- Rama SÍ (izquierda) -->
+            <div class="rama-izq">
+                <div class="etiqueta">SÍ</div>
+                <div class="flecha">↓</div>
+                
+                <!-- Salida: Es par -->
+                <div class="entrada-salida">
+                    <div class="entrada-salida-text">Mostrar "El número es PAR"</div>
+                </div>
+                <div class="flecha">↓</div>
+                
+                <!-- Conector B -->
+                <div class="conector">B</div>
+            </div>
+            
+            <!-- Rama NO (derecha) -->
+            <div class="rama-der">
+                <div class="etiqueta">NO</div>
+                <div class="flecha">↓</div>
+                
+                <!-- Salida: Es impar -->
+                <div class="entrada-salida">
+                    <div class="entrada-salida-text">Mostrar "El número es IMPAR"</div>
+                </div>
+                <div class="flecha">↓</div>
+                
+                <!-- Conector C -->
+                <div class="conector">C</div>
+            </div>
+        </div>
+        
+        <!-- Convergencia -->
+        <div class="convergencia">
+            <div class="flecha">↓</div>
+            <div class="proceso">Proceso completado</div>
+            <div class="flecha">↓</div>
+        </div>
+        
+        <!-- Decisión: ¿Verificar otro número? -->
+        <div class="decision">
+            <div class="decision-text">¿Verificar otro número?</div>
+        </div>
+        
+        <!-- Ramas finales -->
+        <div class="rama">
+            <!-- Rama SÍ - Volver al inicio -->
+            <div class="rama-izq">
+                <div class="etiqueta">SÍ</div>
+                <div class="flecha">↓</div>
+                <div style="font-size: 12px; color: #666; text-align: center;">
+                    ← Volver a A
+                </div>
+            </div>
+            
+            <!-- Rama NO - Terminar -->
+            <div class="rama-der">
+                <div class="etiqueta">NO</div>
+                <div class="flecha">↓</div>
+                <!-- Fin -->
+                <div class="inicio-fin">FIN</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Leyenda de símbolos -->
+    <div class="leyenda">
+        <h3>Símbolos del Ordinograma:</h3>
+        <p><span class="simbolo-ejemplo inicio-fin">Óvalo</span> <strong>Inicio/Fin:</strong> Marca el comienzo y final del proceso</p>
+        <p><span class="simbolo-ejemplo proceso">Rectángulo</span> <strong>Proceso:</strong> Operación o cálculo (MOD = módulo/residuo)</p>
+        <p><span class="simbolo-ejemplo" style="background: #FF9800; transform: rotate(45deg); width: 20px; height: 20px;"></span> <strong>Rombo:</strong> Decisión (pregunta con respuesta Sí/No)</p>
+        <p><span class="simbolo-ejemplo entrada-salida">Paralelogramo</span> <strong>Entrada/Salida:</strong> Lectura de datos o mostrar resultados</p>
+        <p><span class="simbolo-ejemplo conector">Círculo</span> <strong>Conector:</strong> Une partes del diagrama (especialmente útil en bucles)</p>
+        <p><strong>Flechas:</strong> Indican la dirección del flujo de ejecución</p>
+        
+        <h4>Explicación del algoritmo:</h4>
+        <ol>
+            <li><strong>Entrada:</strong> Se solicita un número al usuario</li>
+            <li><strong>Cálculo:</strong> Se obtiene el residuo de dividir el número entre 2 (operación MOD)</li>
+            <li><strong>Decisión:</strong> Si el residuo es 0, el número es par; si no, es impar</li>
+            <li><strong>Salida:</strong> Se muestra el resultado</li>
+            <li><strong>Bucle:</strong> Se pregunta si desea verificar otro número</li>
+        </ol>
+    </div>
+</body>
+</html>

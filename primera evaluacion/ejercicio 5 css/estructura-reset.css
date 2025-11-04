@@ -1,0 +1,83 @@
+/* Fondo general de la página */
+body {
+  background: silver;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Encabezado */
+header {
+  width: 100%;
+  background: #8B4513; /* Marrón */
+  color: #fff;
+  text-align: center;
+  padding: 24px 0 16px 0;
+}
+
+/* Menú de navegación */
+nav {
+  background: #e0ffff; /* Cyan claro */
+  text-align: center;
+  padding: 10px 0;
+}
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  gap: 20px;
+}
+nav li {
+  display: inline;
+}
+nav a {
+  text-decoration: none;
+  background: khaki;
+  color: #333;
+  padding: 8px 18px;
+  border: 2px dotted #333;
+  border-radius: 6px;
+  transition: color 0.2s;
+  font-weight: bold;
+}
+nav a:hover {
+  color: red;
+}
+
+/* Artículo */
+article {
+  margin: 30px auto;
+  width: 80%;
+}
+article h2 {
+  background: #ffffcc; /* Amarillo claro */
+  padding: 10px 0;
+  margin: 0 0 10px 0;
+}
+article p {
+  background: pink;
+  padding: 18px;
+  margin: 0;
+  font-size: 1.1em;
+  position: relative;
+}
+.primera-letra {
+  font-size: 2.2em;
+  color: red;
+  font-weight: bold;
+  float: left;
+  line-height: 1;
+  margin-right: 8px;
+}
+
+/* Pie de página */
+footer {
+  background: #8B4513;
+  color: #fff;
+  text-align: center;
+  width: 60%;
+  margin: 40px auto 0 auto;
+  border-radius: 18px;
+  padding: 18px 0;
+  font-size: 1.1em;
+}

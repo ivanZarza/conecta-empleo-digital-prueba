@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Página con 3 marcos</title>
+</head>
+<frameset rows="300,*">
+  <frame src="top.html" name="marcoSuperior" scrolling="no" noresize>
+  <frameset cols="50%,50%">
+    <frame src="left.html" name="marcoIzquierdo">
+    <frame src="right.html" name="marcoDerecho">
+  </frameset>
+  <noframes>
+    <body>
+      <p>Su navegador no es compatible con marcos (frames). Esta página utiliza marcos para su disposición.</p>
+    </body>
+  </noframes>
+</frameset>
+</html>

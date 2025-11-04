@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejemplo de inserción de video y audio con la etiqueta object</title>
+</head>
+<body>
+  <h1>Ejercicio: Insertar video de YouTube y archivo de audio MP3</h1>
+  <!-- Inserción de video de YouTube usando la etiqueta object -->
+  <h2>Video de YouTube</h2>
+  <!-- Usamos la etiqueta object para insertar el video, con atributos de accesibilidad -->
+  <object 
+    data="https://www.youtube.com/embed/vsMWVW4xtwI" 
+    width="560" 
+    height="315" 
+    type="text/html"
+    aria-label="Video de YouTube sobre accesibilidad web">
+    <!-- Texto alternativo para navegadores que no soportan object -->
+    El video no puede mostrarse. Puedes verlo directamente en 
+    <a href="https://www.youtube.com/watch?v=vsMWVW4xtwI" target="_blank">YouTube</a>.
+  </object>
+
+  <!-- Inserción de archivo de audio MP3 usando la etiqueta object -->
+  <h2>Audio MP3 local</h2>
+  <!-- Cambia 'audio-ejemplo.mp3' por el nombre real de tu archivo cuando lo tengas -->
+  <object 
+    data="audio-ejemplo.mp3" 
+    type="audio/mpeg" 
+    width="300" 
+    height="32"
+    aria-label="Archivo de audio MP3">
+    Tu navegador no soporta la reproducción de audio con la etiqueta object.
+  </object>
+
+  <!-- Comentarios para accesibilidad y usabilidad:
+    - Se usan etiquetas semánticas y atributos aria-label para mejorar la accesibilidad.
+    - Se proporciona texto alternativo para usuarios que no puedan visualizar el contenido multimedia.
+    - Los formatos soportados son: video (YouTube, formato embed) y audio (mp3).
+    - Para el audio, puedes cambiar el nombre del archivo cuando lo tengas disponible.
+  -->
+</body>
+</html>
