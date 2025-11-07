@@ -1,13 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ejercicio 1</title>
+  <title>Ejercicio 1</title>
 </head>
 <body>
-  <script>
+  <h1>Ejercicio 1: Clase Alumno</h1>
+  <p>Crear una clase llamada "Alumno" que tenga las siguientes propiedades: nombre, edad y matrícula.</p>
 
+  <p>El alumno 1 se llama <span id="alumno1"></span></p>
+  <p>El alumno 2 se llama <span id="alumno2"></span></p>
+
+  <script>
     class Alumno {
       constructor(nombre, edad) {
         this.nombre = nombre;
@@ -15,7 +20,7 @@
         this.matricula = null;
       }
 
-      matricular (numero) {
+      matricular(numero) {
         this.matricula = numero;
       }
 
@@ -26,14 +31,17 @@
 
     let alumno1 = new Alumno("Juan Fernandez", 15);
     alumno1.matricular("27001");
-    alumno1.imprimir();
 
     let alumno2 = new Alumno("Maria Jimenez", 17);
     alumno2.matricular("34002");
+
+    // Mostrar en HTML
+    document.getElementById('alumno1').textContent = `${alumno1.nombre} y tiene ${alumno1.edad} años y su matrícula es ${alumno1.matricula}`;
+    document.getElementById('alumno2').textContent = `${alumno2.nombre} y tiene ${alumno2.edad} años y su matrícula es ${alumno2.matricula}`;
+
+    // Mostrar alertas
+    alumno1.imprimir();
     alumno2.imprimir();
-
-    alumno2.imprimiendo();
-
   </script>
 </body>
 </html>

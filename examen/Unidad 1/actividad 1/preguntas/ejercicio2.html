@@ -5,119 +5,120 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ejercicio 2 - Número Par o Impar</title>
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 20px;
-      line-height: 1.6;
-    }
-    
-    .ordinograma {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 15px;
-      margin: 20px 0;
-      padding: 20px;
-      background: #f9f9f9;
-      border-radius: 10px;
-    }
-    
-    .inicio-fin {
-      background: #4CAF50;
-      color: white;
-      padding: 10px 20px;
-      border-radius: 50px;
-      text-align: center;
-      min-width: 120px;
-    }
-    
-    .proceso {
-      background: #2196F3;
-      color: white;
-      padding: 10px 20px;
-      text-align: center;
-      min-width: 150px;
-    }
-    
-    .decision {
-      background: #FF9800;
-      color: white;
-      padding: 15px;
-      text-align: center;
-      transform: rotate(45deg);
-      width: 120px;
-      height: 120px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 20px 0;
-    }
-    
-    .decision-text {
-      transform: rotate(-45deg);
-      font-size: 11px;
-      line-height: 1.2;
-    }
-    
-    .entrada-salida {
-      background: #9C27B0;
-      color: white;
-      padding: 10px 20px;
-      text-align: center;
-      transform: skew(-20deg);
-      min-width: 150px;
-    }
-    
-    .entrada-salida-text {
-      transform: skew(20deg);
-    }
-    
-    .flecha {
-      font-size: 24px;
-      color: #333;
-      margin: 5px 0;
-    }
-    
-    .rama {
-      display: flex;
-      justify-content: space-around;
-      width: 100%;
-      max-width: 500px;
-      gap: 40px;
-    }
-    
-    .rama-izq, .rama-der {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-    }
-    
-    .etiqueta {
-      background: #FFC107;
-      padding: 5px 15px;
-      border-radius: 15px;
-      font-size: 14px;
-      font-weight: bold;
-      margin: 5px;
-    }
-    
-    .pseudocodigo {
-      background: #f4f4f4;
-      padding: 20px;
-      border-radius: 10px;
-      font-family: 'Courier New', monospace;
-      margin: 20px 0;
-      border-left: 4px solid #2196F3;
-    }
-    
-    .respuesta {
-      background: #e8f5e8;
-      padding: 15px;
-      border-radius: 10px;
-      margin: 20px 0;
-      border-left: 4px solid #4CAF50;
-    }
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  line-height: 1.6;
+}
+
+.ordinograma {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0;
+  padding: 20px;
+  /* background: #f9f9f9; ← ELIMINADO */
+  border: 2px solid #ddd;
+  border-radius: 10px;
+}
+
+.inicio-fin {
+  background: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 50px;
+  text-align: center;
+  min-width: 120px;
+}
+
+.proceso {
+  background: #2196F3;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  min-width: 150px;
+}
+
+.decision {
+  background: #FF9800;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  transform: rotate(45deg);
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.decision-text {
+  transform: rotate(-45deg);
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+.entrada-salida {
+  background: #9C27B0;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  transform: skew(-20deg);
+  min-width: 150px;
+}
+
+.entrada-salida-text {
+  transform: skew(20deg);
+}
+
+.flecha {
+  font-size: 24px;
+  color: #333;
+  margin: 5px 0;
+}
+
+.rama {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  max-width: 500px;
+  gap: 40px;
+}
+
+.rama-izq, .rama-der {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.etiqueta {
+  background: #FFC107;
+  padding: 5px 15px;
+  border-radius: 15px;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 5px;
+}
+
+.pseudocodigo {
+  /* background: #f4f4f4; ← ELIMINADO */
+  padding: 20px;
+  border-radius: 10px;
+  font-family: 'Courier New', monospace;
+  margin: 20px 0;
+  border: 2px solid #2196F3;
+}
+
+.respuesta {
+  /* background: #e8f5e8; ← ELIMINADO */
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px 0;
+  border: 2px solid #4CAF50;
+}
   </style>
 </head>
 <body>
@@ -211,41 +212,12 @@
   <div class="respuesta">
     <h3>Respuesta:</h3>
     
-    <dl>
-      <dt><strong>Tipo de estructura:</strong></dt>
-      <dd>ALTERNATIVA (condicional)</dd>
-      
-      <dt><strong>Estructura específica:</strong></dt>
-      <dd>SI...ENTONCES...SINO (alternativa doble)</dd>
-      
-      <dt><strong>¿Por qué se utiliza esta estructura?</strong></dt>
-      <dd>
-        <ul>
-          <li>Hay que tomar una decisión entre dos opciones mutuamente excluyentes (par o impar)</li>
-          <li>Se evalúa una condición: verificar si el resto de la división entre 2 es igual a 0</li>
-          <li>Existen dos caminos posibles según el resultado de la condición</li>
-          <li>No es secuencial: no se ejecutan todas las instrucciones en orden</li>
-          <li>No es repetitiva: no se repite ninguna instrucción</li>
-        </ul>
-      </dd>
-      
-      <dt><strong>¿Por qué NO es secuencial?</strong></dt>
-      <dd>Porque no se ejecutan todas las instrucciones una tras otra, sino que se elige un camino u otro</dd>
-      
-      <dt><strong>¿Por qué NO es repetitiva?</strong></dt>
-      <dd>Porque no hay bucles ni instrucciones que se repitan (PARA, MIENTRAS, HASTA)</dd>
-      
-      <dt><strong>Funcionamiento:</strong></dt>
-      <dd>El programa evalúa la condición (num % 2 = 0) y ejecuta solo una de las dos ramas posibles</dd>
-    </dl>
+    <p><strong>Estructura ALTERNATIVA</strong></p>
+    
+    <p>
+      Porque tienes que elegir entre dos opciones. Como un número no puede ser par e impar a la vez, solo ejecuta una de las dos opciones.
+    </p>
   </div>
 
-  <h2>Explicación del algoritmo:</h2>
-  <ol>
-    <li><strong>Entrada:</strong> Se lee un número entero mayor que cero</li>
-    <li><strong>Proceso:</strong> Se calcula el resto de dividir el número entre 2 (operación módulo %)</li>
-    <li><strong>Decisión:</strong> Si el resto es 0, el número es par; si no, es impar</li>
-    <li><strong>Salida:</strong> Se muestra el resultado correspondiente</li>
-  </ol>
 </body>
 </html>
