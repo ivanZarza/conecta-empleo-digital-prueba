@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>SOY EL HIJO DE MI PADRE</h1>
+
+  <label><span>Texto al padre</span><input type="text" id="textoAlPadre"></label>
+  <button id="enviarAlPadre">Enviar al padre</button>
+
+  <script>
+    document.getElementById('enviarAlPadre').addEventListener('click', () => {
+      const texto = document.getElementById('textoAlPadre').value;
+      if (texto) {
+        window.opener.postMessage({ type: 'TO_PARENT', payload: texto }, '*');
+      }
+    });
+  </script>
+</body>
+</html>

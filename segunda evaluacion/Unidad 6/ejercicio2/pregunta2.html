@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pregunta 2</title>
+</head>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  form {
+    width: 500px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #2be6d0;
+    font-size: 20px;
+  }
+
+  fieldset {
+    border: none;
+  }
+
+  legend {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  span {
+    display: inline-block;
+    width: 50px;
+    padding: 0px 10px;
+    margin: 10px 30px;
+    font-size: 20px;
+  }
+
+  input,
+  select {
+    font-size: 15px;
+    padding: 8px;
+  }
+</style>
+
+<script>
+  function mostrarAlerta() {
+    alert("Página cargada");
+  }
+  function agrandarNombre() {
+    document.getElementById('nombreInput').addEventListener('focus', () => {
+      document.getElementById('nombreSpan').style.fontWeight = 'bold ';
+    });
+    document.getElementById('nombreInput').addEventListener('blur', () => {
+      document.getElementById('nombreSpan').style.fontWeight = 'normal ';
+    });
+  }
+  function cambiarColorLetras() {
+    document.getElementById('select').addEventListener('change', (event) => {
+      const valorSelect = event.target.value
+      if (valorSelect == 'hombre') {
+        document.getElementById('select').style.backgroundColor = 'cyan'
+      }
+      if (valorSelect == 'mujer') {
+        document.getElementById('select').style.backgroundColor = 'pink'
+      }
+    })
+  }
+
+  function abrirGoogle() {
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'w' || event.key === 'W') {
+        window.open('https://www.google.com', '_blank')
+      }
+    })
+  }
+  window.onload = () => {
+    mostrarAlerta()
+    agrandarNombre();
+    cambiarColorLetras();
+    abrirGoogle();
+  };
+</script>
+</head>
+
+<body>
+  <form>
+    <fieldset>
+      <legend>Eventos</legend>
+      <label><span id="nombreSpan">Nombre</span><input type="text" id="nombreInput"
+          placeholder="Escriba aqui su nombre"></label>
+      <br><br>
+      <label><span id="edadSpan">Edad</span><input type="number" placeholder="Escriba aqui su edad" id="edad"></label>
+      <br><br>
+      <label><span>Sexo</span>
+        <select name="" id="select">
+          <option value="">Elija una opcion</option>
+          <option id="hombre" value="hombre">Hombre</option>
+          <option id="mujer" value="mujer">Mujer</option>
+        </select>
+      </label>
+    </fieldset>
+  </form>
+  <div class="respuestas">
+    <h3>¿Qué evento utilizaría si se quiere que aparezca un mensaje de alerta indicando "página cargada” en el momento
+      que se cargue la página web? </h3>
+    <p>Se utilizaría el evento "load"</p>
+    <h3>¿Qué evento utilizaría si se quiere que al tener el foco en el campo de texto para el nombre se resalte su
+      etiqueta correspondiente de "nombre”?</h3>
+    <p>Se utilizaría el evento "focus"</p>
+    <h3>Ahora se quiere que al quitar el foco del campo de texto nombre se vuelva a dejar la etiqueta como estaba. ¿Qué
+      evento se debe utilizar? </h3>
+    <p>Se utilizaría el evento "blur"</p>
+    <h3> ¿Qué evento se utilizaría si se desea que en el momento de cambiar el valor de "sexo” cambien los colores de
+      las letras? </h3>
+    <p>Se utilizaría el evento "change"</p>
+    <h3>¿Qué evento se usará si se desea que al pulsar la tecla "w” se abra la página de google en el navegador?
+      Introduzca este evento en la página web.</h3>
+    <p>Se utilizaría el evento "keydown"</p>
+  </div>
+</body>
+
+</html>

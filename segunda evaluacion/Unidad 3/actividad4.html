@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>actividad 4</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+    .bloque {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 300px;
+      font-size: large;
+      padding: 20px;
+      background-color: rgb(184, 222, 255);
+      margin-bottom: 20px;
+    }
+
+    button {
+      font-size: medium;
+      padding: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="bloque">
+  <h2>Generar un numero aleatorio</h2>
+  <button onclick="generarNumeroAleatorio()">Generar numero aleatorio</button>
+</div>
+
+  <div class="bloque">
+  <h2>Comprobar numero de loteria</h2>
+  <button onclick="comprobarNumero()">Comprobar numero</button>
+</div>
+
+  <script>
+    function generarNumeroAleatorio() {
+      let numeroAleatorio = Math.floor(Math.random() * 100000);
+      let numeroFormateado = `${numeroAleatorio}`.padStart(5, '0');
+      alert("Número: " + numeroFormateado);
+    }
+
+    function comprobarNumero() {
+      let numeroPremiado = prompt("Ingrese el número premiado de 5 digitos:");
+      if (numeroPremiado.length !== 5 || isNaN(numeroPremiado)) {
+        alert("Por favor, ingrese un número válido de 5 dígitos.");
+      }
+
+      let numeroJugado = prompt("Ingrese su número de 5 digitos:");
+      if (numeroPremiado.length !== 5 || numeroJugado.length !== 5 ||
+          isNaN(numeroPremiado) || isNaN(numeroJugado)) {
+        alert("Por favor, ingrese números válidos de 5 dígitos.");
+        return;
+      }
+
+      numeroPremiado = numeroPremiado.padStart(5, '0');
+      numeroJugado = numeroJugado.padStart(5, '0');
+
+      switch (true) {
+        case (numeroPremiado === numeroJugado):
+          alert("¡Felicidades! Ha ganado el premio mayor de 5.000.euros.");
+          break;
+        case (numeroPremiado.slice(-4) === numeroJugado.slice(-4)):
+          alert("¡Felicidades! Ha ganado 500 euros.");
+          break;
+        case (numeroPremiado.slice(-3) === numeroJugado.slice(-3)):
+          alert("¡Felicidades! Ha ganado el  50 euros.");
+          break;
+        case (numeroPremiado.slice(-2) === numeroJugado.slice(-2)):
+          alert("¡Felicidades! Ha ganado 5 euros.");
+          break;
+        case (numeroPremiado.charAt(0) === numeroJugado.charAt(0) ||
+              numeroPremiado.charAt(4) === numeroJugado.charAt(4)):
+          alert("¡Felicidades! Ha ganado 1 euro.");
+          break;
+        default:
+          alert("Lo siento, no ha ganado ningún premio.");
+      }
+    }
+  </script>
+</body>
+
+</html>

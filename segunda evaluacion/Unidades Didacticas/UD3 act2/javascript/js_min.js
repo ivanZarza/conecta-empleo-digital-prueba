@@ -1,0 +1,7 @@
+function detectarModo(){let modo="Standards Mode";if(document.compatMode==="BackCompat"){modo="Quirks Mode";}
+else if(document.compatMode==="CSS1Compat"){modo="Standards Mode (No-Quirks)";}
+alert("La pagina esta ejecutandose en: "+modo);console.log("Modo detectado:",modo);console.log("document.compatMode value:",document.compatMode);}
+window.addEventListener('load',detectarModo);function mostrarHoraConsola(){const ahora=new Date();const horas=ahora.getHours().toString().padStart(2,'0');const minutos=ahora.getMinutes().toString().padStart(2,'0');const segundos=ahora.getSeconds().toString().padStart(2,'0');console.log(`Hora actual:${horas}:${minutos}:${segundos}`);}
+mostrarHoraConsola();function mostrarHoraPagina(){const ahora=new Date();const horas=ahora.getHours().toString().padStart(2,'0');const minutos=ahora.getMinutes().toString().padStart(2,'0');const segundos=ahora.getSeconds().toString().padStart(2,'0');const elemento=document.getElementById('hora');if(elemento){elemento.innerHTML=`${horas}:${minutos}:${segundos}`;}}
+function inicializarReloj(){mostrarHoraPagina();setInterval(mostrarHoraPagina,1000);setInterval(()=>{location.reload();},10000);}
+window.addEventListener('load',inicializarReloj);

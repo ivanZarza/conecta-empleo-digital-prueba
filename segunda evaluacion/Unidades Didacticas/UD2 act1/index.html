@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .flecha_izquierda {
+      width: 80px;
+      height: 80px;
+    }
+
+    .casa {
+      width: 100px;
+      height: auto;
+    }
+
+    .flecha_derecha {
+      width: 80px;
+      height: 80px;
+    }
+
+    .bn {
+      filter: grayscale(100%);
+    }
+
+    .bn:hover {
+      filter: none;
+      transition: 1s;
+    }
+
+    .css_izquierda {
+      width: 80px;
+      height: 80px;
+    }
+
+    .css_izquierda:hover {
+      transform: rotate(-20deg);
+      transition: 1s;
+    }
+
+    .css_casa {
+      width: 100px;
+      height: auto;
+    }
+    
+    .css_casa:hover {
+      transform: scale(120%);
+      transition: 1s;
+    } 
+
+    .css_derecha {
+      width: 80px;
+      height: 80px;
+    }
+
+    .css_derecha:hover {
+      transform: rotate(20deg) scale(120%);
+      transition: 1s;
+    }
+
+  </style>
+</head>
+<body>
+  <div  class="javascript">
+    <h2>JavaScript</h2>
+    <img class="flecha_izquierda" src="img/arrow_left_bw.svg" title="flecha izquierda" bn="img/arrow_left_bw.svg" cl="img/arrow_left_red.svg">
+    <img class="casa" src="img/house_bw.svg" title="casa" bn="img/house_bw.svg" cl="img/house_color.svg">
+    <img class="flecha_derecha" src="img/arrow_right_bw.svg" title="flecha derecha" bn="img/arrow_right_bw.svg" cl="img/arrow_right_red.svg">
+  </div>
+    <div  class="css">
+    <h2>CSS</h2>
+    <img class="bn css_izquierda" src="img/arrow_left_red.svg" title="flecha izquierda" >
+    <img class="bn css_casa" src="img/house_color.svg" title="casa" >
+    <img class="bn css_derecha" src="img/arrow_right_red.svg" title="flecha derecha" >
+  </div>
+
+  <script>
+    const flechaIzquierda = document.querySelector('.flecha_izquierda');
+    const casa = document.querySelector('.casa');
+    const flechaDerecha = document.querySelector('.flecha_derecha');
+    const imgs = document.querySelectorAll('.javascript img');
+
+    imgs.forEach(img => {
+      img.addEventListener('mouseenter', () => {
+      img.src = img.getAttribute('cl');  
+      });
+      
+      img.addEventListener('mouseleave', () => {
+        img.src = img.getAttribute('bn');  
+      });
+    })
+
+  </script>
+</body>
+</html>

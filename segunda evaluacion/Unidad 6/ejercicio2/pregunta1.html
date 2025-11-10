@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 2</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      width: 300px;
+      height: 300px;
+      text-align: center;
+      padding: 20px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      background-color: green;
+    }
+  </style>
+
+
+    <script>
+    function colorRojo() {
+      document.getElementById('container').style.backgroundColor = 'red';
+    }
+
+    function colorVerde() {
+      document.getElementById('container').style.backgroundColor = 'green';
+    }
+
+    function inicio() {
+        document.getElementById('container').addEventListener('mouseup', colorVerde);
+        document.getElementById('container').addEventListener('mousedown', colorRojo);
+    }
+
+    window.onload = inicio;
+</script>
+</head>
+<body>
+  <div class="container" id="container">
+  </div>  
+</body>
+</html>

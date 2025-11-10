@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <div class="1">
+    <h2>Abre una URL</h2>
+    <label><span>URL</span><input type="text" id="urlInput" placeholder="Introduce una URL correcta"></label>
+    <button id="urlButton">Abre la URL</button>
+  </div>
+  <div class="2">
+    <h2>Abre una ventana hija</h2>
+    <button id="abrirVentanaHija">Abrir Ventana Hija</button>
+    <button id="cerrarVentanaHija">Cerrar Ventana Hija</button>
+  </div>
+
+  <div class="3">
+    <h2>Texto recibido de la ventana hija</h2>
+    <input type="text" id="textoRecibido" readonly>
+  </div>
+  <script>
+    let ventanaHija = null;
+    document.getElementById('urlButton').addEventListener('click', () => {
+      const url = document.getElementById('urlInput').value.trim();
+      if (!url) {
+        alert('Por favor, introduce una URL válida.');
+        return;
+      }
+      const normalized = (/^https?:\/\//i.test(url)) ? url : ('https://' + url);
+      window.open(normalized, '_blank', 'noopener,noreferrer');
+    });
+
+    document.getElementById('abrirVentanaHija').addEventListener('click', () => {
+      if (ventanaHija && !ventanaHija.closed) {
+        ventanaHija.focus();
+        return;
+      }
+      const opts = 'width=400,height=300,top=100,left=100';
+      ventanaHija = window.open('hijo.html', 'ventanaHija', opts);
+
+      const monitor = setInterval(() => {
+        if (!ventanaHija || ventanaHija.closed) {
+          clearInterval(monitor);
+          ventanaHija = null;
+        }
+      }, 500);
+    });
+
+    document.getElementById('cerrarVentanaHija').addEventListener('click', () => {
+      if (ventanaHija && !ventanaHija.closed) {
+        ventanaHija.close();
+        ventanaHija = null;
+      } else {
+        alert('La ventana hija ya está cerrada.');
+      }
+    });
+
+    window.addEventListener('message', (event) => {
+      const textoDelHijo = event.data;
+      if (textoDelHijo && textoDelHijo.type === 'TO_PARENT') {
+        document.getElementById('textoRecibido').value = textoDelHijo.payload;
+      }
+    });
+
+    
+  </script>
+</body>
+
+</html>

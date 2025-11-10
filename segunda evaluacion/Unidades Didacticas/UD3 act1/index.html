@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preguntas sobre Desarrollo Web</title>
+</head>
+<body>
+  <h1>Preguntas sobre Desarrollo Web</h1>
+
+  <h2>Pregunta 1. Quirks Mode vs Standards Mode</h2>
+  <p>
+    • Quirks Mode: modo de compatibilidad para páginas antiguas. El navegador imita comportamientos históricos (p. ej., box model antiguo donde width incluye padding/border). Se activa normalmente cuando el documento carece de un DOCTYPE correcto.
+    <br><br>
+    • Standards Mode (No-Quirks): el navegador aplica las especificaciones modernas (HTML, CSS, DOM) de forma consistente. Se activa con un DOCTYPE válido, p. ej.: &lt;!DOCTYPE html&gt;.
+    <br><br>
+    • Almost Standards Mode: modo intermedio que corrige casos puntuales (históricamente, imágenes en celdas de tabla) manteniendo el resto como Standards Mode.
+  </p>
+
+  <h2>Pregunta 2. Opciones para verificar la propiedad de un sitio web</h2>
+  <p>
+    1) Registro DNS: añadir un TXT o CNAME en el dominio.
+    <br>
+    2) Archivo HTML de verificación en la raíz del sitio.
+    <br>
+    3) Meta tag en el &lt;head&gt; de la homepage.
+    <br>
+    4) Verificación vía proveedor del dominio (SSO desde Search Console/Bing Webmaster).
+    <br>
+    5) Google Analytics / Tag Manager (si eres administrador de la propiedad/contenedor instalado).
+    <br>
+    6) Integraciones del hosting: verificación desde el panel del proveedor.
+  </p>
+
+  <h2>Pregunta 3. Pruebas manuales obligatorias (checklist)</h2>
+  <p>
+    <strong>Estructura y navegación</strong>
+    <br>
+    □ Menú, migas, enlaces internos/externos sin 404; estados hover/active/focus.
+    <br>
+    □ Flujos felices y de error en formularios; mensajes claros.
+    <br><br>
+    
+    <strong>Formularios y validación</strong>
+    <br>
+    □ Campos obligatorios, rangos y formatos (cliente y servidor).
+    <br>
+    □ Manejo de errores del servidor y límites (longitudes, tamaños de archivo).
+    <br><br>
+    
+    <strong>Compatibilidad y responsive</strong>
+    <br>
+    □ Vistas móvil/tablet/desktop; breakpoints y rotación.
+    <br>
+    □ Pruebas en Chrome, Firefox, Safari, Edge (versiones actuales).
+    <br>
+    □ Zoom ≥200% sin pérdida de funcionalidad.
+    <br><br>
+    
+    <strong>Accesibilidad básica</strong>
+    <br>
+    □ Navegación solo con teclado (Tab/Shift+Tab, Enter/Espacio).
+    <br>
+    □ Alternativas textuales (alt), orden de foco, roles/labels; contraste suficiente.
+    <br><br>
+    
+    <strong>Rendimiento y UX</strong>
+    <br>
+    □ Tiempos de carga; lazy-load de imágenes; sin bloqueos al interactuar.
+    <br>
+    □ Estados de carga, vacíos y errores visibles.
+    <br><br>
+    
+    <strong>Seguridad y robustez</strong>
+    <br>
+    □ HTTPS forzado; HSTS; cookies seguras (Secure/HttpOnly/SameSite).
+    <br>
+    □ Cabeceras CSP, X-Content-Type-Options, X-Frame-Options/Frame-ancestors.
+    <br>
+    □ CSRF/XXS mitigadas; saneado de entradas.
+    <br><br>
+    
+    <strong>SEO esencial</strong>
+    <br>
+    □ Títulos/descripciones, lang, canónicas, robots.txt, sitemap.xml.
+    <br><br>
+    
+    <strong>Contenido</strong>
+    <br>
+    □ Ortografía, formatos de fecha/moneda, i18n.
+  </p>
+
+  <h2>Pregunta 4. Sistemas de verificación automáticos</h2>
+  <p>
+    <strong>Validadores y linters</strong>
+    <br>
+    • W3C HTML/CSS Validator: validación sintáctica/semántica básica.
+    <br>
+    • ESLint / Stylelint: calidad y convenciones en JS/CSS.
+    <br><br>
+    
+    <strong>Pruebas automatizadas</strong>
+    <br>
+    • Unitarias (Jest, Vitest, Mocha): funciones/componentes aislados.
+    <br>
+    • Integración: módulos combinados (APIs + UI).
+    <br>
+    • E2E (Cypress, Playwright, Selenium): flujos reales en navegador.
+    <br><br>
+    
+    <strong>Accesibilidad</strong>
+    <br>
+    • axe-core, Pa11y, Lighthouse (a11y): hallan problemas de contraste, roles, foco, alt.
+    <br><br>
+    
+    <strong>Rendimiento y calidad</strong>
+    <br>
+    • Lighthouse, PageSpeed Insights, WebPageTest: métricas LCP, CLS, TBT/INP y waterfall.
+    <br><br>
+    
+    <strong>Seguridad</strong>
+    <br>
+    • OWASP ZAP, Burp (ed.): escaneo de vulnerabilidades web.
+    <br>
+    • npm audit / Snyk / Dependabot: CVEs en dependencias.
+    <br><br>
+    
+    <strong>Enlaces y contenido</strong>
+    <br>
+    • Broken-link checkers (lychee, linkinator): enlaces rotos.
+    <br>
+    • Spell/Grammar linters: ortografía en docs.
+    <br><br>
+    
+    <strong>Regresión visual</strong>
+    <br>
+    • Percy, Loki, Chromatic: dif de capturas entre versiones.
+    <br><br>
+    
+    <strong>CI/CD</strong>
+    <br>
+    • Ejecutar lo anterior en pipelines (GitHub Actions, GitLab CI, Jenkins) y bloquear merges si fallan.
+  </p>
+
+</body>
+</html>

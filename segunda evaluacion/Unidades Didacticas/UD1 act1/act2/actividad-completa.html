@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UD1 - Validación de Datos con jQuery Validate</title>
+    
+    <!-- jQuery desde CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+    <!-- jQuery Validate desde CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+    
+    <!-- Mensajes en español para jQuery Validate -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/localization/messages_es.min.js"></script>
+    
+    <link rel="stylesheet" href="estilos-completo.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Validación de Datos en Páginas Web</h1>
+            <p class="subtitle">Actividad UD1 - jQuery Validate Plugin</p>
+        </header>
+
+        <nav class="navegacion">
+            <button id="btnPregunta1" class="nav-btn active">Pregunta 1 - Formulario Contacto</button>
+            <button id="btnPregunta2" class="nav-btn">Pregunta 2 - Registro de Usuario</button>
+        </nav>
+
+        <main>
+            <!-- PREGUNTA 1: FORMULARIO DE CONTACTO -->
+            <section id="seccionPregunta1" class="pregunta-section active">
+                <div class="pregunta-header">
+                    <h2>📝 Pregunta 1: Formulario de Contacto</h2>
+                    <p class="descripcion">Validación completa con jQuery Validate: nombre, edad, email, sexo y mensaje</p>
+                </div>
+
+                <div class="formulario-container">
+                    <form id="formularioContacto" novalidate>
+                        
+                        <!-- Campo Nombre -->
+                        <div class="campo">
+                            <label for="nombre">Nombre *</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre completo">
+                            <small class="ayuda">Solo letras y espacios en blanco</small>
+                        </div>
+
+                        <!-- Campo Edad -->
+                        <div class="campo">
+                            <label for="edad">Edad *</label>
+                            <input type="number" id="edad" name="edad" placeholder="Edad (18-120 años)">
+                            <small class="ayuda">Entre 18 y 120 años</small>
+                        </div>
+
+                        <!-- Campo Email -->
+                        <div class="campo">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" placeholder="ejemplo@correo.com">
+                            <small class="ayuda">Formato de email válido</small>
+                        </div>
+
+                        <!-- Campo Sexo -->
+                        <div class="campo">
+                            <label>Sexo *</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" id="masculino" name="sexo" value="M">
+                                    <span class="radio-custom"></span>
+                                    Masculino (M)
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" id="femenino" name="sexo" value="F">
+                                    <span class="radio-custom"></span>
+                                    Femenino (F)
+                                </label>
+                            </div>
+                            <small class="ayuda">Seleccione una opción</small>
+                        </div>
+
+                        <!-- Campo Mensaje -->
+                        <div class="campo">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escriba su mensaje (máximo 255 caracteres)"></textarea>
+                            <div class="contador">
+                                <span id="contadorCaracteres">0</span>/255 caracteres
+                            </div>
+                            <small class="ayuda">Opcional, máximo 255 caracteres</small>
+                        </div>
+
+                        <!-- Botones -->
+                        <div class="botones">
+                            <button type="submit" class="btn btn-primary">
+                                📧 Enviar Formulario
+                            </button>
+                            <button type="button" id="btnBorrarContacto" class="btn btn-secondary">
+                                🗑️ Borrar Datos
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Mensaje de Éxito Pregunta 1 -->
+                <div id="exitoContacto" class="mensaje-exito" style="display: none;">
+                    <h3>✅ ¡Formulario de contacto enviado!</h3>
+                    <p>Todos los datos han sido validados correctamente.</p>
+                    <div id="datosContacto" class="datos-enviados"></div>
+                    <button id="btnNuevoContacto" class="btn btn-primary">Nuevo Formulario</button>
+                </div>
+            </section>
+
+            <!-- PREGUNTA 2: REGISTRO DE USUARIO -->
+            <section id="seccionPregunta2" class="pregunta-section">
+                <div class="pregunta-header">
+                    <h2>🔐 Pregunta 2: Registro de Usuario</h2>
+                    <p class="descripcion">Verificación de email y password con confirmación de coincidencia</p>
+                </div>
+
+                <div class="formulario-container">
+                    <form id="formularioRegistro" novalidate>
+                        
+                        <!-- Campo Email -->
+                        <div class="campo">
+                            <label for="emailRegistro">Email *</label>
+                            <input type="email" id="emailRegistro" name="emailRegistro" placeholder="su-email@ejemplo.com">
+                            <small class="ayuda">Ingrese un email válido para su cuenta</small>
+                        </div>
+
+                        <!-- Campo Password -->
+                        <div class="campo">
+                            <label for="password">Password *</label>
+                            <input type="password" id="password" name="password" placeholder="Contraseña (6-10 caracteres)">
+                            <small class="ayuda">Entre 6 y 10 caracteres</small>
+                            <div class="password-strength">
+                                <div class="strength-bar" id="strengthBar"></div>
+                                <span id="strengthText">Fuerza de la contraseña</span>
+                            </div>
+                        </div>
+
+                        <!-- Campo Confirmar Password -->
+                        <div class="campo">
+                            <label for="confirmPassword">Confirmar Password *</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Repita la contraseña">
+                            <small class="ayuda">Debe coincidir exactamente con la contraseña anterior</small>
+                            <div class="password-match" id="passwordMatch" style="display: none;">
+                                <span class="match-icon">✓</span> Las contraseñas coinciden
+                            </div>
+                        </div>
+
+                        <!-- Botones -->
+                        <div class="botones">
+                            <button type="submit" class="btn btn-success">
+                                👤 Registrarse
+                            </button>
+                            <button type="button" id="btnLimpiarRegistro" class="btn btn-secondary">
+                                🧹 Limpiar Formulario
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Mensaje de Éxito Pregunta 2 -->
+                <div id="exitoRegistro" class="mensaje-exito" style="display: none;">
+                    <h3>🎉 ¡Registro completado!</h3>
+                    <p>Su cuenta ha sido creada exitosamente.</p>
+                    <div id="datosRegistro" class="datos-enviados"></div>
+                    <button id="btnNuevoRegistro" class="btn btn-success">Nuevo Registro</button>
+                </div>
+            </section>
+
+            <!-- INFORMACIÓN SOBRE VALIDACIÓN VS VERIFICACIÓN -->
+            <section class="info-section">
+                <h2>📚 Validación vs Verificación - Conceptos Clave</h2>
+                <div class="info-grid">
+                    <div class="info-card validacion">
+                        <h3>🔍 VALIDACIÓN</h3>
+                        <p><strong>Definición:</strong> Comprobar que los datos cumplen con criterios específicos de formato, tipo y rango.</p>
+                        <p><strong>Ubicación:</strong> Lado del cliente (navegador)</p>
+                        <p><strong>Tecnología:</strong> JavaScript + jQuery Validate</p>
+                        <p><strong>Ejemplo:</strong> Verificar que el email tenga formato "usuario@dominio.com"</p>
+                        <div class="ejemplo-codigo">
+                            <strong>Código de ejemplo:</strong>
+                            <code>email: { required: true, email: true }</code>
+                        </div>
+                    </div>
+                    <div class="info-card verificacion">
+                        <h3>✅ VERIFICACIÓN</h3>
+                        <p><strong>Definición:</strong> Confirmar que los datos son auténticos y corresponden a la realidad.</p>
+                        <p><strong>Ubicación:</strong> Lado del servidor</p>
+                        <p><strong>Tecnología:</strong> Base de datos + APIs externas</p>
+                        <p><strong>Ejemplo:</strong> Consultar en BD si el email ya está registrado</p>
+                        <div class="ejemplo-codigo">
+                            <strong>Ejemplo implementado:</strong>
+                            <code>equalTo: "#password" // Verificar coincidencia</code>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 - Actividad UD1 - Validación de Datos con jQuery Validate</p>
+            <p>Todas las validaciones funcionando correctamente ✅</p>
+        </footer>
+    </div>
+
+    <script src="validacion-completa.js"></script>
+</body>
+</html>

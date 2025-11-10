@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 1</title>
+  <style>
+    * {
+	margin:0;
+	padding:0;
+}
+
+body {
+  background-color: black;
+  	font-family:sans-serif;
+}
+
+    .container {
+      width: 80%;
+      margin: auto;
+      color: white;
+      font-family: Arial, sans-serif;
+      font-size: x-large;
+      padding: 20px;
+      background-color: #22222271;
+    }
+
+    section {
+	position:fixed;
+	width:100%;
+	height:100%;
+	top: 300px;
+	left:0;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+}
+.reloj {
+	display:inline-block;
+	background:#d1dae3;
+	color:#71767f;
+	padding:30px;
+	font-weight:bold;
+	font-size:40px;
+	border-radius:4px;
+	border: 4px solid #cad3dc;
+	box-shadow: -8px -8px 15px rgba(255,255,255,0.5),
+				10px 10px 10px rgba(0,0,0,0.1),
+				inset -8px -8px 15px rgba(255,255,255,0.5),
+				inset 10px 10px 10px rgba(0,0,0,0.1);
+}
+
+
+
+  </style>
+
+</head>
+
+<body>
+  <div class="container">
+    <h2>¿Cuáles son los distintos tipos de buscadores que podemos encontrar en internet atendiendo a la manera de buscar
+      la información?</h2>
+    <h3>Existen tres tipos de buscadores: Índices, Motores de búsqueda y Multibuscadores.</h3>
+    <dl>
+      <dt>Índices:</dt>
+      <dd>Son los buscadores que mantienen una organizacion de las paginas incluidas en su base de datos por categorias.
+        Tienen un directorio navegable por temas y tienen administradores humanos que se encargan de clasificar y
+        mantener el contenido.</dd>
+      <dt>Motores de búsqueda:</dt>
+      <dd>Son buscadores que basan su recoleccion de paginas en un robot, denominado araña, que recorre constantemente
+        internet para buscar paginas nuevas que va introduciendo en su base de datos.</dd>
+      <dt>Multibuscadores:</dt>
+      <dd>No tienen su propia base de datos, sino que envían consultas a varios motores de búsqueda e índices y combinan
+        los resultados.</dd>
+    </dl>
+  </div>
+
+<section>
+		<div class="reloj">
+			<span id="tiempo">00 : 00 : 00</span>
+		</div>
+	</section>
+
+  <div class="container">
+    <h2>Formato código postal</h2>
+    <p><code>/^(?:0[1-9]|[1-4]\d|5[0-2])\d{3}$/</code></p>
+    <h2>Formato fecha DD/MM/AAAA</h2>
+    <p><code>^([0-2][0-9]|3[0-1])(\/|-)(0[1-9]|1[0-2])\2(\d{4})$</code></p>
+    <h2>Formato email</h2>
+    <p><code>^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*$</code></p>
+    <h2>Formato teléfono nacional español (9 dígitos)</h2>
+    <p><code>^(?:(?:\+|00)34[\s-]?)?[67]\d{8}$</code></p>
+  </div>
+
+  <script src="snow.js"></script>
+  <script src="reloj.js"></script>
+</body>
+
+</html>

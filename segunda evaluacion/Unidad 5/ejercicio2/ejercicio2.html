@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      text-align: center;
+      padding: 20px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      background-color: #e0f7fa;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 50px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+      background-color: #00796b;
+      color: white;
+    }
+
+    button:hover {
+      background-color: #004d40;
+    }
+  </style>
+  <script>
+    function dividirVentana() {
+      const ventanaDividida = window.open("", "ventanaDividida", "width=800,height=600",);
+      ventanaDividida.document.open();
+      ventanaDividida.document.write(`
+      <frameset cols="50%,50%">
+        <frame src="https://www.google.com" name="frame1">
+        <frame src="https://www.bing.com" name="frame2">
+      </frameset>
+      `);
+      ventanaDividida.document.close();
+    }
+  </script>
+</head>
+
+<body>
+  <div class="container">
+    <button onclick="dividirVentana()">Dividir</button>
+  </div>
+</body>
+
+</html>

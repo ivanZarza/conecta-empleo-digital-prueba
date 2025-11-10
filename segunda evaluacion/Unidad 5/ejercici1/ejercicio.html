@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      text-align: center;
+      padding: 20px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      background-color: #e0f7fa;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+      background-color: #00796b;
+      color: white;
+    }
+
+    button:hover {
+      background-color: #004d40;
+    }
+  </style>
+  <script>
+    function propiedadesNavegador() {
+      // obtenemos del objeto navigator las propiedades:
+      //appCodeName es el nombre del motor del navegador que curiosamente siempres es "Mozilla"
+      const codigo = navigator.appCodeName;
+      //nombre es el nombre comercial del navegador (normalmente "Netscape")
+      const nombre = navigator.appName;
+      // plataforma es el sistema operativo del usuario
+      const plataforma = navigator.platform;
+      // para saber si las cookies estan habilitadas
+      const cookie = navigator.cookieEnabled;
+      // userAgent es una cadena con toda la informacion del navegador, desde aqui se puede saber que navegador es realmente
+      const agent = navigator.userAgent;
+      // mostramos la informacion mediante un alert
+      alert("Codigo del navegador: " + codigo +
+        "\nNombre del navegador: " + nombre +
+        "\nPlataforma: " + plataforma +
+        "\nCookies habilitadas: " + cookie +
+        "\nUser Agent: " + agent);
+    }
+  </script>
+</head>
+
+<body>
+  <div class="container">
+    <h2>Propiedades del navegador</h2>
+    <button type="button" onclick="propiedadesNavegador()">Propiedades</button>
+  </div>
+
+</body>
+
+</html>

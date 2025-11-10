@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ejercicio 1</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      align-items: center;
+      min-height: 250px;
+      width: 400px;
+      text-align: center;
+      padding: 20px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      background-color: #e0f7fa;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 20px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+      background-color: #00796b;
+      color: white;
+    }
+
+    button:hover {
+      background-color: #004d40;
+    }
+
+    span {
+      font-size: 20px;
+      padding: 10px 20px;
+      cursor: pointer;
+      background-color: #00796b;
+      color: white;
+      border-radius: 5px;
+    }
+
+    span:hover {
+      background-color: #004d40;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h2>Pregunta 1</h2>
+    <button onclick="incrementarContador()">Incrementar contador</button>
+    <h3 class="contador"></h3>
+  </div>
+
+  <div class="container">
+    <h2>Pregunta 2</h2>
+    <label nuevoColor="red"><span>Rojo</span></label>
+    <label nuevoColor="green"><span>Verde</span></label>
+    <label nuevoColor="yellow"><span>Amarillo</span></label>
+  </div>
+
+  <script>
+    let contador = 0;
+      document.querySelector(".contador").textContent = "Contador: " + contador;
+    function incrementarContador() {
+      contador++;
+      // alert("Contador: " + contador);
+      document.querySelector(".contador").textContent = "Contador: " + contador;
+    }
+
+    function cambiarColor(color) {
+      document.body.style.backgroundColor = color;
+    }
+    const etiquetas = document.querySelectorAll("label");
+
+    etiquetas.forEach(etiqueta => {
+      etiqueta.addEventListener("mouseenter", () => {
+        const nuevoColor = etiqueta.getAttribute("nuevoColor");
+        cambiarColor(nuevoColor);
+        
+        // ✅ CORRECTO: Buscar el span dentro del label
+        const span = etiqueta.querySelector("span");
+        span.style.backgroundColor = nuevoColor;
+        span.style.color = "black";
+      });
+      
+      etiqueta.addEventListener("mouseleave", () => {
+        cambiarColor("white");
+        
+        // Restaurar color original del span
+        const span = etiqueta.querySelector("span");
+        span.style.backgroundColor = "#00796b";
+        span.style.color = "white";
+      });
+    })
+
+  </script>
+</body>
+
+</html>

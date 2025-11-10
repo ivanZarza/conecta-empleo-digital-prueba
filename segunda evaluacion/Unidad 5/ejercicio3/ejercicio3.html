@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 3</title>
+  <style>
+
+    .container {
+      min-width: 400px;
+      min-height: 400px;
+      text-align: center;
+      padding: 20px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      background-color: #e0f7fa;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+      background-color: #00796b;
+      color: white;
+    }
+
+  </style>
+
+  <script>
+    function introducirCadena() {
+      const cadena = prompt("Introduce una cadena de texto:");
+      if (cadena !== null && cadena !== "") {
+        document.open();
+        document.write(`
+          <div class="container" style="min-width: 400px; min-height: 400px; text-align: center; padding: 20px; border: 2px solid #ccc; border-radius: 10px; background-color: #e0f7fa;">
+          <button onclick="introducirCadena()" style="padding: 10px 20px; font-size: 16px; cursor: pointer; border: none; border-radius: 5px; background-color: #00796b; color: white;">Introducir cadena</button>
+          <h2>Cadena introducida: ${cadena}</h2>
+          <h3>La cadena de texto mide ${cadena.length} caracteres</h3>
+          <h3>La primera letra de la cadena es: ${cadena.charAt(0)}</h3>
+          <h3>Todo en minúscula: ${cadena.toLowerCase()}</h3>
+          <h3>Todo en mayúscula: ${cadena.toUpperCase()}</h3>
+          <h3>De la primera a la tercera letra es: ${cadena.substring(0, 3)}</h3>
+          </div>
+
+        `);
+        document.close();
+      }
+    }
+  </script>
+</head>
+
+<body>
+  <div class="container">
+    <button onclick="introducirCadena()">Introducir cadena</button>
+  </div>
+</body>
+
+</html>
