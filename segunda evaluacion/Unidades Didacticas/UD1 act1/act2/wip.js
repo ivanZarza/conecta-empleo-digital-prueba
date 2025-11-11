@@ -19,7 +19,7 @@ $(document).ready(function() {
       },
       comentarios: {
         required: false,
-        maxlength: 2
+        maxlength: 255
       },
     },
     messages: {
@@ -41,7 +41,7 @@ $(document).ready(function() {
         required: "El campo 'sexo' es obligatorio.",
       },
       comentarios: {
-        maxlength: "El campo 'mensaje' no puede exceder los 2 caracteres.",
+        maxlength: "El campo 'mensaje' no puede exceder los 255 caracteres.",
       },
     },
 
