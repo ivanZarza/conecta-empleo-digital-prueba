@@ -1,0 +1,897 @@
+# 📚 MF0951_2_UF1305 - TESTS DE EXAMEN
+## Programación con lenguajes de guion en páginas web
+
+---
+
+## 📖 E3_Control online (Unidad didáctica 1)
+
+### ❓ **01. Para comenzar a desarrollar un problema y buscar su solución, ¿con qué comenzaremos a trabajar?**
+a. Con una instrucción.
+**✅ b. Con un algoritmo.**
+c. Con un objeto.
+d. Con una variable.
+
+### ❓ **02. ¿Cómo se denomina el proceso de creación de una variable?**
+a. Iteración.
+b. Elaboración.
+**✅ c. Declaración.**
+d. Modificación.
+
+### ❓ **03. ¿Qué dos tipos de algoritmos existen?**
+a. Numéricos y computacionales.
+b. Computacionales y lógicos.
+c. Informales y de texto.
+**✅ d. Informales y computacionales.**
+
+### ❓ **04. ¿Qué es un programa?**
+a. Una serie de variables con acciones.
+b. Una serie de acciones sobre un script concreto.
+**✅ c. Una secuencia de acciones (instrucciones) que manipulan un conjunto de objetos (datos).**
+d. Una secuencia de objetos que manipulan acciones con instrucciones y datos.
+
+### ❓ **05. ¿Qué elemento permite decir lo mismo que los algoritmos pero a partir de símbolos?**
+a. Grafismos.
+b. Constantes.
+c. Pseudocódigo.
+**✅ d. Diagrama de flujo.**
+
+### ❓ **06. Una vez que hemos realizado el diagrama de flujo, ¿qué dos formas existen para escribirlo en un lenguaje de alto nivel?**
+a. Pseudocódigo y símbolos.
+**✅ b. Ordinogramas y pseudocódigo.**
+c. Ordinogramas y códigos.
+d. Pseudocódigo e instrucciones.
+
+### ❓ **07. ¿Cuáles son las dos formas a partir de las cuales podremos crear nuestros propios objetos?**
+**✅ a. Usando llaves o a través de la sentencia function.**
+b. Usando llaves o a través de la sentencia this.
+c. A través de la sentencia function y usando la sentencia this.
+d. Usando llaves y a través de la sentencia var.
+
+### ❓ **08. ¿Qué es la clase de un objeto?**
+a. La clase define a una función y asigna una función ya existente.
+b. La clase permite que un método tenga múltiples implementaciones, que se seleccionan en base al tipo objeto indicado al solicitar la ejecución del método.
+**✅ c. La clase es una plantilla que define las variables y los métodos que son comunes para todos los objetos de un cierto tipo.**
+d. La clase nos permite definir nuevos objetos a partir de otros que ya existe, los cuales heredan automáticamente todo su comportamiento, pero además pueden introducir características propias que las diferencian.
+
+### ❓ **09. ¿Qué significa la sigla POO?**
+a. Preparación Orientada a Objetos.
+b. Programas Orientados a Objetos.
+c. Programas de Orientación a Objetos.
+**✅ d. Programación Orientada a Objetos.**
+
+### ❓ **10. ¿Cuáles son las principales características del lenguaje orientado a objetos?**
+a. Abstracción, encapsulamiento, principio de ocultación, flexibilidad y herencia.
+**✅ b. Abstracción, encapsulamiento, principio de ocultación, polimorfismo y herencia.**
+c. Abstracción, encapsulamiento, flexibilidad, reusabilidad, mantenibilidad.
+d. Abstracción, encapsulamiento, principio de dinamismo, polimorfismo y herencia.
+
+---
+
+## 📖 E8_Control online (Unidad didáctica 2)
+
+### ❓ **01. ¿Dónde irán insertados los scripts?**
+a. No van insertado en ningún sitio.
+**✅ b. Dentro del archivo HTML.**
+c. Dentro del archivo HTTP.
+d. Dentro del archivo JavaScript.
+
+### ❓ **02. ¿Cuál es la forma de identificar un script dentro del lenguaje de marcas?**
+a. A través de su etiqueta identificativa <type>
+b. Es imposible su identificación.
+**✅ c. A través de su etiqueta identificativa <script>**
+d. A través de su etiqueta identificativa <html>
+
+### ❓ **03. ¿Cuál es el fragmento que se debe integrar dentro de un documento HTML?**
+a. <script type"text/javascript">.
+b. <script type=text/javascript>.
+c. <script type="textjavascript">.
+**✅ d. <script type="text/javascript">.**
+
+### ❓ **04. ¿Con qué elemento se recomiendan finalizar las instrucciones?**
+a. Con comillas dobles ("").
+b. Con los dos puntos (:).
+**✅ c. Con el punto y coma (;).**
+d. Con comillas simples ( ).
+
+### ❓ **05. ¿Cómo se denomina el elemento que realiza una acción sobre algún elemento de la página tras una interacción con el usuario?**
+a. Objeto.
+b. Script.
+c. Método.
+**✅ d. Evento.**
+
+### ❓ **06. ¿Qué elemento usaremos cuando necesitemos ejecutar un conjunto de acciones de forma habitual?**
+a. Eventos.
+**✅ b. Funciones.**
+c. Objetos.
+d. Instrucciones.
+
+### ❓ **07. ¿En qué consiste el script Diferido?**
+**✅ a. El script Diferido se carga con la página pero no se ejecuta hasta que el usuario realiza alguna acción, y se encuentran dentro del cuerpo del documento.**
+b. El script Diferido se ejecuta cuando se terminan de cargar todos los elementos de la página y se encuentra dentro del cuerpo del documento.
+c. El script Diferido se ejecuta cuando se terminan de cargar todos los elementos de la página y se encuentra dentro del encabezado del documento.
+d. El script Diferido se ejecuta en cuanto se carga la página y se define tanto en la cabecera como en el cuerpo del documento.
+
+### ❓ **08. ¿Cómo se denomina la ejecución que ocurre cuando el script es ejecutable al abrir la página?**
+a. Ejecución estándar.
+b. Ejecución actual.
+**✅ c. Ejecución directa.**
+d. Ejecución por un evento.
+
+### ❓ **09. ¿Cómo se denomina el evento que hace que JavaScript se active cuando se terminan de cargar todos los elementos de la página?**
+a. &
+b. Load.
+c. onUnLoad.
+**✅ d. onLoad.**
+
+### ❓ **10. ¿Qué ocurre cuando se genera un error en tiempo de ejecución?**
+a. Se produce cuando el script realiza una acción que el sistema no puede ejecutar, pero no podremos tener información sobre el error.
+**✅ b. Se produce cuando el script intenta realizar una acción que el sistema no puede ejecutar, lo cual crea una instancia de la clase Error, con información sobre el número del error o información descriptiva en una cadena de caracteres.**
+c. Se produce cuando el script intenta realizar una acción que el sistema no puede ejecutar, pero solo podremos tener información sobre el número que le identifica.
+d. Los scripts no suelen presentar errores.
+
+---
+
+## 📖 E13_Control online (Unidad didáctica 3)
+
+### ❓ **01. ¿Qué representa una variable?**
+a. Un espacio de memoria para usar los datos que se almacenen al momento.
+**✅ b. Un espacio de memoria donde almacenar datos que necesitaremos posteriormente para realizar acciones en nuestro código.**
+c. Una representación de un dato que no se usará.
+d. Un espacio de memoria que almacena datos pero que no realiza acciones.
+
+### ❓ **02. ¿Cómo se denomina el proceso de creación de una variable?**
+a. Iteración.
+b. Elaboración.
+**✅ c. Declaración.**
+d. Modificación.
+
+### ❓ **03. ¿Qué tres tipo de datos literales se admiten?**
+a. Booleanos, numéricos y variables.
+b. Numéricos, booleanos y lógicos.
+c. De texto, Booleanos y Nulos.
+**✅ d. Booleanos, numéricos y de texto.**
+
+### ❓ **04. ¿Qué nos permiten los operadores?**
+a. Hacer acciones sobre un script concreto.
+b. Dar un valor a una variable.
+**✅ c. Realizar cálculos o acciones sobre los datos que manejamos en un script para dar más funcionalidad.**
+d. Realizar cálculos sin que esto afecte al script.
+
+### ❓ **05. ¿Cómo se identifica el operador de asignación?**
+a. Por el símbolo de suma (+).
+b. Por el símbolo de igualdad (==).
+c. Por el símbolo mayor o igual que (>=).
+**✅ d. Por el símbolo igual (=).**
+
+### ❓ **06. ¿Qué resultado nos devuelve un operador lógico?**
+a. El operador lógico nos devuelve como resultado un valor verdadero.
+**✅ b. El operador lógico nos devuelve como resultado un valor verdadero o falso.**
+c. El operador lógico nos devuelve un valor null.
+d. El operador lógico nos devuelve como resultado un valor falso.
+
+### ❓ **07. ¿Qué operador realiza acciones sobre cadenas de caracteres?**
+**✅ a. El símbolo (+).**
+b. El símbolo (==).
+c. El símbolo (!=).
+d. El símbolo (++).
+
+### ❓ **08. ¿Qué sentencia usaremos cuando debamos comprobar entre decisiones verdadero/falso?**
+a. La sentencia var.
+**✅ b. La sentencia if()...else.**
+c. La sentencia if().
+d. La sentencia while.
+
+### ❓ **09. ¿Cómo se crea una función?**
+a. Primero usaremos la palabra function, después indicamos el nombre de ésta, y seguidamente las acciones. Después ésta es llamada incluyendo en el script una sentencia con el nombre de la función.
+**✅ b. Primero usamos la palabra function, después indicamos el nombre que queramos que tenga la función seguida obligatoriamente de paréntesis y escribimos las acciones que realizará la función encerradas entre llaves formando un bloque. Seguidamente deberá ser llamada incluyendo en el script una sentencia con el nombre de la función, seguida de los paréntesis.**
+c. Se indica el nombre de la función y entre corchete incluimos las acciones. Seguidamente ésta es llamada por una sentencia.
+d. Primero usamos la palabra function, después indicamos el nombre de la función, seguida de paréntesis, y después es llamada incluyendo en el script una sentencia con el nombre de la función.
+
+### ❓ **10. ¿Qué método usaremos cuando queramos mostrar un mensaje de diálogo que muestre los botones Aceptar y Cancelar?**
+a. El método eval().
+b. El método alert().
+c. El método prompt().
+**✅ d. El método confirm().**
+
+---
+
+## 📖 E15_Control online (Unidad didáctica 4)
+
+### ❓ **01. ¿Cuáles son los requerimientos básicos para empezar a programar scripts?**
+a. Un editor de textos.
+**✅ b. Un editor de textos y un navegador.**
+c. Un navegador.
+d. Un editor de textos y una consola.
+
+### ❓ **02. ¿Dónde irá contenido el script?**
+a. Entre las etiquetas HTML < head >< /head >, con su atributo.
+b. Entre las etiquetas HTML < script >< /html >.
+**✅ c. Entre las etiquetas HTML < script >< /script >, con el atributo type="text/javascript".**
+d. Entre las etiquetas HTML < script >< /script >, con el atributo type="javascript".
+
+### ❓ **03. ¿Dónde recomienda el estándar HTML colocar el script?**
+a. En el cuerpo de la página.
+b. Entre las etiquetas < head> y < body>.
+c. Dentro del título de la página.
+**✅ d. Dentro del encabezado de la página.**
+
+### ❓ **04. ¿Qué tipos de errores existen en JavaScript?**
+a. Errores sintácticos y de tiempo de ejecución.
+b. Errores lógicos y de ejecución.
+**✅ c. Errores sintácticos, errores en tiempo de ejecución y errores lógicos.**
+d. Errores sintácticos y lógicos.
+
+### ❓ **05. ¿Por qué aparecen los errores sintácticos?**
+a. Por usar una propiedad con el objeto.
+b. Por ejecutar mal una variable.
+c. Por un error en un bucle.
+**✅ d. Por escribir mal una palabra u omitirla.**
+
+### ❓ **06. ¿Por qué se producen los errores en tiempo de ejecución?**
+a. Por un defecto en la lógica de procedimiento.
+**✅ b. Por tratar de utilizar una variable no declarada o inicializada en una expresión, o por usar una propiedad o método con el objeto.**
+c. Por un mal uso de un Boolean.
+d. Por usar una mala sintaxis.
+
+### ❓ **07. ¿Para qué sirve la consola de errores de los navegadores?**
+**✅ a. Para abrir una ventana donde se muestran los errores del script y solucionar posibles errores.**
+b. Para probar los scripts en el navegador.
+c. Para buscar errores pero no se pueden solucionar.
+d. Para reescribir un script.
+
+### ❓ **08. ¿Qué es Firebug?**
+a. Una herramienta de desarrollo que se usa para depurar código perteneciente al navegador Opera.
+b. Una herramienta de desarrollo que se usa para depurar código perteneciente al navegador Google Chrome.
+**✅ c. Una herramienta de desarrollo que se usa para depurar código perteneciente al navegador Mozilla Firefox.**
+d. Una consola para buscar errores pertenecientes al navegador Mozilla Firefox.
+
+### ❓ **09. ¿Qué función podremos usar cuando intuyamos que se podría desatar un error en tiempo de ejecución?**
+a. La función try...cach.
+**✅ b. La función try...catch.**
+c. La función catch...try.
+d. La función var...catch.
+
+### ❓ **10. ¿Qué contiene el bloque de instrucciones try?**
+a. El código que sabremos que no generará un error.
+b. El código HTML.
+c. Todo el script.
+**✅ d. El código susceptible de generar un error.**
+
+---
+
+## 📖 E19_Control online (Unidad didáctica 5)
+
+### ❓ **01. ¿Para qué nos sirven los objetos en JavaScript?**
+a. Para manipular solo los navegadores.
+**✅ b. Para manipular tanto los navegadores como la página que se visualiza, llevar a cabo múltiples acciones y programarlas para manipular un elemento en concreto.**
+c. Para manipular solo la página que se visualiza.
+d. Para manipular solo algunos aspectos de una página, pero no realizar acciones.
+
+### ❓ **02. ¿Cuál es la propiedad principal de los objetos en JavaScript?**
+a. Cambiar su aspecto.
+b. Recopilar información.
+**✅ c. Recopilar información, cambiar la configuración de un objeto o su aspecto.**
+d. Cambiar la información de un objeto o su aspecto.
+
+### ❓ **03. ¿Cuál es el objeto de máximo nivel en la jerarquía de objetos?**
+a. El objeto forms.
+b. El objeto location.
+c. El objeto document.
+**✅ d. El objeto window.**
+
+### ❓ **04. ¿Qué objetos se encuentran en el segundo nivel de la jerarquía de objetos?**
+a. Document, forms, history y location.
+b. Window, frames, history y location.
+**✅ c. Document, frames, history y location.**
+d. Document, frames, history y navigator.
+
+### ❓ **05. ¿Cuáles son los objetos que se encuentran en el tercer nivel de la jerarquía?**
+a. Anchors, images, links y location.
+b. Forms, images, navigator y links.
+c. Document, anchors, forms y links.
+**✅ d. Anchors, forms, images y links.**
+
+### ❓ **06. ¿En qué parte de la jerarquía de objetos se encuentra el objeto Navigator?**
+a. En el segundo nivel de la jerarquía.
+**✅ b. No se encuentra en la jerarquía, si no que está aislado.**
+c. En el tercer nivel de la jerarquía.
+d. Es un subobjeto del tercer nivel de la jerarquía.
+
+### ❓ **07. ¿Para qué sirve el objeto document?**
+**✅ a. Para cambiar el contenido visualizado dentro de la ventana o marco, como el texto, imágenes, enlaces, formularios, colores o el título.**
+b. Para cambiar los enlaces del documento.
+c. Para hacer referencia a un documento actual.
+d. Para almacenar el historial de visitas del navegador.
+
+### ❓ **08. ¿Cómo podremos escribir texto en una página?**
+a. No podremos escribir texto en una página.
+b. Abriendo una corriente de salida con open() y escribiendo el texto.
+**✅ c. Abriendo una corriente de salida con open(), escribir el texto con write() o writeIn(), y cerrar la corriente de salida con close().**
+d. Abriendo y cerrando una corriente de salida.
+
+### ❓ **09. ¿Con qué objeto podremos cambiar y controlar los formularios de una página?**
+a. Con el objeto target.
+**✅ b. Con el objeto forms.**
+c. Con el objeto document.
+d. Con el objeto name.
+
+### ❓ **10. ¿Cuáles son los campos o controles del objeto forms?**
+a. Botones de comando y listas.
+b. Campos de texto y botones de comando.
+c. Botones de comando, flujo de escritura, otros botones y listas.
+**✅ d. Botones de comando, campos de texto, otros tipos de botones y listas.**
+
+---
+
+## 📖 E22_Control online (Unidad didáctica 6)
+
+### ❓ **01. ¿Qué es un evento?**
+a. Un evento es una acción que realiza el usuario sobre un elemento.
+**✅ b. Un evento es una acción que realiza el usuario sobre algún elemento de nuestra página o una acción que ocurre de forma programada.**
+c. Un evento es una acción que ocurre de forma programada.
+d. Un evento es un elemento de JavaScript que realiza una acción sobre una función.
+
+### ❓ **02. ¿Qué debemos configurar por cada evento con el que trabajemos?**
+a. Deberemos configurar las alertas de los eventos.
+b. Deberemos configurar el atributo de los eventos.
+**✅ c. Deberemos configurar un manipulador de eventos, el cual los ejecutará cada vez.**
+d. Deberemos configurar el evento adecuado a la etiqueta HTML.
+
+### ❓ **03. ¿Cuál es el primer paso para configurar un manipulador de eventos?**
+a. Añadir un objeto al manipulador de eventos.
+b. Añadir una sentencia al manipulador de eventos.
+c. Añadir el atributo de configuración del valor.
+**✅ d. Añadir el atributo de configuración del manipulador de eventos adecuado a la etiqueta HTML del objeto.**
+
+### ❓ **04. ¿Cuál es el segundo paso para configurar un manipulador de eventos?**
+a. Configurar el atributo a ejecutar manipulando el evento.
+b. Añadir el atributo de configuración del manipulador de eventos adecuado a la etiqueta HTML.
+**✅ c. Configurar el valor del atributo igual a la sentencia o función que deseemos que actúe como manipulador de eventos.**
+d. Configurar el valor del atributo de forma diferente a la sentencia que deseemos que actúe como manipulador de eventos.
+
+### ❓ **05. ¿Qué palabra clave usaremos para hacer referencia a un objeto que ha sido causado por el evento que se ha disparado?**
+a. Usaremos la palabra clave else.
+b. Usaremos la palabra clave try.
+c. Usaremos la palabra clave true.
+**✅ d. Usaremos la palabra clave this.**
+
+### ❓ **06. ¿Con qué elemento controlamos la escritura de scripts dinámicos?**
+a. Con el objeto document.
+**✅ b. Con el modelo de objeto de documento (DOM).**
+c. Con el objeto principal de la jerarquía: window.
+d. Con todos los objetos y subobjetos de la jerarquía.
+
+### ❓ **07. ¿Qué es un nodo en JavaScript?**
+**✅ a. Cualquier objeto dentro de un documento.**
+b. El elemento que hace referencia a un evento.
+c. Sólo los eventos que actúan con el usuario.
+d. Los objetos de JavaScript.
+
+### ❓ **08. ¿Qué es el nodo hijo?**
+a. El nodo hijo es el nodo que está al mismo nivel de otro.
+b. El nodo hijo es el que contiene uno o más nodos distintos.
+**✅ c. El nodo hijo es un nodo contenido dentro de otro.**
+d. El nodo hijo es el nodo que se refiere al texto que reside dentro de un bloque de etiquetas.
+
+### ❓ **09. ¿Qué evento usaremos para que se lance cuando el usuario añade o edite un cuadro de texto?**
+a. El evento onSelect.
+**✅ b. El evento onChange.**
+c. El evento onSubmit.
+d. El evento onFocus.
+
+### ❓ **10. ¿Qué acción se lanza con el evento onBlur?**
+a. Al mover el cursor del ratón.
+b. Al pulsar el usuario una tecla.
+c. Al tener un objeto el foco, es decir, que puede aceptar la entrada del formulario del usuario.
+**✅ d. Al perder un elemento el foco de aplicación, es decir, cuando el usuario retira el cursor de un elemento de la página.**
+
+---
+
+## 📖 E24_Control online (Unidad didáctica 7)
+
+### ❓ **01. ¿Qué página visitaremos si queremos encontrar información sobre el lenguaje de guiones y su estandarización?**
+a. ECMAScript.
+**✅ b. ECMA.**
+c. JAVA.
+d. JavaScript.
+
+### ❓ **02. ¿Cómo se denomina el sistema instructivo a través del cual aprenderemos paso a paso una determinada actividad?**
+a. Biblioteca.
+b. Foro.
+**✅ c. Tutorial.**
+d. Página Web.
+
+### ❓ **03. ¿Cómo se denomina el sitio web donde podremos encontrar soporte sobre un tema determinado?**
+a. Videotutorial.
+b. Tutorial.
+c. Biblioteca.
+**✅ d. Foro.**
+
+### ❓ **04. ¿Cómo se denomina el conjunto de subprogramas que nos ofrecen una interfaz?**
+a. Operador.
+b. Tutorial.
+**✅ c. Biblioteca.**
+d. Foro.
+
+### ❓ **05. ¿Qué tipo de operadores usaremos para realizar búsquedas más potentes y refinadas?**
+a. Operadores de incremento.
+b. Operadores de asignación.
+c. Operadores aritméticos.
+**✅ d. Operadores booleanos.**
+
+### ❓ **06. ¿Qué tres tipos de buscadores existen?**
+a. Índices, Motores de encuentro y Operadores.
+**✅ b. Índices, Motores de búsqueda y Metabuscadores.**
+c. Motores de búsqueda e Índices.
+d. Metabuscadores y Motores de operadores.
+
+### ❓ **07. ¿Si añadimos un cuadro de búsqueda en nuestro sitio web, dónde se alojaría la especificación del motor de búsqueda?**
+a. En nuestro sitio web.
+b. En el sitio web de Google.
+**✅ c. En nuestro sitio web y en Google.**
+d. En ningún sitio.
+
+### ❓ **08. ¿Qué operador usaremos para eliminar resultados en una búsqueda?**
+a. El operador barra vertical ( | ).
+b. El operador suma ( + ).
+**✅ c. El operador guión ( - ).**
+d. Los corchetes [ ].
+
+### ❓ **09. ¿Si descargamos un script muy extenso, de qué forma lo implementaremos en el código?**
+a. Insertándolo en la cabecera del documento HTML.
+**✅ b. A través de un archivo externo .js.**
+c. Insertándolo en el cuerpo del documento HTML.
+d. A través de un archivo externo .html.
+
+### ❓ **10. ¿Podrá el navegador ejecutar las sentencias dentro de un archivo externo .js?**
+a. No.
+b. No, sólo ejecutará las sentencias que se encuentran dentro de un archivo HTML.
+c. Sí, pero de forma diferente que para las sentencias que están dentro de un archivo HTML.
+**✅ d. Sí, lo ejecutará al igual que para las sentencias que están dentro de un archivo HTML.**
+
+---
+
+## 🏆 E25_Test final: Programación con lenguajes de guion en páginas web
+
+### ❓ **01. ¿Qué dos tipos de algoritmos existen?**
+a. Numéricos y computacionales.
+b. Computacionales y lógicos.
+c. Informales y de texto.
+**✅ d. Informales y computacionales.**
+
+### ❓ **02. ¿Qué elemento nos permite decir lo mismo que los algoritmos pero a partir de símbolos?**
+a. Grafismos.
+b. Constantes.
+c. Pseudocódigo.
+**✅ d. Diagrama de flujo.**
+
+### ❓ **03. ¿Qué es la clase de un objeto?**
+a. La clase define a una función y asigna una función ya existente.
+b. La clase permite que un método tenga múltiples implementaciones, que se seleccionan en base al tipo objeto indicado al solicitar la ejecución del método.
+**✅ c. La clase es una plantilla que define las variables y los métodos que son comunes para todos los objetos de un cierto tipo.**
+d. La clase nos permite definir nuevos objetos a partir de otros que ya existe, los cuales heredan automáticamente todo su comportamiento, pero además pueden introducir características propias que las diferencian.
+
+### ❓ **04. ¿Cuál es el fragmento que se debe integrar dentro de un documento HTML?**
+a. <script type"text/javascript">
+b. <script type=text/javascript>
+c. <script type="textjavascript">
+**✅ d. <script type="text/javascript">**
+
+### ❓ **05. ¿Qué elemento usaremos cuando necesitemos ejecutar un conjunto de acciones de forma habitual?**
+a. Eventos.
+**✅ b. Funciones.**
+c. Objetos.
+d. Instrucciones.
+
+### ❓ **06. ¿Qué ocurre cuando se genera un error en tiempo de ejecución?**
+a. Se produce cuando el script realiza una acción que el sistema no puede ejecutar, pero no podremos tener información sobre el error.
+**✅ b. Se produce cuando el script intenta realizar una acción que el sistema no puede ejecutar, lo cual crea una instancia de la clase Error, con información sobre el número del error o información descriptiva en una cadena de caracteres.**
+c. Se produce cuando el script intenta realizar una acción que el sistema no puede ejecutar, pero solo podremos tener información sobre el número que le identifica.
+d. Los scripts no suelen presentar errores.
+
+### ❓ **07. ¿Qué representa una variable?**
+a. Un espacio de memoria para usar los datos que se almacenen al momento.
+**✅ b. Un espacio de memoria donde almacenar datos que necesitaremos posteriormente para realizar acciones en nuestro código.**
+c. Una representación de un dato que no se usará.
+d. Un espacio de memoria que almacena datos pero que no realiza acciones.
+
+### ❓ **08. ¿Cómo se identifica el operador de asignación?**
+a. Por el símbolo de suma (+).
+b. Por el símbolo de igualdad (==).
+c. Por el símbolo mayor o igual que (>=).
+**✅ d. Por el símbolo igual (=).**
+
+### ❓ **09. ¿Cómo se crea una función?**
+a. Primero usaremos la palabra function, después indicamos el nombre de ésta, y seguidamente las acciones. Después ésta es llamada incluyendo en el script una sentencia con el nombre de la función.
+**✅ b. Primero usamos la palabra function, después indicamos el nombre que queramos que tenga la función seguida obligatoriamente de paréntesis y escribimos las acciones que realizará la función encerradas entre llaves formando un bloque. Seguidamente deberá ser llamada incluyendo en el script una sentencia con el nombre de la función, seguida de los paréntesis.**
+c. Se indica el nombre de la función y entre corchete incluimos las acciones. Seguidamente ésta es llamada por una sentencia.
+d. Primero usamos la palabra function, después indicamos el nombre de la función, seguida de paréntesis, y después es llamada incluyendo en el script una sentencia con el nombre de la función.
+
+### ❓ **10. ¿Dónde recomienda el estándar HTML colocar el script?**
+a. En el cuerpo de la página.
+b. Entre las etiquetas <head> y <body>.
+c. Dentro del título de la página.
+**✅ d. Dentro del encabezado de la página.**
+
+### ❓ **11. ¿Por qué se producen los errores en tiempo de ejecución?**
+a. Por un defecto en la lógica de procedimiento.
+**✅ b. Por tratar de utilizar una variable no declarada o inicializada en una expresión, o por usar una propiedad o método con el objeto.**
+c. Por un mal uso de un boolean.
+d. Por usar una mala sintaxis.
+
+### ❓ **12. ¿Qué es Firebug?**
+a. Una herramienta de desarrollo que se usa para depurar código perteneciente al navegador Opera.
+b. Una herramienta de desarrollo que se usa para depurar código perteneciente al navegador Google Chrome.
+**✅ c. Una herramienta de desarrollo que se usa para depurar código perteneciente al navegador Mozilla Firefox.**
+d. Una consola para buscar errores pertenecientes al navegador Mozilla Firefox.
+
+### ❓ **13. ¿Cuál es la propiedad principal de los objetos en JavaScript?**
+a. Cambiar su aspecto.
+b. Recopilar información.
+**✅ c. Recopilar información, cambiar la configuración de un objeto o su aspecto.**
+d. Cambiar la información de un objeto o su aspecto.
+
+### ❓ **14. ¿Para qué sirve el objeto Document?**
+**✅ a. Para cambiar el contenido visualizado dentro de la ventana o marco, como el texto, imágenes, enlaces, formularios, colores o el título.**
+b. Para cambiar los enlaces del documento.
+c. Para hacer referencia a un documento actual.
+d. Para almacenar el historial de visitas del navegador.
+
+### ❓ **15. ¿Cuáles son los campos o controles del objeto Forms?**
+a. Botones de comando y Listas.
+b. Campos de texto y Botones de comando.
+c. Botones de comando, Flujo de escritura, Otros botones y Listas.
+**✅ d. Botones de comando, Campos de texto, Otros tipos de botones y Listas.**
+
+### ❓ **16. ¿Qué es un evento?**
+a. Un evento es una acción que realiza el usuario sobre un elemento.
+**✅ b. Un evento es una acción que realiza el usuario sobre algún elemento de nuestra página o una acción que ocurre de forma programada.**
+c. Un evento es una acción que ocurre de forma programada.
+d. Un evento es un elemento de JavaScript que realiza una acción sobre una función.
+
+### ❓ **17. ¿Cuál es el primer paso para configurar un manipulador de eventos?**
+a. Añadir un objeto al manipulador de eventos.
+b. Añadir una sentencia al manipulador de eventos.
+c. Añadir el atributo de configuración del valor.
+**✅ d. Añadir el atributo de configuración del manipulador de eventos adecuado a la etiqueta HTML del objeto.**
+
+### ❓ **18. ¿Cuál es el segundo paso para configurar un manipulador de eventos?**
+a. Configurar el atributo a ejecutar manipulando el evento.
+b. Añadir el atributo de configuración del manipulador de eventos adecuado a la etiqueta HTML.
+**✅ c. Configurar el valor del atributo igual a la sentencia o función que deseemos que actúe como manipulador de eventos.**
+d. Configurar el valor del atributo de forma diferente a la sentencia que deseemos que actúe como manipulador de eventos.
+
+### ❓ **19. ¿Qué palabra clave usaremos para hacer referencia a un objeto que ha sido causado por el evento que se ha disparado?**
+a. Usaremos la palabra clave else.
+b. Usaremos la palabra clave try.
+c. Usaremos la palabra clave true.
+**✅ d. Usaremos la palabra clave this.**
+
+### ❓ **20. ¿Qué página visitaremos en la que podremos encontrar información sobre el lenguaje de guiones y su estandarización?**
+a. ECMAScript.
+**✅ b. ECMA.**
+c. JAVA.
+d. JavaScript.
+
+---
+
+# 📚 MF0951_2_UF1306 - TESTS DE EXAMEN ADICIONALES
+## Pruebas de funcionalidades y optimización de páginas web
+
+---
+
+## 📖 E3_Control online (Unidad didáctica 1)
+
+### ❓ **01. El proceso de validación de datos en páginas web:**
+a. Es una cuestión solo de integridad de los datos.
+**✅ b. Es una cuestión de seguridad e integridad de los datos.**
+c. Es lo mismo que verificarlos.
+d. No es una cuestión importante en páginas web.
+
+### ❓ **02. Los datos de entrada de una página web:**
+a. Son adquiridos exclusivamente a través de formularios.
+**✅ b. Ingresan en el sistema a través de cualquier elemento de la Interfaz de Usuario.**
+c. Pueden ser síncronos o asíncronos.
+d. Se almacenan en AJAX para su posterior proceso y verificación.
+
+### ❓ **03. Validar un tipo de dato supone:**
+**✅ a. Comprobar que sigue el patrón adecuado al tipo de dato de entrada.**
+b. Comprobar que es consistente con la lógica del negocio.
+c. Comprobar que aunque no sea del tipo adecuado, tenga sentido.
+d. Evitar que contenga números y letras mezclados.
+
+### ❓ **04. Las validaciones sobre datos de entrada pueden ser clasificadas, de forma general, en tres grandes grupos:**
+a. Obligatorias, relativas y condicionales.
+b. De lado de cliente, de lado de servidor y cruzadas.**
+**✅ c. Validaciones alfabéticas, numéricas y de fecha.
+d. Todas las anteriores son correctas.
+
+### ❓ **05. Los códigos postales en España están compuestos por 5 cifras. Las dos primeras indican la provincia incluyendo Ceuta y Melilla y están comprendidas entre 01 y 52. La expresión regular que valida un código postal español según la definición anterior es la siguiente:**
+a. [01-52][0-9]{3}.
+b. [01-52][0-9]{0,3}.
+c. [0-5][0-9][0-9]{3}.
+**✅ d. (0[1-9]|5[0-2]|[1-4][0-9])[0-9]{3}.**
+
+### ❓ **06. Es posible validar expresiones regulares en el lado del cliente utilizando:**
+**✅ a. El método match() del objeto string, el método test del objeto RegExp o el atributo pattern en una entrada de formulario HTML5.**
+b. El método match() del objeto RegExp, el método test del objeto string o el atributo pattern en una entrada de formulario HTML5.
+c. El objeto match() del método string y el objeto test del método RegExp.
+d. Ninguna de las anteriores es correcta.
+
+### ❓ **07. Los principales tipos de datos de los formularios HTML5 son:**
+a. Numeric, alphanumeric y mixed.
+**✅ b. Text, number, date, url y email.**
+c. Test, pattern y regExp.
+d. Month, date y day.
+
+### ❓ **08. En el registro de un nuevo usuario en una red social:**
+a. Tanto la validación como la verificación se realizan en el lado del cliente.
+b. La validación comprueba si el nombre de usuario está disponible.
+**✅ c. El proceso de validación comprueba que el nombre de usuario está bien formado y el de verificación si este se encuentra disponible.**
+d. El proceso de verificación se asegura que el nombre de usuario sea seguro y el de validación que esté disponible en el servidor.
+
+### ❓ **09. AJAX es el acrónimo de:**
+**✅ a. Asynchronous JavaScript And XML.**
+b. Asimetric JavaScript And XML.
+c. Aritmetic Javascript Language eXchanging System.
+d. Amsterdamsche Football Club Ajax.
+
+### ❓ **10. Para poder hacer uso de la tecnología AJAX es necesario:**
+a. Descargar la librería JQuery y escribir parte del código en PHP.
+**✅ b. No es necesario descargar nada, AJAX es javascript nativo.**
+c. Hace falta hacer un include del módulo AJAX de PHP.
+d. Saber programar el lenguaje AJAX, aunque no sepamos PHP.
+
+---
+
+## 📖 E7_Control online (Unidad didáctica 2)
+
+### ❓ **01. ¿Cuál es la etiqueta correcta de una imagen?**
+a. Image.
+b. Imag.
+**✅ c. Img.**
+d. Imagen.
+
+### ❓ **02. Background es:**
+a. El nombre con el que se designa a la imagen de sustitución en un rollover.
+**✅ b. La imagen de fondo de nuestra web.**
+c. Un atributo del formulario.
+d. Ninguna de las respuestas es correcta.
+
+### ❓ **03. Para el posicionamiento SEO es importante el peso de las imágenes:**
+a. No. Su peso no influye.
+b. Importan solo las que tienen formato .png.
+**✅ c. Las que menos pesan.**
+d. Da lo mismo el formato y el peso.
+
+### ❓ **04. HTML:**
+a. Es un lenguaje para trabajar exclusivamente con texto.
+b. Es un lenguaje para trabajar exclusivamente con imágenes.
+c. Es un lenguaje indistinto.
+**✅ d. Es un lenguaje creado para texto. Las imágenes fue un complemento extra.**
+
+### ❓ **05. La etiqueta de ruptura de línea es <...>:**
+a. bq.
+b. bd.
+**✅ c. br.**
+d. bt.
+
+### ❓ **06. Text-align:**
+**✅ a. Es la alineación de un texto.**
+b. Es un texto decorado.
+c. Es un texto subrayado.
+d. Es un texto alienígena.
+
+### ❓ **07. marquee es la etiqueta que designa:**
+a. El marcado de un texto.
+b. El rollover de una imagen.
+**✅ c. Un texto en movimiento.**
+d. El final de una tabla.
+
+### ❓ **08. Un marco es:**
+a. Un objeto inútil.
+b. Un cuadro con la foto de nuestra pantalla de fondo.
+**✅ c. División de la pantalla en varias áreas independientes unas de otras.**
+d. Un tipo de documento.
+
+### ❓ **09. ¿Qué designa el alto de un marco?**
+**✅ a. Height.**
+b. Width.
+c. Left.
+d. Top.
+
+### ❓ **10. La etiqueta de una capa es:**
+**✅ a. Div.**
+b. Vis.
+c. Iz.
+d. Al.
+
+---
+
+## 📖 E10_Control online (Unidad didáctica 3)
+
+### ❓ **01. Añadir una metaetiqueta a la página principal:**
+a. Solo sirve para que Internet Explorer lea correctamente el código de nuestra página.
+**✅ b. Demuestra que se tiene acceso a los archivos originales.**
+c. No tiene ninguna utilidad. Solo ensucia el código.
+d. La etiqueta solo es efectiva si se utiliza Mozilla Firefox.
+
+### ❓ **02. Cuando la barra de direcciones aparece en color verde, es porque:**
+a. La página que visualizamos cumple con los requisitos medio ambientales.
+**✅ b. Es una página confiable.**
+c. Es el color obligatorio para los dominios .org.
+d. Es un ftp://.
+
+### ❓ **03. Se puede utilizar para emplear un temporizador en la consola:**
+a. Console.table().
+b. Console.assert().
+**✅ c. Console.time().**
+d. Console.timeEnd.
+
+### ❓ **04. Su principal propósito es inspeccionar el Document Object Model tree de los documentos basados en HTML y XML:**
+**✅ a. Inspector DOM.**
+b. Opera Dragonfly.
+c. IE Developer Toolbar.
+d. Debugbar.
+
+### ❓ **05. En un código de colores el correcto sería:**
+a. color:
+b. background-color:**
+c. color: blanco;.
+**✅ d. color:
+
+### ❓ **06. ¿Qué significa DOM?**
+a. Object Document Model.
+b. Document Model Object.
+**✅ c. Document Object Model.**
+d. Doc and Object Model.
+
+### ❓ **07. Firefox es uno de los navegadores más populares:**
+a. Porque utiliza lo último en tecnología.
+**✅ b. Porque sigue los estándares de W3C.**
+c. Porque con él, no es necesario limpiar el código.
+d. Genera sólo las CSS.
+
+### ❓ **08. La librería JavaScript IE7-js:**
+a. Inserta en el código un generador automático de cambio de idioma.
+b. Nos posiciona automáticamente.
+c. Legitimiza la página con el certificado digital.
+**✅ d. Se utiliza para hacer que Internet Explorer se comporte como los navegadores modernos y acepte los estándares del HTML5.**
+
+### ❓ **09. Se utilizan los plug-ins:**
+a. En todas las páginas web.
+b. En las páginas creadas con DreamWeaver.
+**✅ c. En aquella en la que hay elementos audiovisuales o interactivos.**
+d. No es necesario utilizar este elemento.
+
+### ❓ **10. Para revisar si el código HTML o el de estilo CSS contiene errores, se realiza con:**
+**✅ a. Validador W3C.**
+b. Con la tecla F12.
+c. Con la tecla F5.
+d. Es indistinto que el código contenga errores.
+
+---
+
+## 🏆 E11_Test final: Pruebas de funcionalidades y optimización de páginas web
+
+### ❓ **01. Los datos de entrada de una página web:**
+a. Son adquiridos exclusivamente a través de formularios.
+**✅ b. Ingresan en el sistema a través de cualquier elemento de la Interfaz de Usuario.**
+c. Pueden ser síncronos o asíncronos.
+d. Se almacenan en AJAX para su posterior proceso y verificación.
+
+### ❓ **02. Un ejemplo de aplicación vulnerable podría ser:**
+a. Un formulario en el que no se valida si la edad del usuario se corresponde con la fecha de nacimiento.**
+b. Una página web que permite que el usuario pulse combinaciones de teclas potencialmente peligrosas como CTRL + ALT + SUPR.
+c. Una web en la que se puede ver fácilmente el código fuente HTML y javascript.
+**✅ d. Una web que no valida la información contenida en las cookies de usuario en ningún caso.
+
+### ❓ **03. Validar los datos de entrada en el lado del cliente:**
+**✅ a. No supone estar a salvo de un ataque mientras no se validen los datos también en el lado del servidor.**
+b. Garantiza estar a salvo de ataque malintencionados sin necesidad de hacer nada más.
+c. Asegura que se respete la lógica del negocio.
+d. Es un proceso no relacionado con los tipos de datos de entrada que se espera recibir.
+
+### ❓ **04. Las validaciones alfanuméricas tienen como objetivo:**
+a. Verificar si los datos se encuentran ordenados en orden alfabético o alfabético inverso.
+b. Comprobar si existe algún error de tipo ortográfico en las entradas de usuario.
+**✅ c. Asegurarse de que las entradas de usuario están formadas exclusivamente por caracteres alfanuméricos junto con los signos de puntuación admitidos como válidos.**
+d. Ninguna de las anteriores es correcta.
+
+### ❓ **05. La información genética está escrita en base a cuatro bases nitrogenadas: Adenina (A), Guanina (G), Citosina (C) y Tiamina (T) con el siguiente formato: ACG-CCC-GGC-TTA-ATG, etc. Considerando el "guión" de separación como obligatorio, ¿cuál sería la expresión regular - simplificada - del ADN?**
+a. ([A-T]{3}\-)*[A-T].
+**✅ b. ([AGCT]{3}\-)*[AGCT]{3}.**
+c. [A?G?C?T?]+\-.
+d. ^((AGCT)?-).
+
+### ❓ **06. Es posible validar el contenido de un campo de formulario en el lado del cliente...**
+**✅ a. ... definiendo una función de validación javascript que se dispare cuando se produzca un evento onchange sobre dicho campo.**
+b. ... solo en el momento en que el usuario hace click sobre el botón "Enviar".
+c. ... asignándole una función validateTrigger().
+d. ... creando un trigger que controle la validación en el lado del servidor.
+
+### ❓ **07. Un ejemplo de verificación de un dato de entrada sería:**
+a. Comprobar que una fecha existe realmente en el calendario.
+b. Asegurarse que una cadena de texto se corresponde con una dirección de e-mail válida.
+c. Verificar que una temperatura se encuentra dentro de un rango razonable (por ejemplo entre -50º C y +60º C).
+**✅ d. Enviar un SMS a un cliente con un código para verificar que el número de móvil que nos proporcionó está realmente a su nombre.**
+
+### ❓ **08. Iframe es:**
+a. El mapa utilizado para un mapa de imagen.
+b. El valor para un objeto.
+c. La imagen a mostrar.
+**✅ d. Marco flotante.**
+
+### ❓ **09. Las imágenes en archivo PNG:**
+**✅ a. Tienen un tamaño más pequeño cuando la imagen tiene un número reducido de colores sólidos.**
+b. Tiene las mismas ventajas que una imagen JPEG.
+c. Es una imagen con gran número de colores que han sido comprimidas en un alto grado para reducir su tamaño.
+d. Este formato de imagen, no se recomienda en actualidad. No es reconocido por los navegadores actuales.
+
+### ❓ **10. Font face:**
+a. Es la única etiqueta que no necesita cierre.
+b. El texto entre estas etiquetas aparecerá tachado.
+c. Le indica al navegador que muestre el texto entre las etiquetas en letra grande.
+**✅ d. Permite escoger la fuente en la que se desea que el navegador muestre el texto.**
+
+### ❓ **11. La etiqueta básica para una marquesina es:**
+**✅ a. <marquee>Texto</marquee>**
+b. <marquee behavior="ALTERNATE">Texto</marquee>
+c. <marquee direction="LEFT">Texto</marquee>
+d. <marquee scrollamount="150">Texto</marquee>
+
+### ❓ **12. Para que en un marco, aparezca la barra de desplazamiento, hay que utilizar:**
+a. <frame scrolling='auto'>
+**✅ b. <frame scrolling='yes'>**
+c. <frame scrolling='no'>
+d. <frame scrolling='none'>
+
+### ❓ **13. Un archivo *.js, es un archivo:**
+**✅ a. de texto plano que contiene scripts de JavaScript.**
+b. Archivo de texto con formato.
+c. Programa Ejecutable.
+d. Fragmentos de archivos recuperados.
+
+### ❓ **14. Al utilizar Hidden en una capa, nos indica:**
+a. Visibilidad según el navegador.
+b. Se muestra la capa mientras la página a la que pertenece también se esté mostrando.
+c. Muestra la capa, aunque la página no se esté viendo.
+**✅ d. La capa está oculta.**
+
+### ❓ **15. Para verificar la legitimidad de una página, es necesario:**
+**✅ a. Comprobar su certificado digital.**
+b. Cerciorarnos de que la barra de direcciones es de color azul.
+c. No es necesaria esta verificación.
+d. Comprobar que en la barra de direcciones aparece un candado.
+
+### ❓ **16. Las estadísticas de tráficos nos permiten:**
+**✅ a. Verificar los "puntos calientes" de nuestro sitio web.
+b. Conocer cuáles son las páginas de nuestra web con menor seguimiento.
+c. Optimizar nuestro sitio para su posicionamiento.**
+d. Comprobar que enlaces de nuestro sitio funcionan correctamente.
+
+### ❓ **17. El atributo Alt:**
+a. No es necesaria su utilización.
+**✅ b. Son imprescindibles para cumplir con las normas de accesibilidad.**
+c. Nos muestran la imagen en tamaño reducido.
+d. Se utilizan para identificar la imagen en sistemas Unix.
+
+### ❓ **18. Console.table() se utiliza para:**
+a. Emplear un temporizador de consola.
+b. Medir cuando se ejecuta una determinada parte del código.
+**✅ c. Mostrar datos de salidas de una matriz de matrices.**
+d. Poner a prueba si las expresiones son verdaderas o falsas.
+
+### ❓ **19. Modernizr nos permite:**
+a. Hace que nuestras media queries se ejecuten correctamente en navegadores que no las soportan.
+b. Hace que se reconozcan los nuevos tags de HTML5 en navegadores que no lo soportan.
+**✅ c. Permite detectar características de HTML5 y CSS3 en el navegador que abre la página web y actuar en consecuencia.**
+d. Permite el uso de url's amigables y facilita el desarrollo de aplicaciones ajax compatibles con el máximo de navegadores posible.
+
+### ❓ **20. La Compatibilidad de IE7, o menor, con IE8, se escribe de la siguiente manera:**
+a. <script src='http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE7.js'></script>
+**✅ b. <script src='http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE8.js'></script>**
+c. <script src='http://ie7-js.googlecode.com/svn/version/2.1(beta4)/global.js'></script>
+d. <script src='http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js'></script>
+
+---

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cálculos Matemáticos</title>
+</head>
+<body>
+  <h1>Cálculos Matemáticos con Entrada del Usuario</h1>
+
+  <div class="container">
+    <h2>Ejercicio 11 - Área y perímetro de un cuadrado</h2>
+    <p>Pide al usuario el lado de un cuadrado y muestra el área (lado²) y el perímetro (4 × lado).</p>
+    <button id="ejercicio11">Ejercicio 11</button>
+    <script>
+      // Ejercicio 11 - Cuadrado
+      document.getElementById('ejercicio11').addEventListener('click', () => {
+        let lado = parseFloat(prompt("Introduce el lado del cuadrado:"));
+        
+        if (isNaN(lado) || lado <= 0) {
+          alert("Por favor, introduce un número válido para el lado.");
+          return;
+        }
+        
+        let area = lado * lado;
+        let perimetro = 4 * lado;
+        
+        alert(`Cuadrado de lado ${lado}:\nÁrea: ${area.toFixed(2)}\nPerímetro: ${perimetro.toFixed(2)}`);
+      });
+    </script>
+  </div>
+
+  <div class="container">
+    <h2>Ejercicio 12 - Conversión Celsius a Fahrenheit</h2>
+    <p>Pide la temperatura en Celsius y muestra su equivalente en Fahrenheit: F = C × 1.8 + 32</p>
+    <button id="ejercicio12">Ejercicio 12</button>
+    <script>
+      // Ejercicio 12 - Celsius a Fahrenheit
+      document.getElementById('ejercicio12').addEventListener('click', () => {
+        let celsius = parseFloat(prompt("Introduce la temperatura en Celsius:"));
+        
+        if (isNaN(celsius)) {
+          alert("Por favor, introduce un número válido.");
+          return;
+        }
+        
+        let fahrenheit = celsius * 1.8 + 32;
+        
+        alert(`${celsius}°C = ${fahrenheit.toFixed(2)}°F`);
+      });
+    </script>
+  </div>
+
+  <div class="container">
+    <h2>Ejercicio 13 - Volumen de una esfera</h2>
+    <p>Pide el radio de una esfera y muestra el volumen: V = (4/3) × π × r³</p>
+    <button id="ejercicio13">Ejercicio 13</button>
+    <script>
+      // Ejercicio 13 - Volumen esfera
+      document.getElementById('ejercicio13').addEventListener('click', () => {
+        let radio = parseFloat(prompt("Introduce el radio de la esfera:"));
+        
+        if (isNaN(radio) || radio <= 0) {
+          alert("Por favor, introduce un número válido para el radio.");
+          return;
+        }
+        
+        let volumen = (4/3) * Math.PI * Math.pow(radio, 3);
+        
+        alert(`Esfera de radio ${radio}:\nVolumen: ${volumen.toFixed(2)} unidades cúbicas`);
+      });
+    </script>
+  </div>
+
+  <div class="container">
+    <h2>Ejercicio 14 - Distancia recorrida</h2>
+    <p>Pide velocidad y tiempo, y muestra la distancia: Distancia = Velocidad × Tiempo</p>
+    <button id="ejercicio14">Ejercicio 14</button>
+    <script>
+      // Ejercicio 14 - Distancia
+      document.getElementById('ejercicio14').addEventListener('click', () => {
+        let velocidad = parseFloat(prompt("Introduce la velocidad:"));
+        let tiempo = parseFloat(prompt("Introduce el tiempo:"));
+        
+        if (isNaN(velocidad) || isNaN(tiempo) || velocidad < 0 || tiempo < 0) {
+          alert("Por favor, introduce números válidos.");
+          return;
+        }
+        
+        let distancia = velocidad * tiempo;
+        
+        alert(`Velocidad: ${velocidad}\nTiempo: ${tiempo}\nDistancia recorrida: ${distancia.toFixed(2)}`);
+      });
+    </script>
+  </div>
+
+  <div class="container">
+    <h2>Ejercicio 15 - Energía cinética</h2>
+    <p>Pide masa y velocidad, y muestra la energía cinética: Ec = 0.5 × masa × velocidad²</p>
+    <button id="ejercicio15">Ejercicio 15</button>
+    <script>
+      // Ejercicio 15 - Energía cinética
+      document.getElementById('ejercicio15').addEventListener('click', () => {
+        let masa = parseFloat(prompt("Introduce la masa (kg):"));
+        let velocidad = parseFloat(prompt("Introduce la velocidad (m/s):"));
+        
+        if (isNaN(masa) || isNaN(velocidad) || masa <= 0 || velocidad < 0) {
+          alert("Por favor, introduce números válidos.");
+          return;
+        }
+        
+        let energiaCinetica = 0.5 * masa * Math.pow(velocidad, 2);
+        
+        alert(`Masa: ${masa} kg\nVelocidad: ${velocidad} m/s\nEnergía cinética: ${energiaCinetica.toFixed(2)} J`);
+      });
+    </script>
+  </div>
+
+  <div class="container">
+    <h2>Ejercicio 16 - Cálculo de la fuerza</h2>
+    <p>Pide masa y aceleración, y muestra la fuerza: Fuerza = masa × aceleración</p>
+    <button id="ejercicio16">Ejercicio 16</button>
+    <script>
+      // Ejercicio 16 - Fuerza
+      document.getElementById('ejercicio16').addEventListener('click', () => {
+        let masa = parseFloat(prompt("Introduce la masa (kg):"));
+        let aceleracion = parseFloat(prompt("Introduce la aceleración (m/s²):"));
+        
+        if (isNaN(masa) || isNaN(aceleracion) || masa <= 0) {
+          alert("Por favor, introduce números válidos.");
+          return;
+        }
+        
+        let fuerza = masa * aceleracion;
+        
+        alert(`Masa: ${masa} kg\nAceleración: ${aceleracion} m/s²\nFuerza: ${fuerza.toFixed(2)} N`);
+      });
+    </script>
+  </div>
+
+</body>
+</html>

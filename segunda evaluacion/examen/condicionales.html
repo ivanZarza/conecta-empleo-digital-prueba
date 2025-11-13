@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Condicionales</title>
+</head>
+<body>
+  <h1>Condicionales según Valores</h1>
+
+  <div class="container">
+    <h2>Ejercicio 17 - Clasificación de edad</h2>
+    <p>Pide la edad del usuario y muestra si es "niño", "adolescente", "adulto" o "mayor".</p>
+    <button id="ejercicio17">Ejercicio 17</button>
+    <script>
+      // Ejercicio 17 - Clasificación edad
+      document.getElementById('ejercicio17').addEventListener('click', () => {
+        let edad = parseInt(prompt("Introduce tu edad:"));
+        
+        if (isNaN(edad) || edad < 0) {
+          alert("Por favor, introduce una edad válida.");
+          return;
+        }
+        
+        let clasificacion;
+        
+        if (edad < 13) {
+          clasificacion = "niño";
+        } else if (edad < 18) {
+          clasificacion = "adolescente";
+        } else if (edad < 65) {
+          clasificacion = "adulto";
+        } else {
+          clasificacion = "mayor";
+        }
+        
+        alert(`Edad: ${edad} años\nClasificación: ${clasificacion}`);
+      });
+    </script>
+  </div>
+
+  <div class="container">
+    <h2>Ejercicio 18 - Evaluación de nota escolar</h2>
+    <p>Pide una nota del 0 al 10 y muestra si es "Suspenso", "Aprobado", "Notable" o "Sobresaliente".</p>
+    <button id="ejercicio18">Ejercicio 18</button>
+    <script>
+      // Ejercicio 18 - Evaluación nota
+      document.getElementById('ejercicio18').addEventListener('click', () => {
+        let nota = parseFloat(prompt("Introduce una nota del 0 al 10:"));
+        
+        if (isNaN(nota) || nota < 0 || nota > 10) {
+          alert("Por favor, introduce una nota válida entre 0 y 10.");
+          return;
+        }
+        
+        let evaluacion;
+        
+        if (nota < 5) {
+          evaluacion = "Suspenso";
+        } else if (nota < 7) {
+          evaluacion = "Aprobado";
+        } else if (nota < 9) {
+          evaluacion = "Notable";
+        } else {
+          evaluacion = "Sobresaliente";
+        }
+        
+        alert(`Nota: ${nota}\nEvaluación: ${evaluacion}`);
+      });
+    </script>
+  </div>
+
+  <div class="container">
+    <h2>Ejercicio 19 - Clasificación de velocidad</h2>
+    <p>Pide una velocidad y muestra si es "Muy lenta", "Normal", "Rápida" o "Excesiva".</p>
+    <button id="ejercicio19">Ejercicio 19</button>
+    <script>
+      // Ejercicio 19 - Clasificación velocidad
+      document.getElementById('ejercicio19').addEventListener('click', () => {
+        let velocidad = parseFloat(prompt("Introduce la velocidad (km/h):"));
+        
+        if (isNaN(velocidad) || velocidad < 0) {
+          alert("Por favor, introduce una velocidad válida.");
+          return;
+        }
+        
+        let clasificacion;
+        
+        if (velocidad < 30) {
+          clasificacion = "Muy lenta";
+        } else if (velocidad <= 80) {
+          clasificacion = "Normal";
+        } else if (velocidad <= 120) {
+          clasificacion = "Rápida";
+        } else {
+          clasificacion = "Excesiva";
+        }
+        
+        alert(`Velocidad: ${velocidad} km/h\nClasificación: ${clasificacion}`);
+      });
+    </script>
+  </div>
+
+</body>
+</html>

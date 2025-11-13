@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Números y Arrays</title>
+</head>
+<body>
+  <h1>Números y Arrays</h1>
+
+  <div class="container">
+    <h2>Ejercicio 20 - Múltiplo de 3</h2>
+    <p>Pide un número y muestra si es divisible por 3.</p>
+    <button id="ejercicio20">Ejercicio 20</button>
+    <script>
+      // Ejercicio 20 - Múltiplo de 3
+      document.getElementById('ejercicio20').addEventListener('click', () => {
+        let numero = parseInt(prompt("Introduce un número:"));
+        
+        if (isNaN(numero)) {
+          alert("Por favor, introduce un número válido.");
+          return;
+        }
+        
+        if (numero % 3 === 0) {
+          alert(`El número ${numero} SÍ es múltiplo de 3.`);
+        } else {
+          alert(`El número ${numero} NO es múltiplo de 3.`);
+        }
+      });
+    </script>
+  </div>
+
+  <div class="container">
+    <h2>Ejercicio 21 - Array de colores favoritos</h2>
+    <p>Crea un array con 10 colores y muéstralos con un bucle forEach.</p>
+    <button id="ejercicio21">Ejercicio 21</button>
+    <script>
+      // Ejercicio 21 - Array colores con forEach
+      document.getElementById('ejercicio21').addEventListener('click', () => {
+        let colores = [
+          "Rojo", "Azul", "Verde", "Amarillo", "Naranja",
+          "Morado", "Rosa", "Negro", "Blanco", "Gris"
+        ];
+        
+        let resultado = "Lista de colores favoritos:\n\n";
+        
+        colores.forEach((color, indice) => {
+          resultado += `${indice + 1}. ${color}\n`;
+        });
+        
+        alert(resultado);
+      });
+    </script>
+  </div>
+
+  <div class="container">
+    <h2>Ejercicio 22 - Array de países con índices</h2>
+    <p>Crea un array con 10 países y muéstralos usando array[0], array[1], etc.</p>
+    <button id="ejercicio22">Ejercicio 22</button>
+    <script>
+      // Ejercicio 22 - Array países con índices
+      document.getElementById('ejercicio22').addEventListener('click', () => {
+        let paises = [
+          "España", "Francia", "Italia", "Alemania", "Portugal",
+          "Reino Unido", "Holanda", "Bélgica", "Suiza", "Austria"
+        ];
+        
+        let resultado = "Lista de países (acceso por índice):\n\n";
+        
+        resultado += `paises[0]: ${paises[0]}\n`;
+        resultado += `paises[1]: ${paises[1]}\n`;
+        resultado += `paises[2]: ${paises[2]}\n`;
+        resultado += `paises[3]: ${paises[3]}\n`;
+        resultado += `paises[4]: ${paises[4]}\n`;
+        resultado += `paises[5]: ${paises[5]}\n`;
+        resultado += `paises[6]: ${paises[6]}\n`;
+        resultado += `paises[7]: ${paises[7]}\n`;
+        resultado += `paises[8]: ${paises[8]}\n`;
+        resultado += `paises[9]: ${paises[9]}\n`;
+        
+        alert(resultado);
+      });
+    </script>
+  </div>
+
+</body>
+</html>

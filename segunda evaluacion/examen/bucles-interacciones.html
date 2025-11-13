@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bucles e Iteraciones</title>
+</head>
+<body>
+  <h1>Bucles e Iteraciones</h1>
+
+  <div class="container">
+    <h2>Ejercicio 23 - Adivinar palabra secreta</h2>
+    <p>Pide al usuario que adivine la palabra "Patata" hasta que lo consiga.</p>
+    <button id="ejercicio23">Ejercicio 23</button>
+    <script>
+      // Ejercicio 23 - Adivinar palabra
+      document.getElementById('ejercicio23').addEventListener('click', () => {
+        const palabraSecreta = "Patata";
+        let intento;
+        
+        while (intento !== palabraSecreta) {
+          intento = prompt("Adivina la palabra secreta:");
+          
+          if (intento === null) {
+            alert("Juego cancelado.");
+            return;
+          }
+          
+          if (intento !== palabraSecreta) {
+            alert(`"${intento}" no es correcto. ¡Inténtalo de nuevo!`);
+          }
+        }
+        
+        alert(`¡CORRECTO! La palabra secreta era "${palabraSecreta}"`);
+      });
+    </script>
+  </div>
+
+  <div class="container">
+    <h2>Ejercicio 24 - Confirmar nombre de usuario</h2>
+    <p>Pide un nombre y luego repite la pregunta hasta que el usuario confirme que es correcto.</p>
+    <button id="ejercicio24">Ejercicio 24</button>
+    <script>
+      // Ejercicio 24 - Confirmar nombre
+      document.getElementById('ejercicio24').addEventListener('click', () => {
+        let nombre;
+        let confirmacion;
+        
+        do {
+          nombre = prompt("¿Cuál es tu nombre?");
+          
+          if (nombre === null || nombre === "") {
+            alert("Debes introducir un nombre.");
+            continue;
+          }
+          
+          confirmacion = confirm(`Tu nombre es "${nombre}". ¿Es correcto?`);
+          
+          if (!confirmacion) {
+            alert("Vamos a intentarlo de nuevo.");
+          }
+          
+        } while (!confirmacion);
+        
+        alert(`¡Perfecto! Tu nombre es ${nombre}.`);
+      });
+    </script>
+  </div>
+
+  <div class="container">
+    <h2>Ejercicio 25 - Sumar hasta 100</h2>
+    <p>Pide números al usuario y sigue sumando hasta que el total llegue o supere 100.</p>
+    <button id="ejercicio25">Ejercicio 25</button>
+    <script>
+      // Ejercicio 25 - Sumar hasta 100
+      document.getElementById('ejercicio25').addEventListener('click', () => {
+        let suma = 0;
+        let contador = 0;
+        
+        while (suma < 100) {
+          let numero = parseFloat(prompt(`Suma actual: ${suma}\nIntroduce un número:`));
+          
+          if (isNaN(numero)) {
+            alert("Por favor, introduce un número válido.");
+            continue;
+          }
+          
+          suma += numero;
+          contador++;
+          
+          alert(`Número añadido: ${numero}\nSuma actual: ${suma.toFixed(2)}`);
+        }
+        
+        alert(`¡Meta alcanzada!\nSuma final: ${suma.toFixed(2)}\nNúmeros introducidos: ${contador}`);
+      });
+    </script>
+  </div>
+
+</body>
+</html>

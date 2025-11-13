@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>simulacros</title>
+</head>
+
+<body>
+  <div class="container">
+    <h2>Pregunta 1</h2>
+    <p>1. Crea un código script que pida al usuario el radio de un círculo, calcule a partir de ese número el diámetro y
+      el área del círculo, y muestre ambos resultados al usuario (de la forma que prefieras).
+      <br>Fórmulas:Diametro =2 * Radio ,Area=π * Radio^2
+    </p>
+    <button id="ejercicio1">Ejercicio1</button>
+  </div>
+  <script>
+    document.querySelector('#ejercicio1').addEventListener('click', () => {
+      let radio = parseFloat(prompt("Introduce el radio del círculo:"));
+      if (isNaN(radio) || radio <= 0) {
+        alert("Por favor, introduce un número válido para el radio.");
+        return;
+      }
+      let diametro = 2 * radio;
+      let area = Math.PI * Math.pow(radio, 2);
+      alert(`El diámetro del círculo es: ${diametro.toFixed(2)}\nEl área del círculo es: ${area.toFixed(2)}`);
+    });
+  </script>
+
+<div class="container">
+  <h2>Pregunta 2</h2>
+  <p>2. Crea un código script que pida al usuario la velocidad inicial, la velocidad final y el tiempo de un objeto, calcule la aceleración a partir de esos números, y muestre el resultado al usuario (de la forma que prefieras).</p>
+  <button id="ejercicio2">Ejercicio2</button>
+  <script>
+    document.querySelector('#ejercicio2').addEventListener('click', () => {
+      let velocidadInicial = parseFloat(prompt("Introduce la velocidad inicial (m/s):"));
+      let velocidadFinal = parseFloat(prompt("Introduce la velocidad final (m/s):"));
+      let tiempo = parseFloat(prompt("Introduce el tiempo (s):"));
+
+      if (isNaN(velocidadInicial) || isNaN(velocidadFinal) || isNaN(tiempo) || tiempo <= 0) {
+        alert("Por favor, introduce números válidos para las velocidades y el tiempo.");
+        return;
+      }
+      let aceleracion = (velocidadFinal - velocidadInicial) / tiempo;
+      alert(`La aceleración del objeto es: ${aceleracion.toFixed(2)} m/s²`);
+    });
+  </script>
+</div>
+<div class="container">
+  <h2>Pregunta 3</h2>
+  <p>3. Crea un código script que pida al usuario un número que represente la temperatura en grados Celsius.
+    Dependiendo del valor introducido, se mostrará un mensaje indicando la sensación térmica (Soy de Asturias, no juzgamos):
+    <br><br>
+    Menor o igual a 10 → "Hace mucho frío"<br>
+    Mayor a 10 y hasta 20 → "Hace fresquito"<br>
+    Mayor a 20 y hasta 30 → "Hace calor"<br>
+    Mayor a 30 → "Calor insoportable"
+  </p>
+  <button id="ejercicio3">Ejercicio3</button>
+  <script>
+    document.querySelector('#ejercicio3').addEventListener('click', () => {
+      let temperatura = parseFloat(prompt("Introduce la temperatura en grados Celsius (°C):"));
+      
+      if (isNaN(temperatura)) {
+        alert("Por favor, introduce un número válido para la temperatura.");
+        return;
+      }
+      
+      let rango;
+      let mensaje;
+      
+      // Determinar el rango de temperatura
+      if (temperatura <= 10) {
+        rango = 1;
+      } else if (temperatura <= 20) {
+        rango = 2;
+      } else if (temperatura <= 30) {
+        rango = 3;
+      } else {
+        rango = 4;
+      }
+      
+      // Switch para los mensajes
+      switch (rango) {
+        case 1:
+          mensaje = "Hace mucho frío";
+          break;
+        case 2:
+          mensaje = "Hace fresquito";
+          break;
+        case 3:
+          mensaje = "Hace calor";
+          break;
+        case 4:
+          mensaje = "Calor insoportable";
+          break;
+        default:
+          mensaje = "Error en el cálculo";
+      }
+      
+      alert(`Temperatura: ${temperatura}°C\nSensación térmica: ${mensaje}`);
+    });
+  </script>
+</div>
+<div class="container">
+  <h2>Pregunta 4</h2>
+  <p>4. Crea un código script que pida al usuario un número entero.
+    El programa mostrará un mensaje indicando si el número es par o impar.
+  </p>
+  <button id="ejercicio4">Ejercicio4</button>
+  <script>
+    document.querySelector('#ejercicio4').addEventListener('click', () => {
+      let numero = parseInt(prompt("Introduce un número entero:"));
+      
+      if (isNaN(numero)) {
+        alert("Por favor, introduce un número válido.");
+        return;
+      }
+      
+      let resultado;
+      
+      if (numero % 2 === 0) {
+        resultado = "par";
+      } else {
+        resultado = "impar";
+      }
+      
+      alert(`El número ${numero} es ${resultado}`);
+    });
+  </script>
+</div>
+<div class="container">
+  <h2>Pregunta 5</h2>
+  <p>5. Crea un script con un array que contenga 10 frutas.
+    Mediante un bucle for, recorre el array mostrando todos los elementos separados por saltos de línea.
+  </p>
+  <button id="ejercicio5">Ejercicio5</button>
+  <script>
+    document.querySelector('#ejercicio5').addEventListener('click', () => {
+      // Array con 10 frutas
+      let frutas = [
+        "Manzana",
+        "Plátano", 
+        "Naranja",
+        "Fresa",
+        "Uva",
+        "Pera",
+        "Piña",
+        "Mango",
+        "Kiwi",
+        "Sandía"
+      ];
+      
+      let resultado = "Lista de frutas:\n\n";
+      
+      // Bucle for para recorrer el array
+      for (let i = 0; i < frutas.length; i++) {
+        resultado += frutas[i] + "\n";
+      }
+      
+      alert(resultado);
+    });
+  </script>
+</div>
+<div class="container">
+  <h2>Pregunta 6</h2>
+  <p>6. Crea un script con un array que contenga 10 animales.
+    Muestra cada elemento usando directamente su índice en el array, sin usar bucles. Por ejemplo: array[0], array[1], … array[9].
+  </p>
+  <button id="ejercicio6">Ejercicio6</button>
+  <script>
+    document.querySelector('#ejercicio6').addEventListener('click', () => {
+      // Array con 10 animales
+      let animales = [
+        "León",
+        "Tigre", 
+        "Elefante",
+        "Jirafa",
+        "Zebra",
+        "Mono",
+        "Oso",
+        "Lobo",
+        "Águila",
+        "Delfín"
+      ];
+      
+      let resultado = "Lista de animales (acceso directo por índice):\n\n";
+      
+      // Acceso directo por índice sin bucles
+      resultado += "animales[0]: " + animales[0] + "\n";
+      resultado += "animales[1]: " + animales[1] + "\n";
+      resultado += "animales[2]: " + animales[2] + "\n";
+      resultado += "animales[3]: " + animales[3] + "\n";
+      resultado += "animales[4]: " + animales[4] + "\n";
+      resultado += "animales[5]: " + animales[5] + "\n";
+      resultado += "animales[6]: " + animales[6] + "\n";
+      resultado += "animales[7]: " + animales[7] + "\n";
+      resultado += "animales[8]: " + animales[8] + "\n";
+      resultado += "animales[9]: " + animales[9] + "\n";
+      
+      alert(resultado);
+    });
+  </script>
+</div>
+<div class="container">
+  <h2>Pregunta 7</h2>
+  <p>7. Crea un script que pida al usuario que adivine un número de lotería.
+    El número correcto es 25732.
+    Utilizando un bucle while, se seguirá pidiendo al usuario que ingrese un número hasta que adivine correctamente.
+    Cuando lo consiga, se mostrará un mensaje de felicitación.
+  </p>
+  <button id="ejercicio7">Ejercicio7</button>
+  <script>
+    document.querySelector('#ejercicio7').addEventListener('click', () => {
+      const numeroLoteria = 25732;
+      let numeroUsuario;
+      
+      // Bucle while hasta que adivine
+      while (numeroUsuario !== numeroLoteria) {
+        numeroUsuario = parseInt(prompt("Adivina el número de lotería:"));
+        
+        if (isNaN(numeroUsuario)) {
+          alert("Por favor, introduce un número válido.");
+          continue;
+        }
+        
+        if (numeroUsuario !== numeroLoteria) {
+          alert(`¡Incorrecto! El número ${numeroUsuario} no es el ganador. Inténtalo de nuevo.`);
+        }
+      }
+      
+      // Mensaje de felicitación
+      alert(`¡FELICITACIONES! 🎉\n¡Has adivinado el número de lotería ${numeroLoteria}!`);
+    });
+  </script>
+</div>
+<div class="container">
+  <h2>Pregunta 8</h2>
+  <p>8. Crea un script que primero pida al usuario que introduzca una contraseña.
+    Después, utilizando un bucle while, se pedirá que vuelva a repetir la contraseña hasta que ambas coincidan exactamente.
+    Cuando ambas contraseñas sean iguales, se mostrará un mensaje indicando que la contraseña ha sido registrada correctamente.
+  </p>
+  <button id="ejercicio8">Ejercicio8</button>
+  <script>
+    document.querySelector('#ejercicio8').addEventListener('click', () => {
+      // Primera contraseña
+      let contraseñaOriginal = prompt("Introduce una contraseña:");
+      
+      if (contraseñaOriginal === null || contraseñaOriginal === "") {
+        alert("Debes introducir una contraseña.");
+        return;
+      }
+      
+      let contraseñaConfirmacion;
+      
+      // Bucle while hasta que coincidan
+      while (contraseñaConfirmacion !== contraseñaOriginal) {
+        contraseñaConfirmacion = prompt("Repite la contraseña:");
+        
+        if (contraseñaConfirmacion === null) {
+          alert("Proceso cancelado.");
+          return;
+        }
+        
+        if (contraseñaConfirmacion !== contraseñaOriginal) {
+          alert("Las contraseñas no coinciden. Inténtalo de nuevo.");
+        }
+      }
+      
+      // Mensaje de éxito
+      alert("¡La contraseña ha sido registrada correctamente! ✅");
+    });
+  </script>
+</div>
+<div class="container">
+  <h2>Pregunta 9</h2>
+  <p>9. Crea un script que contenga una función llamada mostrarTabla() y un elemento &lt;button&gt; que lance esta función al hacer click sobre él.
+    Dentro de la función habrá una matriz con las notas inventadas de 5 alumnos.
+    Al llamar a la función, se mostrará una tabla HTML con el contenido de esta matriz (matriz = array multidimensional).
+    Cada fila puede tener un color distinto según la nota obtenida, para que sea más visual.
+  </p>
+  <button id="ejercicio9">Ejercicio9</button>
+  <div id="tablaNotas"></div>
+  <script>
+    function mostrarTabla() {
+      // Matriz con notas de 5 alumnos [nombre, asignatura, nota]
+      let matriz = [
+        ["Juan Pérez", "Matemáticas", 8.5],
+        ["María García", "Historia", 6.2],
+        ["Carlos López", "Física", 9.1],
+        ["Ana Martín", "Química", 4.8],
+        ["Luis Rodríguez", "Biología", 7.3]
+      ];
+      
+      // Función para obtener color según la nota
+      function obtenerColor(nota) {
+        if (nota >= 9) return "#4CAF50"; // Verde (Sobresaliente)
+        if (nota >= 7) return "#2196F3"; // Azul (Notable)
+        if (nota >= 5) return "#FF9800"; // Naranja (Aprobado)
+        return "#F44336"; // Rojo (Suspenso)
+      }
+      
+      // Crear tabla HTML
+      let tablaHTML = `
+        <table style="border-collapse: collapse; width: 100%; margin-top: 20px;">
+          <thead>
+            <tr style="background-color: #333; color: white;">
+              <th style="border: 1px solid #ddd; padding: 12px; text-align: left;">Alumno</th>
+              <th style="border: 1px solid #ddd; padding: 12px; text-align: left;">Asignatura</th>
+              <th style="border: 1px solid #ddd; padding: 12px; text-align: center;">Nota</th>
+            </tr>
+          </thead>
+          <tbody>
+      `;
+      
+      // Recorrer la matriz y crear filas
+      for (let i = 0; i < matriz.length; i++) {
+        let nombre = matriz[i][0];
+        let asignatura = matriz[i][1];
+        let nota = matriz[i][2];
+        let color = obtenerColor(nota);
+        
+        tablaHTML += `
+          <tr style="background-color: ${color}; color: white;">
+            <td style="border: 1px solid #ddd; padding: 12px;">${nombre}</td>
+            <td style="border: 1px solid #ddd; padding: 12px;">${asignatura}</td>
+            <td style="border: 1px solid #ddd; padding: 12px; text-align: center; font-weight: bold;">${nota}</td>
+          </tr>
+        `;
+      }
+      
+      tablaHTML += `
+          </tbody>
+        </table>
+        <div style="margin-top: 15px; font-size: 14px;">
+          <strong>Leyenda:</strong>
+          <span style="background-color: #4CAF50; color: white; padding: 2px 8px; margin: 0 5px;">≥9 Sobresaliente</span>
+          <span style="background-color: #2196F3; color: white; padding: 2px 8px; margin: 0 5px;">≥7 Notable</span>
+          <span style="background-color: #FF9800; color: white; padding: 2px 8px; margin: 0 5px;">≥5 Aprobado</span>
+          <span style="background-color: #F44336; color: white; padding: 2px 8px; margin: 0 5px;">&lt;5 Suspenso</span>
+        </div>
+      `;
+      
+      // Mostrar tabla en el div
+      document.getElementById('tablaNotas').innerHTML = tablaHTML;
+    }
+    
+    // Event listener para el botón
+    document.querySelector('#ejercicio9').addEventListener('click', mostrarTabla);
+  </script>
+</div>
+<div class="container">
+  <h2>Pregunta 10</h2>
+  <p>10. Crea un script que contenga una función llamada mostrarImagen() y un elemento &lt;button&gt; que lance esta función al hacer click sobre él.
+    Dentro de la función se mostrará una imagen "screamer" (o cualquier otra imagen que quieras) en la página cuando el usuario pulse el botón.
+    El objetivo es que la imagen aparezca solo al pulsar el botón y no esté visible antes.
+  </p>
+  <button id="ejercicio10">Ejercicio10 - Mantén presionado</button>
+  
+  <!-- Imagen creada SIN src -->
+  <img id="imagenSorpresa" alt="Imagen sorpresa">
+  
+  <script>
+    function mostrarImagen() {
+      // Obtener la imagen por su ID
+      let imagen = document.getElementById('imagenSorpresa');
+      
+      // INSERTAR la URL en el src
+      imagen.src = 'https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif';
+    }
+    
+    function ocultarImagen() {
+      // Obtener la imagen por su ID
+      let imagen = document.getElementById('imagenSorpresa');
+      
+      // QUITAR el src para ocultar
+      imagen.src = '';
+    }
+    
+    // Event listeners para mousedown y mouseup
+    document.querySelector('#ejercicio10').addEventListener('mousedown', mostrarImagen);
+    document.querySelector('#ejercicio10').addEventListener('mouseup', ocultarImagen);
+    
+    // También ocultar si el ratón sale del botón mientras está presionado
+    document.querySelector('#ejercicio10').addEventListener('mouseleave', ocultarImagen);
+  </script>
+</div>
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recorrido de Matrices</title>
+</head>
+<body>
+  <h1>Recorrer Matrices</h1>
+
+  <div class="container">
+    <h2>Ejercicio 29 - Matriz 3x3 con posiciones</h2>
+    <p>Matriz de números enteros 3x3. Recorre con bucles for anidados y muestra cada número con su posición [fila][columna].</p>
+    <button id="ejercicio29">Ejercicio 29</button>
+    <div id="resultado29"></div>
+    <script>
+      // Ejercicio 29 - Matriz 3x3
+      function mostrarMatriz3x3() {
+        let matriz = [
+          [1, 2, 3],
+          [4, 5, 6],
+          [7, 8, 9]
+        ];
+        
+        let resultado = "<h3>Matriz 3x3 con posiciones:</h3>";
+        
+        for (let fila = 0; fila < matriz.length; fila++) {
+          for (let columna = 0; columna < matriz[fila].length; columna++) {
+            resultado += `<p>Posición [${fila}][${columna}]: ${matriz[fila][columna]}</p>`;
+          }
+        }
+        
+        document.getElementById('resultado29').innerHTML = resultado;
+      }
+      
+      document.getElementById('ejercicio29').addEventListener('click', mostrarMatriz3x3);
+    </script>
+  </div>
+
+  <div class="container">
+    <h2>Ejercicio 30 - Matriz alumnos y notas</h2>
+    <p>Matriz con nombres de 3 alumnos y sus notas en 3 asignaturas. Muestra nombre seguido de sus notas.</p>
+    <button id="ejercicio30">Ejercicio 30</button>
+    <div id="resultado30"></div>
+    <script>
+      // Ejercicio 30 - Alumnos y notas
+      function mostrarAlumnosNotas() {
+        let matriz = [
+          ["Ana García", 8.5, 7.2, 9.1],
+          ["Carlos López", 6.8, 8.0, 7.5],
+          ["María Rodríguez", 9.2, 8.7, 9.5]
+        ];
+        
+        let resultado = "<h3>Alumnos y sus notas:</h3>";
+        
+        for (let i = 0; i < matriz.length; i++) {
+          let nombre = matriz[i][0];
+          let notas = [];
+          
+          for (let j = 1; j < matriz[i].length; j++) {
+            notas.push(matriz[i][j]);
+          }
+          
+          resultado += `<p><strong>${nombre}:</strong> ${notas.join(', ')}</p>`;
+        }
+        
+        document.getElementById('resultado30').innerHTML = resultado;
+      }
+      
+      document.getElementById('ejercicio30').addEventListener('click', mostrarAlumnosNotas);
+    </script>
+  </div>
+
+  <div class="container">
+    <h2>Ejercicio 31 - Matriz disponibilidad semanal</h2>
+    <p>Matriz con días de la semana y disponibilidad. Muestra mensaje por cada día.</p>
+    <button id="ejercicio31">Ejercicio 31</button>
+    <div id="resultado31"></div>
+    <script>
+      // Ejercicio 31 - Disponibilidad semanal
+      function mostrarDisponibilidad() {
+        let matriz = [
+          ["Lunes", "Disponible"],
+          ["Martes", "No disponible"],
+          ["Miércoles", "Disponible"],
+          ["Jueves", "Disponible"],
+          ["Viernes", "No disponible"],
+          ["Sábado", "Disponible"],
+          ["Domingo", "No disponible"]
+        ];
+        
+        let resultado = "<h3>Disponibilidad semanal:</h3>";
+        
+        for (let i = 0; i < matriz.length; i++) {
+          let dia = matriz[i][0];
+          let disponibilidad = matriz[i][1];
+          
+          if (disponibilidad === "Disponible") {
+            resultado += `<p>✅ <strong>${dia}:</strong> Está disponible</p>`;
+          } else {
+            resultado += `<p>❌ <strong>${dia}:</strong> No está disponible</p>`;
+          }
+        }
+        
+        document.getElementById('resultado31').innerHTML = resultado;
+      }
+      
+      document.getElementById('ejercicio31').addEventListener('click', mostrarDisponibilidad);
+    </script>
+  </div>
+
+</body>
+</html>

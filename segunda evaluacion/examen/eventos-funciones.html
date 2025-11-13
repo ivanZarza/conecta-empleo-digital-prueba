@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eventos con Funciones</title>
+</head>
+<body>
+  <h1>Eventos con Funciones</h1>
+
+  <div class="container">
+    <h2>Ejercicio 26 - Saludo personalizado</h2>
+    <p>Al hacer clic en un botón, muestra un saludo con el nombre del usuario en la página.</p>
+    <button id="ejercicio26">Mostrar Saludo</button>
+    <div id="saludoPersonalizado"></div>
+    <script>
+      // Ejercicio 26 - Saludo personalizado
+      function mostrarSaludo() {
+        let nombre = prompt("¿Cuál es tu nombre?");
+        
+        if (nombre === null || nombre === "") {
+          alert("Debes introducir tu nombre.");
+          return;
+        }
+        
+        let saludo = `<h3>¡Hola, ${nombre}! 👋</h3><p>¡Bienvenido/a a nuestra página!</p>`;
+        document.getElementById('saludoPersonalizado').innerHTML = saludo;
+      }
+      
+      document.getElementById('ejercicio26').addEventListener('click', mostrarSaludo);
+    </script>
+  </div>
+
+  <div class="container">
+    <h2>Ejercicio 27 - Cambiar color de fondo</h2>
+    <p>Al hacer clic en un botón, cambia el color de fondo de la página aleatoriamente.</p>
+    <button id="ejercicio27">Cambiar Color</button>
+    <script>
+      // Ejercicio 27 - Cambiar color fondo
+      function cambiarColorFondo() {
+        let colores = ['#FF6B6B', '#4ECDC4', '#45B7D1', '#96CEB4', '#FFEAA7', '#DDA0DD', '#98D8C8', '#F7DC6F'];
+        let colorAleatorio = colores[Math.floor(Math.random() * colores.length)];
+        
+        document.body.style.backgroundColor = colorAleatorio;
+        alert(`Color cambiado a: ${colorAleatorio}`);
+      }
+      
+      document.getElementById('ejercicio27').addEventListener('click', cambiarColorFondo);
+    </script>
+  </div>
+
+  <div class="container">
+    <h2>Ejercicio 28 - Lista de tareas</h2>
+    <p>Al hacer clic en un botón, muestra una lista HTML con tareas pendientes desde un array.</p>
+    <button id="ejercicio28">Mostrar Tareas</button>
+    <div id="listaTareas"></div>
+    <script>
+      // Ejercicio 28 - Lista de tareas
+      function mostrarTareas() {
+        let tareas = [
+          "Estudiar JavaScript",
+          "Hacer ejercicios de programación",
+          "Leer documentación",
+          "Practicar con arrays",
+          "Crear funciones",
+          "Trabajar con eventos",
+          "Repasar bucles",
+          "Hacer proyecto final"
+        ];
+        
+        let listaHTML = "<h3>📋 Lista de Tareas Pendientes:</h3><ul>";
+        
+        tareas.forEach((tarea, indice) => {
+          listaHTML += `<li><strong>Tarea ${indice + 1}:</strong> ${tarea}</li>`;
+        });
+        
+        listaHTML += "</ul>";
+        
+        document.getElementById('listaTareas').innerHTML = listaHTML;
+      }
+      
+      document.getElementById('ejercicio28').addEventListener('click', mostrarTareas);
+    </script>
+  </div>
+
+</body>
+</html>
