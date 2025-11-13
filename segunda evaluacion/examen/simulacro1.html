@@ -9,7 +9,7 @@
 
 <body>
   <div class="container">
-    <h2>ejercicio 1</h2>
+    <h2>ejercicio1</h2>
     <p> Crea un código script que pida al usuario el radio de un círculo, calcule a partir de ese número el diámetro y
       el área del círculo, y muestre ambos resultados al usuario (de la forma que prefieras).
       Fórmulas:Diametro =2 * Radio
@@ -37,6 +37,134 @@
       Aceleración = (Vel. inicial - Vel. final) / Tiempo</p>
     <button class="ejercicio2">ejercicio1</button>
   </div>
+  <script>
+    document.querySelector('.ejercicio2').addEventListener('click', () => {
+      let vInicial = parseFloat(prompt('Ingrese velocidad inicial'))
+      let vFinal = parseFloat(prompt('Ingrese velocidad final'))
+      let tiempo = parseFloat(prompt('Ingrese tiempo en segundos'))
+
+      if (isNaN(vInicial) || isNaN(vFinal) || isNaN(tiempo) || tiempo <= 0) {
+        alert('datos introducidos erroneos')
+        return;
+      }
+
+      let aceleracion = (vFinal - vInicial) / tiempo
+
+      alert(`La aceleracion es ${aceleracion}m/s2`)
+    })
+  </script>
+  <div class="container">
+    <h2>ejercicio3</h2>
+    <p> Crea un código script que pida al usuario un número que represente la temperatura en grados Celsius.
+      Dependiendo del valor introducido, se mostrará un mensaje indicando la sensación térmica (Soy de Asturias, no
+      juzgamos):</p>
+    <button class="ejercicio3">ejercicio3</button>
+  </div>
+  <script>
+    document.querySelector('.ejercicio3').addEventListener('click', () => {
+      let grados = parseFloat(prompt('Introduce los grados'))
+
+      if (isNaN(grados)) {
+        alert('introduce un numero valido');
+        return;
+      }
+
+      let frio = 'Hace mucho frio'
+      let fresquito = 'Hace mucho fresquito'
+      let calor = "Hace calor"
+      let agosto = "Calor insoportable"
+
+      if (grados <= 10) {
+        alert(`${frio}`)
+      } else if (grados > 10 && grados < 20) {
+        alert(`${fresquito}`)
+      } else if (grados > 20 && grados <= 30) {
+        alert(`${calor}`)
+      } else {
+        alert(`${agosto}`)
+      }
+    }
+    )
+  </script>
+
+  <div class="container">
+    <h2>ejercicio4</h2>
+    <p> Crea un código script que pida al usuario un número que represente la temperatura en grados Celsius.
+      Dependiendo del valor introducido, se mostrará un mensaje indicando la sensación térmica (Soy de Asturias, no
+      juzgamos):</p>
+    <button class="ejercicio4">ejercicio4</button>
+  </div>
+  <script>
+    document.querySelector('.ejercicio4').addEventListener('click', () => {
+      let numero = parseInt(prompt('Introduce un numero'));
+
+      if (isNaN(numero)) {
+        alert("Por favor, introduce un número válido.");
+        return;
+      }
+
+      if (numero % 2 == 0) {
+        alert('El numero es par')
+      } else {
+        alert('el numero es impar')
+      }
+    }
+    ) 
+  </script>
+
+  <div class="container">
+    <h2>ejercicio5</h2>
+    <p> Crea un código script que pida al usuario un número que represente la temperatura en grados Celsius.
+      Dependiendo del valor introducido, se mostrará un mensaje indicando la sensación térmica (Soy de Asturias, no
+      juzgamos):</p>
+    <button class="ejercicio5">ejercicio5</button>
+  </div>
+  <script>
+    document.querySelector('.ejercicio5').addEventListener('click', () => {
+      let array = ["platano", "manzana", "pera", "chicle"]
+      let element = ""
+      for (let index = 0; index < array.length; index++) {
+        element += array[index] + ',\n';
+      }
+      alert(element)
+    })
+  </script>
+
+
+  <div class="container">
+    <h2>ejercicio6</h2>
+    <p>6. Crea un script con un array que contenga 10 animales.
+      Muestra cada elemento usando directamente su índice en el array, sin usar bucles. Por ejemplo: array[0], array[1],
+      … array[9].</p>
+    <button class="ejercicio6">ejercicio6</button>
+  </div>
+  <script>
+    let animales = ["perro", "gato", "mamut"]
+    document.querySelector('.ejercicio6').addEventListener('click', () => {
+      alert(`animal 1: ${animales[0]}`)
+    })
+  </script>
+
+  <div class="container">
+    <h2>Ejercicio7</h2>
+    <p>Crea un script con un array que contenga 10 animales.
+      Muestra cada elemento usando directamente su índice en el array, sin usar bucles. Por ejemplo: array[0], array[1],
+      … array[9].</p>
+    <button class="Ejercicio7">Ejercicio7</button>
+  </div>
+  <script>
+    document.querySelector('.Ejercicio7').addEventListener('click', () => {
+      let numeroPremiado = 25732
+      let numeroPedido;
+      
+      while (numeroPremiado  !== numeroPedido) {
+        let numeroPedido = parseFloat(prompt('ingresa tu numero'))
+        alert('vuelva a intentarlo')
+      }
+
+      alert('has acertado')
+    })
+  </script>
 </body>
 
 </html>

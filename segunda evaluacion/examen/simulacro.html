@@ -387,6 +387,415 @@
     document.querySelector('#ejercicio10').addEventListener('mouseleave', ocultarImagen);
   </script>
 </div>
-</body>
 
+<div class="container">
+  <h2>Pregunta 21</h2>
+  <p>21. Array de colores favoritos: Crea un array con 10 colores y muéstralos con un bucle forEach.</p>
+  <button id="ejercicio21">Mostrar Colores Favoritos</button>
+  <div id="resultadoColores21"></div>
+  <script>
+    function mostrarColoresFavoritos() {
+      // Array con 10 colores favoritos
+      const coloresFavoritos = [
+        "Rojo",
+        "Azul",
+        "Verde",
+        "Amarillo",
+        "Morado",
+        "Naranja",
+        "Rosa",
+        "Negro",
+        "Blanco",
+        "Turquesa"
+      ];
+      
+      let resultado = "Mis colores favoritos:\n\n";
+      
+      // Usar forEach para recorrer el array
+      coloresFavoritos.forEach((color, indice) => {
+        resultado += `${indice + 1}. ${color}\n`;
+      });
+      
+      // Mostrar resultado en alert
+      alert(resultado);
+      
+      // También mostrar en HTML para mejor visualización
+      let htmlResultado = `
+        <div style="margin-top: 20px; padding: 20px; border: 2px solid #333; border-radius: 8px; background-color: #f8f9fa;">
+          <h3 style="color: #333; margin-bottom: 15px;">🎨 Mis Colores Favoritos</h3>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px;">
+      `;
+      
+      // Generar HTML con forEach y colores visuales
+      coloresFavoritos.forEach((color, indice) => {
+        // Mapear nombres de colores a códigos hexadecimales
+        const coloresHex = {
+          "Rojo": "#FF0000",
+          "Azul": "#0000FF", 
+          "Verde": "#008000",
+          "Amarillo": "#FFFF00",
+          "Morado": "#800080",
+          "Naranja": "#FFA500",
+          "Rosa": "#FFC0CB",
+          "Negro": "#000000",
+          "Blanco": "#FFFFFF",
+          "Turquesa": "#40E0D0"
+        };
+        
+        const colorHex = coloresHex[color] || "#666666";
+        const textoColor = color === "Negro" || color === "Morado" ? "white" : color === "Blanco" || color === "Amarillo" ? "black" : "white";
+        
+        htmlResultado += `
+          <div style="
+            background-color: ${colorHex}; 
+            color: ${textoColor}; 
+            padding: 15px; 
+            border-radius: 8px; 
+            text-align: center; 
+            font-weight: bold;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            border: ${color === "Blanco" ? "2px solid #ddd" : "none"};
+          ">
+            ${indice + 1}. ${color}
+          </div>
+        `;
+      });
+      
+      htmlResultado += `
+          </div>
+          <div style="margin-top: 15px; font-size: 12px; color: #666; text-align: center;">
+            Total de colores: ${coloresFavoritos.length} | Mostrados con forEach()
+          </div>
+        </div>
+      `;
+      
+      document.getElementById('resultadoColores21').innerHTML = htmlResultado;
+    }
+    
+    // Event listener para el botón
+    document.querySelector('#ejercicio21').addEventListener('click', mostrarColoresFavoritos);
+  </script>
+</div>
+
+<div class="container">
+  <h2>Pregunta 27</h2>
+  <p>27. Cambiar el color de fondo: Al hacer clic en un botón, cambia el color de fondo de la página aleatoriamente.</p>
+  <button id="ejercicio27">Cambiar Color de Fondo</button>
+  <script>
+    function cambiarColorFondo() {
+      // Array con colores predefinidos
+      const colores = [
+        '#FF6B6B', '#4ECDC4', '#45B7D1', '#96CEB4', '#FFEAA7',
+        '#DDA0DD', '#98D8C8', '#F7DC6F', '#BB8FCE', '#85C1E9',
+        '#F8C471', '#82E0AA', '#F1948A', '#85C1E9', '#D7BDE2'
+      ];
+      
+      // Generar índice aleatorio
+      const indiceAleatorio = Math.floor(Math.random() * colores.length);
+      const colorAleatorio = colores[indiceAleatorio];
+      
+      // Cambiar el color de fondo del body
+      document.body.style.backgroundColor = colorAleatorio;
+      
+      // Mostrar mensaje con el color aplicado
+      console.log(`Color aplicado: ${colorAleatorio}`);
+    }
+    
+    // Event listener para el botón
+    document.querySelector('#ejercicio27').addEventListener('click', cambiarColorFondo);
+  </script>
+</div>
+
+<div class="container">
+  <h2>Pregunta 28</h2>
+  <p>28. Mostrar una lista de tareas: Al hacer clic en un botón, muestra una lista HTML con tareas pendientes desde un array.</p>
+  <button id="ejercicio28">Mostrar Lista de Tareas</button>
+  <div id="listaTareas"></div>
+  <script>
+    function mostrarListaTareas() {
+      // Array con tareas pendientes
+      const tareas = [
+        "Estudiar JavaScript",
+        "Completar proyecto de HTML",
+        "Revisar ejercicios de CSS",
+        "Hacer la compra",
+        "Llamar al médico",
+        "Preparar presentación",
+        "Leer documentación de APIs",
+        "Practicar algoritmos",
+        "Organizar escritorio",
+        "Backup de archivos importantes"
+      ];
+      
+      // Crear HTML para la lista
+      let listaHTML = `
+        <div style="margin-top: 20px; padding: 20px; border: 2px solid #ddd; border-radius: 8px; background-color: #f9f9f9;">
+          <h3 style="color: #333; margin-bottom: 15px;">📋 Lista de Tareas Pendientes</h3>
+          <ul style="list-style-type: none; padding: 0;">
+      `;
+      
+      // Recorrer el array y crear elementos de lista
+      for (let i = 0; i < tareas.length; i++) {
+        listaHTML += `
+          <li style="
+            background-color: white; 
+            margin: 8px 0; 
+            padding: 12px; 
+            border-left: 4px solid #4CAF50;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+          ">
+            <span style="color: #4CAF50; font-weight: bold;">✓</span>
+            ${tareas[i]}
+          </li>
+        `;
+      }
+      
+      listaHTML += `
+          </ul>
+          <div style="margin-top: 15px; font-size: 14px; color: #666;">
+            Total de tareas: ${tareas.length}
+          </div>
+        </div>
+      `;
+      
+      // Mostrar la lista en el div
+      document.getElementById('listaTareas').innerHTML = listaHTML;
+    }
+    
+    // Event listener para el botón
+    document.querySelector('#ejercicio28').addEventListener('click', mostrarListaTareas);
+  </script>
+</div>
+
+<div class="container">
+  <h2>Pregunta 29</h2>
+  <p>29. Crea un script que contenga una matriz de números enteros organizada en 3 filas y 3 columnas. Recorre la matriz con dos bucles for anidados y muestra cada número junto con su posición [fila][columna].</p>
+  <button id="ejercicio29">Mostrar Matriz 3x3</button>
+  <div id="resultadoMatriz29"></div>
+  <script>
+    function mostrarMatriz3x3() {
+      // Matriz de números enteros 3x3
+      let matriz = [
+        [15, 23, 8],
+        [42, 7, 19],
+        [31, 14, 26]
+      ];
+      
+      let resultado = "Matriz 3x3 con posiciones:\n\n";
+      
+      // Bucles for anidados para recorrer la matriz
+      for (let fila = 0; fila < matriz.length; fila++) {
+        for (let columna = 0; columna < matriz[fila].length; columna++) {
+          resultado += `[${fila}][${columna}] = ${matriz[fila][columna]}\n`;
+        }
+      }
+      
+      // Mostrar resultado en alert
+      alert(resultado);
+      
+      // También mostrar en HTML para mejor visualización
+      let htmlResultado = `
+        <div style="margin-top: 20px; padding: 20px; border: 2px solid #333; border-radius: 8px; background-color: #f0f8ff;">
+          <h3 style="color: #333; margin-bottom: 15px;">🔢 Matriz 3x3 con Posiciones</h3>
+          <div style="font-family: monospace; font-size: 14px; line-height: 1.8;">
+      `;
+      
+      // Generar HTML con bucles anidados
+      for (let fila = 0; fila < matriz.length; fila++) {
+        for (let columna = 0; columna < matriz[fila].length; columna++) {
+          htmlResultado += `
+            <div style="margin: 5px 0; padding: 8px; background-color: white; border-radius: 4px; border-left: 3px solid #4CAF50;">
+              <strong>[${fila}][${columna}]</strong> = <span style="color: #2196F3; font-weight: bold;">${matriz[fila][columna]}</span>
+            </div>
+          `;
+        }
+      }
+      
+      htmlResultado += `
+          </div>
+          <div style="margin-top: 15px; font-size: 12px; color: #666;">
+            Matriz de ${matriz.length} filas × ${matriz[0].length} columnas
+          </div>
+        </div>
+      `;
+      
+      document.getElementById('resultadoMatriz29').innerHTML = htmlResultado;
+    }
+    
+    // Event listener para el botón
+    document.querySelector('#ejercicio29').addEventListener('click', mostrarMatriz3x3);
+  </script>
+</div>
+
+<div class="container">
+  <h2>Pregunta 30</h2>
+  <p>30. Crea un script que contenga una matriz con los nombres de 3 alumnos y sus notas en 3 asignaturas. Recorre la matriz y muestra el nombre del alumno seguido de sus notas separadas por comas.</p>
+  <button id="ejercicio30">Mostrar Alumnos y Notas</button>
+  <div id="resultadoAlumnos30"></div>
+  <script>
+    function mostrarAlumnosNotas() {
+      // Matriz con alumnos y sus notas [nombre, nota1, nota2, nota3]
+      let alumnos = [
+        ["Ana García", 8.5, 7.2, 9.1],
+        ["Carlos López", 6.8, 8.9, 7.5],
+        ["María Rodríguez", 9.2, 8.7, 8.3]
+      ];
+      
+      let resultado = "Alumnos y sus notas:\n\n";
+      
+      // Recorrer la matriz
+      for (let i = 0; i < alumnos.length; i++) {
+        let nombre = alumnos[i][0];
+        let notas = [];
+        
+        // Obtener las notas (desde índice 1 hasta el final)
+        for (let j = 1; j < alumnos[i].length; j++) {
+          notas.push(alumnos[i][j]);
+        }
+        
+        resultado += `${nombre}: ${notas.join(", ")}\n`;
+      }
+      
+      // Mostrar resultado en alert
+      alert(resultado);
+      
+      // También mostrar en HTML para mejor visualización
+      let htmlResultado = `
+        <div style="margin-top: 20px; padding: 20px; border: 2px solid #333; border-radius: 8px; background-color: #fff8e1;">
+          <h3 style="color: #333; margin-bottom: 15px;">📚 Alumnos y sus Notas</h3>
+          <div style="font-size: 14px; line-height: 1.8;">
+      `;
+      
+      // Generar HTML recorriendo la matriz
+      for (let i = 0; i < alumnos.length; i++) {
+        let nombre = alumnos[i][0];
+        let notas = [];
+        
+        // Obtener las notas
+        for (let j = 1; j < alumnos[i].length; j++) {
+          notas.push(alumnos[i][j]);
+        }
+        
+        htmlResultado += `
+          <div style="margin: 10px 0; padding: 15px; background-color: white; border-radius: 6px; border-left: 4px solid #FF9800;">
+            <strong style="color: #333; font-size: 16px;">${nombre}:</strong>
+            <span style="color: #2196F3; font-weight: bold; margin-left: 10px;">${notas.join(", ")}</span>
+          </div>
+        `;
+      }
+      
+      htmlResultado += `
+          </div>
+          <div style="margin-top: 15px; font-size: 12px; color: #666;">
+            Total de alumnos: ${alumnos.length} | Asignaturas por alumno: ${alumnos[0].length - 1}
+          </div>
+        </div>
+      `;
+      
+      document.getElementById('resultadoAlumnos30').innerHTML = htmlResultado;
+    }
+    
+    // Event listener para el botón
+    document.querySelector('#ejercicio30').addEventListener('click', mostrarAlumnosNotas);
+  </script>
+</div>
+
+<div class="container">
+  <h2>Pregunta 31</h2>
+  <p>31. Crea un script que contenga una matriz con los días de la semana y la disponibilidad ("Disponible" o "No disponible") de una persona. Recorre la matriz y muestra un mensaje por cada día indicando si está disponible o no.</p>
+  <button id="ejercicio31">Mostrar Disponibilidad Semanal</button>
+  <div id="resultadoDisponibilidad31"></div>
+  <script>
+    function mostrarDisponibilidad() {
+      // Matriz con días y disponibilidad [día, disponibilidad]
+      let disponibilidad = [
+        ["Lunes", "Disponible"],
+        ["Martes", "No disponible"],
+        ["Miércoles", "Disponible"],
+        ["Jueves", "No disponible"],
+        ["Viernes", "Disponible"],
+        ["Sábado", "No disponible"],
+        ["Domingo", "Disponible"]
+      ];
+      
+      let resultado = "Disponibilidad semanal:\n\n";
+      
+      // Recorrer la matriz
+      for (let i = 0; i < disponibilidad.length; i++) {
+        let dia = disponibilidad[i][0];
+        let estado = disponibilidad[i][1];
+        
+        resultado += `${dia}: ${estado}\n`;
+      }
+      
+      // Mostrar resultado en alert
+      alert(resultado);
+      
+      // También mostrar en HTML para mejor visualización
+      let htmlResultado = `
+        <div style="margin-top: 20px; padding: 20px; border: 2px solid #333; border-radius: 8px; background-color: #f3e5f5;">
+          <h3 style="color: #333; margin-bottom: 15px;">📅 Disponibilidad Semanal</h3>
+          <div style="font-size: 14px; line-height: 1.6;">
+      `;
+      
+      // Generar HTML recorriendo la matriz
+      for (let i = 0; i < disponibilidad.length; i++) {
+        let dia = disponibilidad[i][0];
+        let estado = disponibilidad[i][1];
+        
+        // Color según disponibilidad
+        let color = estado === "Disponible" ? "#4CAF50" : "#F44336";
+        let icono = estado === "Disponible" ? "✅" : "❌";
+        
+        htmlResultado += `
+          <div style="
+            margin: 8px 0; 
+            padding: 12px; 
+            background-color: white; 
+            border-radius: 6px; 
+            border-left: 4px solid ${color};
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+          ">
+            <strong style="color: #333; font-size: 15px;">${dia}:</strong>
+            <span style="color: ${color}; font-weight: bold;">
+              ${icono} ${estado}
+            </span>
+          </div>
+        `;
+      }
+      
+      // Contar disponibles y no disponibles
+      let disponibles = 0;
+      let noDisponibles = 0;
+      
+      for (let i = 0; i < disponibilidad.length; i++) {
+        if (disponibilidad[i][1] === "Disponible") {
+          disponibles++;
+        } else {
+          noDisponibles++;
+        }
+      }
+      
+      htmlResultado += `
+          </div>
+          <div style="margin-top: 15px; font-size: 12px; color: #666; text-align: center;">
+            <strong>Resumen:</strong> 
+            <span style="color: #4CAF50;">✅ ${disponibles} días disponibles</span> | 
+            <span style="color: #F44336;">❌ ${noDisponibles} días no disponibles</span>
+          </div>
+        </div>
+      `;
+      
+      document.getElementById('resultadoDisponibilidad31').innerHTML = htmlResultado;
+    }
+    
+    // Event listener para el botón
+    document.querySelector('#ejercicio31').addEventListener('click', mostrarDisponibilidad);
+  </script>
+</div>
+
+</body>
 </html>
