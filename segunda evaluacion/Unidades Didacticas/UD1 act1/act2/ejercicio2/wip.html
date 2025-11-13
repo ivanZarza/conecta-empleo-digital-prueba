@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Validacion con jquery</title>
+  <title>Registro con jquery</title>
   <link rel="stylesheet" href="wip.css">
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
@@ -12,20 +12,13 @@
 </head>
 
 <body>
-  <h1>Validación de Formulario con jQuery y jQuery Validation</h1>
+  <h1>Formulario de Registro con jQuery y jQuery Validation</h1>
   <form id="formulario">
     <fieldset>
-      <legend>Formulario de contacto</legend>
-      <label><span>Nombre:</span><input type="text" id="nombre" name="nombre" pattern="[a-zA-ZáéíóúÁÉÍÓÚñÑ\s]+"   
-          title="Solo letras y espacios permitidos" required></label>
-      <label><span>Edad:</span><input type="number" id="edad" name="edad" required></label>
+      <legend>Formulario de registro</legend>
       <label><span>Email:</span><input type="email" id="email" name="email" required></label>
-      <label><span>Sexo:</span>
-        <input type="radio" id="masculino" name="sexo" value="masculino">Masculino
-        <input type="radio" id="femenino" name="sexo" value="femenino">Femenino
-      </label>
-      <label id="label-mensaje"><span>Mensaje:</span><textarea id="comentarios"
-          name="comentarios"></textarea></label>
+      <label><span>Password:</span><input type="password" id="password" name="password" required></label>
+      <label><span>Confirmar Password:</span><input type="password" id="confirmar_password" name="confirmar_password" required></label>
       <div id="botones">
         <button type="submit" id="boton-enviar">Enviar</button>
         <button type="reset" id="boton-borrar">Borrar</button>

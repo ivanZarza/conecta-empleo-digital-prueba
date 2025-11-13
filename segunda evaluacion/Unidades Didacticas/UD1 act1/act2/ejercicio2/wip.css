@@ -21,18 +21,6 @@ label {
   gap: 10px;
 }
 
-#label-mensaje {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-
-textarea {
-  min-height: 50px;
-  width: 400px;
-  field-sizing: content;
-}
-
 .error {
   color: red;
   font-size: 12px;
