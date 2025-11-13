@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <div class="container">
+    <h2>ejercicio 1</h2>
+    <p> Crea un código script que pida al usuario el radio de un círculo, calcule a partir de ese número el diámetro y
+      el área del círculo, y muestre ambos resultados al usuario (de la forma que prefieras).
+      Fórmulas:Diametro =2 * Radio
+      Area=π * Radio^2</p>
+    <button class="ejercicio1">ejercicio1</button>
+  </div>
+  <script>
+    document.querySelector('.ejercicio1').addEventListener('click', () => {
+      let radio = parseFloat(prompt('Ingresa el radio del círculo:'));
+      if (isNaN(radio) || radio <= 0) {
+        alert('Número erróneo');
+        return;
+      }
+      let diametro = radio * 2;
+      let area = Math.PI * (radio ** 2);
+      alert(`El diámetro es ${diametro} y el área del círculo ${area.toFixed(2)}`);
+    });
+  </script>
+
+  <div class="container">
+    <h2>ejercicio 2</h2>
+    <p>Crea un código script que pida al usuario la velocidad inicial, la velocidad final y el tiempo de un objeto,
+      calcule la aceleración a partir de esos números, y muestre el resultado al usuario (de la forma que prefieras).
+      Fórmula:
+      Aceleración = (Vel. inicial - Vel. final) / Tiempo</p>
+    <button class="ejercicio2">ejercicio1</button>
+  </div>
+</body>
+
+</html>
