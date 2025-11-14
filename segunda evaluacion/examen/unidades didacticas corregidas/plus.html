@@ -45,7 +45,20 @@
         array.forEach(palabra => html += `<li>${palabra}</li>` );
         document.querySelector('.lista').innerHTML= html
       })
-    
+  </script>
+
+  <div class="container">
+    <button class="ejercicio2">
+      Cambiar color
+    </button>
+  </div>
+
+  <script>
+    document.querySelector('.ejercicio2').addEventListener('click', () => {
+      let arrayColores = ['green', 'blue', 'pink', 'violet', 'orange', 'yellow'];
+      document.querySelector('.container').style.backgroundColor = 
+        arrayColores[Math.floor(Math.random() * arrayColores.length)];
+    });
   </script>
 </body>
 </html>
