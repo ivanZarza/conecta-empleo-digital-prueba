@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resumen de Permisos en Servidor Web</title>
+  <style>
+    .pregunta {
+      padding: 10px;
+      margin-bottom: 20px;
+      background-color: #ffe4c4;
+    }
+  </style>
+</head>
+<body>
+  <h1>Permisos en Servidor Web - Resumen</h1>
+  <div class="pregunta">
+    <h2>Pregunta 1. ¿Qué permiso tienen las carpetas del servidor y los archivos? ¿Tienen diferentes permisos?</h2>
+    <p>
+      Sí, las carpetas (directorios) y los archivos suelen tener permisos diferentes en un servidor web.<br>
+      Carpetas (directorios): tienen permisos 755 (rwxr-xr-x), lo que permite al propietario leer, escribir y acceder, y al grupo y otros leer y acceder.<br>
+      Archivos: tienen permisos 644 (rw-r--r--), permitiendo al propietario leer y escribir, y al grupo y otros solo leer.<br>
+      Esto es porque las carpetas necesitan el permiso de ejecución para poder acceder a su contenido, mientras que los archivos no.
+    </p>
+  </div>
+  <div class="pregunta">
+    <h2>Pregunta 2. ¿Qué permisos son los que diferencian un directorio público de otro no público?</h2>
+    <p>
+      Un directorio público es aquel al que el servidor web y los visitantes pueden acceder. Para que sea público, el directorio debe tener al menos permisos de lectura y ejecución para "otros" (r-x), es decir, el permiso 755.<br>
+      Un directorio privado no tiene permisos de lectura y/o ejecución para "otros", por ejemplo 750 o 700, por lo que solo el propietario (y a veces el grupo) puede acceder.<br>
+      Resumen: Directorio público: permisos r-x para "otros" (755). Directorio privado: sin permisos para "otros".
+    </p>
+  </div>
+  <p>
+    Además, para poder descargar archivos desde el servidor web o por FTP, es imprescindible que los archivos tengan permiso de lectura para el usuario que realiza la descarga. Si el archivo no tiene permiso de lectura para "otros" o para el usuario que accede, no será posible descargarlo, aunque el archivo exista.
+  </p>
+</body>
+</html>

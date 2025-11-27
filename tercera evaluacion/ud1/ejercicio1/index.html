@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 1</title>
+  <style>
+    .pregunta {
+      padding: 10px;
+      margin-bottom: 20px;
+      background-color: rgb(193, 255, 255);
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Ejercicio 1</h1>
+  <div class="pregunta">
+    <h2>Explique la diferencia entre seguridad física y seguridad lógica o de administración.</h2>
+    <p>La seguridad fisica es el tipo de seguridad encaminada aa que agentes fisicos no destruyan parte o totalidad de
+      la informacion que el sistema contiene, desde personas o desastres naturales por ejemplo</p>
+    <p>La seguridad logica o de administracion trata de impedir el acceso por la parte logica al sistema informaticoo
+      por la accion de personas fisicas con el fin de manipular o eliminar informacion.</p>
+  </div>
+  <div class="pregunta">
+    <h2>¿Cómo se puede proteger la información contenida en un servidor para no perderla en caso de ocurrir algún
+    desastre? ¿Qué herramientas se pueden usar?</h2>
+    <p>Con mecanismos de prevencion, deteccion y erradicacion contra causas de fuerza mayor como desastres naturales,
+      con medidores de temperatura, sabiendo el estado de mantenimiento de los equipos, mediante ventilacion, aire
+      acondicionado y falso suelo. Tambien por si todo esto falla es importante contar con copias de seguridad y un plan
+      de recuperacion ante desastres que siempre es aconsejable tenerlas en otro sitio geografico.</p>
+  </div>
+  <div class="pregunta">
+    <h2>¿Cómo se pueden proteger los archivos contenidos en un servidor para que no sean accesibles ni modificables por
+      cualquier usuario?</h2>
+    <p>Se pueden implementar controles de acceso basados en roles, asegurando que solo los usuarios autorizados tengan
+      permisos para acceder o modificar archivos específicos. Además, se pueden utilizar sistemas de cifrado para
+      proteger la información sensible y registrar todas las acciones realizadas sobre los archivos para poder auditar
+      cualquier acceso no autorizado.</p>
+  </div>
+  <div class="pregunta">
+    <h2>Muestre la estructura de carpetas de su sistema operativo, realizando una captura de pantalla.</h2>
+    <img src="Captura desde 2025-11-18 20-08-52.png" width=400 alt="Estructura de carpetas">
+  </div>
+  <div class="pregunta">
+  <h2>¿Cuáles son y en qué consisten los permisos especiales en Linux?</h2>
+  <p>Los permisos especiales en Linux incluyen el Setuid, Setgid y el Sticky Bit. El Setuid permite que un archivo
+    ejecutable se ejecute con los privilegios del propietario del archivo en lugar de los del usuario que lo ejecuta.
+    El Setgid funciona de manera similar, pero para grupos, permitiendo que un archivo o directorio herede los
+    permisos del grupo propietario. El Sticky Bit se utiliza principalmente en directorios, asegurando que solo el
+    propietario de un archivo dentro de ese directorio pueda eliminar o renombrar ese archivo, incluso si otros
+    usuarios tienen permisos de escritura en el directorio.</p>
+</div>
+<div class="pregunta">
+  <h2>¿Qué son los permisos de acceso y quiénes pueden asignarlo? Explique los niveles de acceso a la información, owner, group y others, que existen en Linux.</h2>
+  <p>Los permisos de acceso son los que regulan que usuarios o grupos de usuarios tienen acceso a ciertos archivos y que acciones pueden realizar en ellos</p>
+  <ul>
+    <li><strong>Owner:</strong> El propietario del archivo tiene control total sobre él</li>
+    <li><strong>Group:</strong> Usuarios que pertenecen a un mismo grupo con ciertos permisos, asi se ahorra hacerlo usuario por usuario</li>
+    <li><strong>Others:</strong> Acesso que se le da a usuarios que no pertenecen a ninguno de los anteriores</li>
+  </ul>
+</div>
+</body>
+
+</html>
